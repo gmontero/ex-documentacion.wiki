@@ -39,15 +39,15 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - **facebook**, facebook del cliente (String).
 - **twitter**, twitter del cliente.
 - **hasCredit**, indica si el cliente posee crédito No(0) o Si(1) (Boolean).
-- **maxCredit**, nodo que indica la relación con las formas de pago.
-- **state**, nodo que indica la relación con las formas de pago.
-- **activity**, nodo que indica la relación con las formas de pago.
-- **city**, nodo que indica la relación con las formas de pago.
-- **municipality**, nodo que indica la relación con las formas de pago.
-- **companyOrPerson**, nodo que indica la relación con las formas de pago.
-- **sendDte**, nodo que indica la relación con las formas de pago.
-- **prestashopClienId**, nodo que indica la relación con las formas de pago.
-- **contacts**, nodo que indica la relación con las formas de pago.
+- **maxCredit**, monto máximo de crédito del cliente (Float).
+- **state**, estado del cliente indica si esta activo(0) o inactivo (1) (Boolean).
+- **activity**, giro del cliente (String).
+- **city**, ciudad del cliente (String).
+- **municipality**, comuna del cliente (String).
+- **companyOrPerson**, indica si el cliente es persona o empresa No(0) o Si(1) (Boolean).
+- **sendDte**, indica si al cliente se le envía el XML del DTE No(0) o Si(1) (Boolean).
+- **prestashopClienId**, identificador en prestashop (String).
+- **contacts**, nodo que indica la relación con los contactos del cliente.
 
 ## GET lista de clientes
 
