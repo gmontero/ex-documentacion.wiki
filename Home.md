@@ -5,7 +5,7 @@
 El equipo de Bsale ha puesto a disposición de la comunidad de desarrolladores una API, la cual permite acceder a un conjunto de métodos orientados a facilitar la integración, desde sistemas externos hacia Bsale.
 Estos métodos permitirán obtener información desde Bsale o enviar información hacia la aplicación. Así, por ejemplo, se puede obtener  la lista de productos, generar notas de venta, obtener los documentos generados, etc..
 
-Esta API permite llamadas del tipo REST y utiliza JSON para el envío y recepción de información.
+Esta API permite llamadas del tipo [REST] y utiliza [JSON] para el envío y recepción de información.
 
 ## Convenciones utilizadas
 
@@ -22,3 +22,6 @@ Esta API permite llamadas del tipo REST y utiliza JSON para el envío y recepci�
 * Permitir acceder a las relaciones de un recurso a través de la variable expand en una sola petición.
 * Permitir devolver solo los atributos requeridos a través de la variable fields.
 * Las fechas se trabaja como enteros por ejemplo 1388545200 corresponde a la fecha '2014-01-01'.
+
+[REST]:http://es.wikipedia.org/wiki/Representational_State_Transfer
+[JSON]:http://www.json.org/
