@@ -1,3 +1,5 @@
+![Bsale](http://www.bsale.cl/images/logo_bsale.png)
+
 ## Bsale API
 
 El equipo de Bsale ha puesto a disposición de la comunidad de desarrolladores una API, la cual permite acceder a un conjunto de métodos orientados a facilitar la integración, desde sistemas externos hacia Bsale.
