@@ -1,4 +1,4 @@
-## Obtener una lista de atributos dinámicos
+## Obtener una colección de atributos dinámicos
 
 
 * `GET /v1/dynamic_attributes.json` retornara todos los Atributos dinámicos.
@@ -85,8 +85,7 @@
   ]
 }
 ```
-Obtener un atributo dinámico
-----------------------------
+## Obtener un atributo dinámico
 
 * `GET /v1/dynamic_attributes/3.json`
 

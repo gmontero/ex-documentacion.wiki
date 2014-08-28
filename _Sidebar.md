@@ -2,7 +2,7 @@
 * [[Comenzando a utilizar la API]]
 * [[Atributos dinámicos]]
   * [[GET lista de recursos|Atributos-dinámicos#wiki-obtener-una-colección-de-atributos-dinámicos]]
-  * [[GET unico recurso|Atributos-dinámicos#wiki-obtener-una-lista]]
+  * [[GET unico recurso|Atributos-dinámicos#wiki-obtener-un-atributo-dinámico]]
 * [[Clientes]]
 * [[Códigos tributarios]]
 * [[Condiciones de venta]]
