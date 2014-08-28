@@ -1,5 +1,22 @@
-Obtener colección de codigos tributarios
-----------------------------------------
+## Estructura JSON
+
+Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente estructura:
+```json
+{
+  "href": "https://api.bsale.cl/v1/dte_codes/8.json",
+  "id": 8,
+  "name": "Factura Electrónica",
+  "codeSii": "33",
+  "state": 0
+}
+```
+- **href**, url del cliente (String).
+- **id**, identificador único del codigo tributario (Integer).
+- **name**, nombre del codigo tributario (String).
+- **codeSii**, codigo tributario (String).
+- **state**, estado del codigo tributario indica si esta activo(0) o inactivo (1) (Boolean).
+
+## GET lista de códigos tributarios
 
 * `GET /v1/coins.json` retornara todas los codigos tributarios.
 
@@ -205,8 +222,7 @@ Obtener colección de codigos tributarios
   "next": "https://api.bsale.cl/v1/dte_codes.json?limit=25\u0026offset=25"
 }
 ```
-Obtener un codigo tributario
-----------------------------
+## GET único código tributario
 
 * `GET /v1/dte_codes/8.json`
 
