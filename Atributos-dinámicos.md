@@ -1,3 +1,20 @@
+## Estructura JSON
+```json
+{
+  "href": "https://api.bsale.cl/v1/dynamic_attributes/3.json",
+  "id": 3,
+  "name": "Número",
+  "tip": "",
+  "type": 4,
+  "isMandatory": 0,
+  "state": 0,
+  "payment_type": {
+    "href": "https://api.bsale.cl/v1/payment_types/5.json",
+    "id": "5"
+  }
+}
+```
+
 ## Obtener una colección de atributos dinámicos
 
 * `GET /v1/dynamic_attributes.json` retornara todos los Atributos dinámicos.

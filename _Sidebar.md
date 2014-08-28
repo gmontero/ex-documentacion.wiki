@@ -1,6 +1,7 @@
 * [[Home]]
 * [[Comenzando a utilizar la API]]
 * [[Atributos dinámicos]]
+  * [[Estructura JSON|Atributos-dinámicos#wiki-estructura-json]]
   * [[GET lista de recursos|Atributos-dinámicos#wiki-obtener-una-colección-de-atributos-dinámicos]]
   * [[GET único recurso|Atributos-dinámicos#wiki-obtener-un-atributo-dinámico]]
   * [[GET detalles del recurso|Atributos-dinámicos#wiki-obtener-detalles-de-un-atributo-dinámico]]
