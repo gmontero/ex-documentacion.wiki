@@ -1,105 +1,72 @@
-Estructura de un documento
---------------------------
-Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente estructura:
+## Estructura JSON
 
+Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente estructura:
 ```json
 {
-  # Url del documento (String).
   "href": "https://api.bsale.cl/v1/documents/382.json",
-
-  # Identificador unico del documento (Integer).
   "id": 382,
-
-  # Fecha de emision del documento (Integer).
   "emissionDate": 1350604800,
-
-  # Fecha de vencimiento del documento (Integer).
   "expirationDate": 1350604800,
-
-  # Folio del documento (Integer).
   "number": 1,
-
-  # Monto total del documento (Float).
   "totalAmount": 14280.0,
-
-  # Monto neto del documento (Float).
   "netAmount": 12000.0,
-
-  # Monto de impuestos del documento (Float).
   "taxAmount": 2280.0,
-
-  # Monto exento del documento (Float).
   "exemptAmount": 0.0,
-
-  # Url de la firma de un documento (String).
   "urlTimbre": null,
-
-  # Url publica para visualizar el documento (String).
   "urlPublicView": "http://app.bsale.cl/view/2/439d299fb053",
-
-  # Url del pdf del documento (String).
   "urlPdf": "http://app.bsale.cl/view/2/439d299fb053.pdf",
-
-  # Token unico del documento (String).
   "token": "439d299fb053",
-
-  # Estado del documento indica si el documento esta activo(0) o inactivo (1) (Boolean).
   "state": 0,
-
-  # Identificador unico del usuario que emite el documento (Integer).
   "userId": 2,
-
-  # Respaldo del documento electronico (String).
   "urlXml": null,
-
-  # Direccion del documento (String).
   "address": null,
-
-  # Comuna del documento (String).
   "municipality": null,
-
-  # Ciudad del documento (String).
   "city": null,
-
-  # Indica si el documento fue infomado al SII, 0 es correcto, 1 es enviado, 2 es rechazado (Integer).
   "informedSii": 1,
-
-  # Nodo que indica el tipo del documento al cual pertene el documento
   "document_type": {
-
-    # Url del tipo del documento (String).
     "href": "https://api.bsale.cl/v1/document_types/1.json",
-
-    # Identificador unico del tipo del documento (Integer).
     "id": "1"
   },
-
-  # Nodo que indica la sucursal a la cual pertene el documento
   "office": {
-
-    # Url de la sucursal (String).
     "href": "https://api.bsale.cl/v1/offices/2.json",
-
-    # Identificador unico de la sucursal (Integer).
     "id": "2"
   },
-
-  # Nodo que indica las referencias de un documento.
   "references": {
     "href": "https://api.bsale.cl/v1/documents/382/references.json"
   },
-
-  # Nodo que indica el detalle de impuesto de un documento.
   "document_taxes": {
     "href": "https://api.bsale.cl/v1/documents/382/document_taxes.json"
   },
-
-  # Nodo que indica los detalles de un documento.
   "details": {
     "href": "https://api.bsale.cl/v1/documents/382/details.json"
   }
 }
 ```
+- **href**, url del documento (String).
+- **id**, identificador unico del documento (Integer).
+- **emissionDate**, fecha de emision del documento (Integer).
+- **expirationDate**, fecha de vencimiento del documento (Integer).
+- **number**, folio del documento (Integer).
+- **totalAmount**, monto total del documento (Float).
+- **netAmount**, monto neto del documento (Float).
+- **taxAmount**, monto de impuestos del documento (Float).
+- **exemptAmount**, monto exento del documento (Float).
+- **urlTimbre**, url de la firma de un documento (String).
+- **urlPublicView**, url publica para visualizar el documento (String).
+- **urlPdf**, url del pdf del documento (String).
+- **token**, token unico del documento (String).
+- **state**, estado del documento indica si el documento esta activo(0) o inactivo (1) (Boolean).
+- **userId**, identificador unico del usuario que emite el documento (Integer).
+- **urlXml**, respaldo del documento electronico (String).
+- **address**, direccion del documento (String).
+- **municipality**, comuna del documento (String).
+- **city**, ciudad del documento (String).
+- **informedSii**, indica si el documento fue infomado al SII, 0 es correcto, 1 es enviado, 2 es rechazado (Integer).
+- **document_type**, nodo que indica el tipo del documento al cual pertene el documento
+- **office**, nodo que indica la sucursal a la cual pertene el documento
+- **references**, nodo que indica las referencias de un documento.
+- **document_taxes**, nodo que indica el detalle de impuesto de un documento.
+- **details**, nodo que indica los detalles de un documento.
 
 Obtener colección de documentos
 -------------------------------

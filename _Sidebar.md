@@ -13,6 +13,7 @@
 * [[Despachos]]
 * [[Devoluciones]]
 * [[Documentos]]
+  * [[Estructura JSON|Documentos#wiki-estructura-json]]
 * [[Documentos de terceros]]
 * [[Formas de pago]]
 * [[Impuestos]]
