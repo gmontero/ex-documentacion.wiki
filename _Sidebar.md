@@ -3,6 +3,8 @@
 * [[Atributos dinámicos]]
   * [[GET lista de recursos|Atributos-dinámicos#wiki-obtener-una-colección-de-atributos-dinámicos]]
   * [[GET unico recurso|Atributos-dinámicos#wiki-obtener-un-atributo-dinámico]]
+  * [[GET detalles del recurso|Atributos-dinámicos#wiki-obtener-un-atributo-dinámico]]
+  * [[GET detalle unico|Atributos-dinámicos#wiki-obtener-un-atributo-dinámico]]
 * [[Clientes]]
 * [[Códigos tributarios]]
 * [[Condiciones de venta]]
