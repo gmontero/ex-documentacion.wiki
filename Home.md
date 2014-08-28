@@ -7,7 +7,7 @@ Estos métodos permitirán obtener información desde Bsale o enviar informació
 
 Esta API permite llamadas del tipo REST y utiliza JSON para el envío y recepción de información.
 
-## Bsale API
+## Convenciones
 
 * Peticiones sobre SSL
 * Se usan sustantivos, no verbos.
