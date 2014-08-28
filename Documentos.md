@@ -68,7 +68,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - **document_taxes**, nodo que indica el detalle de impuesto de un documento.
 - **details**, nodo que indica los detalles de un documento.
 
-## Obtener colección de documentos
+## GET lista de documentos
 
 * `GET /v1/documents.json` retorna todos los documentos.
 
@@ -229,7 +229,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   ]
 }
 ```
-## Obtener un documento
+## GET único documento
 
 * `GET /v1/documents/190.json` retorna un documento específico.
 
@@ -283,7 +283,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   }
 }
 ```
-## Obtener resumen de documentos emitidos
+## GET resumen de documentos emitidos
 
 * `GET /v1/documents/summary.json` retorna resumen.
 
@@ -373,7 +373,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   }
 ]
 ```
-## Obtener referencias de un documento
+## GET referencias de un documento
 
 * `GET /v1/documents/11561/references.json`
 ```json
@@ -408,7 +408,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   ]
 }
 ```
-## Obtener una referencia de un documento
+## GET una única referencia de un documento
 
 * `GET /v1/documents/11561/references/5.json`
 ```json
@@ -424,8 +424,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   }
 }
 ```
-Cantidad de documentos
-----------------------
+## GET cantidad de documentos
 
 * `GET /v1/documents/count.json`
 ```json
@@ -433,8 +432,7 @@ Cantidad de documentos
   "count": 1449
 }
 ```
-Crea un documento
------------------
+## POST un documento
 
 * `POST /v1/documents.json`
 
