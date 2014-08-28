@@ -1,2 +1,2 @@
 * [[Home]]
-* [[Getting Started]]
+* [[Comenzando a utilizar la API]]
