@@ -1,5 +1,55 @@
-Obtener colección de clientes
------------------------------
+## Estructura JSON
+
+Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente estructura:
+```json
+{
+  "href": "https://api.bsale.cl/v1/clients/80.json",
+  "id": 80,
+  "firstName": "juanito",
+  "lastName": "mena",
+  "code": "",
+  "phone": "",
+  "company": "juanito mena",
+  "note": null,
+  "facebook": null,
+  "twitter": "",
+  "hasCredit": 1,
+  "maxCredit": "10000.0",
+  "state": 0,
+  "activity": "Sin Giro",
+  "city": "",
+  "municipality": "",
+  "address": "",
+  "companyOrPerson": 0,
+  "sendDte": 0,
+  "prestashopClienId": 0,
+  "contacts": {
+    "href": "https://api.bsale.cl/v1/clients/80/contacts.json"
+  }
+}
+```
+- **href**, url del cliente (String).
+- **id**, identificador unico del cliente (Integer).
+- **firstName**, nombre del cliente (String).
+- **lastName**, apellido del cliente (String).
+- **code**, rut del cliente (String).
+- **phone**, telefono del cliente (String).
+- **company**, estado del atributo dinámico indica si esta activo(0) o inactivo (1) (Boolean).
+- **note**, nodo que indica la relación con las formas de pago.
+- **facebook**, nodo que indica la relación con las formas de pago.
+- **twitter**, nodo que indica la relación con las formas de pago.
+- **hasCredit**, nodo que indica la relación con las formas de pago.
+- **maxCredit**, nodo que indica la relación con las formas de pago.
+- **state**, nodo que indica la relación con las formas de pago.
+- **activity**, nodo que indica la relación con las formas de pago.
+- **city**, nodo que indica la relación con las formas de pago.
+- **municipality**, nodo que indica la relación con las formas de pago.
+- **companyOrPerson**, nodo que indica la relación con las formas de pago.
+- **sendDte**, nodo que indica la relación con las formas de pago.
+- **prestashopClienId**, nodo que indica la relación con las formas de pago.
+- **contacts**, nodo que indica la relación con las formas de pago.
+
+## GET lista de clientes
 
 * `GET /v1/clients.json` retornara todos los clientes.
 
@@ -86,8 +136,7 @@ Obtener colección de clientes
   ]
 }
 ```
-Obtener un cliente
-------------------
+## GET único cliente
 
 * `GET /v1/clients/55.json` retornara un cliente específico.
 
@@ -127,8 +176,7 @@ Obtener un cliente
   }
 }
 ```
-Obtener colección de contactos de un cliente.
----------------------------------------------
+## GET lista de contactos de un cliente
 
 * `GET /v1/clientes/55/contacts.json`
 ```json
@@ -157,8 +205,7 @@ Obtener colección de contactos de un cliente.
   ]
 }
 ```
-Obtener un de contacto de un cliente.
--------------------------------------
+## GET un único contacto de un cliente
 
 * `GET /v1/clientes/4/contacts/31.json`
 ```json
@@ -171,8 +218,7 @@ Obtener un de contacto de un cliente.
   "email": "a.villanueva@gmail.cl"
 }
 ```
-Cantidad de clientes.
------------------------------
+## GET cantidad de clientes
 
 * `GET /v1/clients/count.json`
 ```json
@@ -180,8 +226,7 @@ Cantidad de clientes.
   "count": 66
 }
 ```
-Crea un cliente.
---------------------
+## POST un cliente.
 
 * `POST /v1/clients.json`
 
@@ -233,8 +278,7 @@ Se debe enviar un Json con la siguiente esctructura.
   "href": "https://localhost:9292/v1/clients/67.json"
 }
 ```
-Modifica un cliente.
---------------------
+## PUT un cliente
 
 * `PUT /v1/clients/67.json`
 
@@ -286,8 +330,7 @@ Se debe enviar un Json con la siguiente esctructura.
   "href": "https://localhost:9292/v1/clients/67.json"
 }
 ```
-Eliminar un cliente virtualmente (desactivar).
-----------------------------------------------
+## DELETE un cliente
 
 * `DELETE /v1/clients/30.json` cambia el estado del cliente.
 ```json
