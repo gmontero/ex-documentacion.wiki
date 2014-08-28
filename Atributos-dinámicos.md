@@ -1,5 +1,5 @@
-Obtener colección de Atributos dinámicos
-----------------------------------------
+## Obtener una lista
+
 
 * `GET /v1/dynamic_attributes.json` retornara todos los Atributos dinámicos.
 
