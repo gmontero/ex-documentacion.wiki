@@ -16,13 +16,13 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   }
 }
 ```
-- **href**, Url del documento (String).
-- **id**, limita la cantidad de items de una respuesta JSON, si no se envia el limit es 25.
-- **name**, limita la cantidad de items de una respuesta JSON, si no se envia el limit es 25.
-- **tip**, limita la cantidad de items de una respuesta JSON, si no se envia el limit es 25.
-- **isMandatory**, limita la cantidad de items de una respuesta JSON, si no se envia el limit es 25.
-- **state**, limita la cantidad de items de una respuesta JSON, si no se envia el limit es 25.
-- **payment_type**, limita la cantidad de items de una respuesta JSON, si no se envia el limit es 25.
+**href**, url del atributo dinámico (String).
+**id**, identificador unico del atributo dinámico (Integer).
+**name**,
+**tip**,
+**isMandatory**,
+**state**,
+**payment_type**, l
 
 ## Obtener una colección de atributos dinámicos
 
