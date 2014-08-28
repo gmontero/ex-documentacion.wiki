@@ -1,7 +1,7 @@
 * [[Home]]
 * [[Comenzando a utilizar la API]]
 * [[Atributos dinámicos]]
-  * [[Obtener una lista de atributos dinámicos|Atributos-dinámicos#wiki-obtener-una-lista-de-atributos-dinámicos]]
+  * [[GET lista de atributos dinámicos |Atributos-dinámicos#wiki-obtener-una-lista-de-atributos-dinámicos]]
   * [[Obtener una lista|Atributos-dinámicos#wiki-obtener-una-lista]]
 * [[Clientes]]
 * [[Códigos tributarios]]
