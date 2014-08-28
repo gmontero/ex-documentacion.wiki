@@ -16,13 +16,13 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   }
 }
 ```
-**href**, url del atributo dinámico (String).
-**id**, identificador unico del atributo dinámico (Integer).
-**name**,
-**tip**,
-**isMandatory**,
-**state**,
-**payment_type**, l
+- **href**, url del atributo dinámico (String).
+- **id**, identificador unico del atributo dinámico (Integer).
+- **name**, nombre del atributo dinámico (String).
+- **tip**, tooltip del atributo dinámico (String).
+- **isMandatory**, indica si un atributo dinámico es obligatorio No(0) o Si(1) (Boolean).
+- **state**, estado del atributo dinámico indica si esta activo(0) o inactivo (1) (Boolean).
+- **payment_type**, nodo que indica la relacion con las formas de pago.
 
 ## Obtener una colección de atributos dinámicos
 
