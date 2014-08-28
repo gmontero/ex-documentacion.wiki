@@ -1,6 +1,7 @@
 * [[Home]]
 * [[Comenzando a utilizar la API]]
 * [[Atributos dinámicos]]
+  * [[Obtener una lista|Atributos-dinámicos#wiki-Hello-World]]
 * [[Clientes]]
 * [[Códigos tributarios]]
 * [[Condiciones de venta]]
