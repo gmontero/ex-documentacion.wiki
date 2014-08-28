@@ -68,8 +68,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - **document_taxes**, nodo que indica el detalle de impuesto de un documento.
 - **details**, nodo que indica los detalles de un documento.
 
-Obtener colección de documentos
--------------------------------
+## Obtener colección de documentos
 
 * `GET /v1/documents.json` retorna todos los documentos.
 
@@ -230,8 +229,7 @@ Obtener colección de documentos
   ]
 }
 ```
-Obtener un documento
---------------------
+## Obtener un documento
 
 * `GET /v1/documents/190.json` retorna un documento específico.
 
@@ -285,8 +283,7 @@ Obtener un documento
   }
 }
 ```
-Obtener resumen de documentos emitidos
---------------------------------------
+## Obtener resumen de documentos emitidos
 
 * `GET /v1/documents/summary.json` retorna resumen.
 
@@ -376,8 +373,7 @@ Obtener resumen de documentos emitidos
   }
 ]
 ```
-Obtener referencias de un documento
------------------------------------
+## Obtener referencias de un documento
 
 * `GET /v1/documents/11561/references.json`
 ```json
@@ -412,8 +408,7 @@ Obtener referencias de un documento
   ]
 }
 ```
-Obtener una referencia de un documento
---------------------------------------
+## Obtener una referencia de un documento
 
 * `GET /v1/documents/11561/references/5.json`
 ```json
