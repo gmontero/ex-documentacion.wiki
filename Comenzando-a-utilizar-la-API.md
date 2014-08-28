@@ -6,7 +6,7 @@ Es importante notar que este **token** es único para cada empresa/usuario.
 
 ## Enviar un Request
 
-Las peticiones son HTTP RESTful por lo que se debe especificar el método que se va a utilizar, estos son GET, PUT, POST y DELETE, junto al método se debe enviar en la cabecera de la petición el token de acceso que permite la autentificación en la API.
+Las peticiones son HTTP REST por lo que se debe especificar el método que se va a utilizar, estos son GET, PUT, POST y DELETE, junto al método se debe enviar en la cabecera de la petición el token de acceso que permite la autentificación en la API.
 
 Un ejemplo de petición utilizando [cURL] seria:
 
