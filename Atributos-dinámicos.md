@@ -1,4 +1,6 @@
 ## Estructura JSON
+
+Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente estructura:
 ```json
 {
   "href": "https://api.bsale.cl/v1/dynamic_attributes/3.json",
@@ -14,6 +16,13 @@
   }
 }
 ```
+- **href**, Url del documento (String).
+- **id**, limita la cantidad de items de una respuesta JSON, si no se envia el limit es 25.
+- **name**, limita la cantidad de items de una respuesta JSON, si no se envia el limit es 25.
+- **tip**, limita la cantidad de items de una respuesta JSON, si no se envia el limit es 25.
+- **isMandatory**, limita la cantidad de items de una respuesta JSON, si no se envia el limit es 25.
+- **state**, limita la cantidad de items de una respuesta JSON, si no se envia el limit es 25.
+- **payment_type**, limita la cantidad de items de una respuesta JSON, si no se envia el limit es 25.
 
 ## Obtener una colección de atributos dinámicos
 
