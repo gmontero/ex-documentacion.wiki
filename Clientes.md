@@ -29,16 +29,16 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 }
 ```
 - **href**, url del cliente (String).
-- **id**, identificador unico del cliente (Integer).
+- **id**, identificador único del cliente (Integer).
 - **firstName**, nombre del cliente (String).
 - **lastName**, apellido del cliente (String).
 - **code**, rut del cliente (String).
-- **phone**, telefono del cliente (String).
-- **company**, estado del atributo dinámico indica si esta activo(0) o inactivo (1) (Boolean).
-- **note**, nodo que indica la relación con las formas de pago.
-- **facebook**, nodo que indica la relación con las formas de pago.
-- **twitter**, nodo que indica la relación con las formas de pago.
-- **hasCredit**, nodo que indica la relación con las formas de pago.
+- **phone**, teléfono del cliente (String).
+- **company**, empresa del cliente (String).
+- **note**, una descripción del cliente (String).
+- **facebook**, facebook del cliente (String).
+- **twitter**, twitter del cliente.
+- **hasCredit**, indica si el cliente posee crédito No(0) o Si(1) (Boolean).
 - **maxCredit**, nodo que indica la relación con las formas de pago.
 - **state**, nodo que indica la relación con las formas de pago.
 - **activity**, nodo que indica la relación con las formas de pago.
