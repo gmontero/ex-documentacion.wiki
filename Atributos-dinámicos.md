@@ -22,7 +22,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - **tip**, tooltip del atributo dinámico (String).
 - **isMandatory**, indica si un atributo dinámico es obligatorio No(0) o Si(1) (Boolean).
 - **state**, estado del atributo dinámico indica si esta activo(0) o inactivo (1) (Boolean).
-- **payment_type**, nodo que indica la relacion con las formas de pago.
+- **payment_type**, nodo que indica la relación con las formas de pago.
 
 ## Obtener una colección de atributos dinámicos
 
@@ -30,8 +30,8 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 ####Parametros
 
-- *limit*, limita la cantidad de items de una respuesta JSON, si no se envia el limit es 25.
-- *offset*, permite paginar los items de una respuesta JSON, si no se envia el offset es 0.
+- *limit*, limita la cantidad de items de una respuesta JSON, si no se envía el limit es 25.
+- *offset*, permite paginar los items de una respuesta JSON, si no se envía el offset es 0.
 - *fields*, solo devolver atributos especificos de un recurso
 - *expand*, permite expandir instancias y colecciones.
 - *name*, Permite filtrar por nombre del atributo.
