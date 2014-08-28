@@ -18,7 +18,7 @@
   * [[DELETE un cliente|Clientes#wiki-delete-un-cliente]]
 * [[Códigos tributarios]]
   * [[Estructura JSON|Códigos-tributarios#wiki-estructura-json]]
-  * [[GET lista de códigos|Códigos-tributarios#wiki-get-lista-códigos-tributarios]]
+  * [[GET lista de códigos|Códigos-tributarios#wiki-get-lista-de-códigos-tributarios]]
   * [[GET único código|Códigos-tributarios#wiki-get-único-código-tributario]]
 * [[Condiciones de venta]]
 * [[Descuentos]]
