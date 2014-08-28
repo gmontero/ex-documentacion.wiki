@@ -226,7 +226,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   "count": 66
 }
 ```
-## POST un cliente.
+## POST un cliente
 
 * `POST /v1/clients.json`
 
