@@ -1,6 +1,5 @@
 ## Obtener una colección de atributos dinámicos
 
-
 * `GET /v1/dynamic_attributes.json` retornara todos los Atributos dinámicos.
 
 ####Parametros
@@ -113,8 +112,7 @@
   }
 }
 ```
-Obtener detalles de un atributo dinámico
-----------------------------------------
+## Obtener detalles de un atributo dinámico
 
 * `GET /v1/price_lists/3/details.json`
 ```json
@@ -181,8 +179,7 @@ Obtener detalles de un atributo dinámico
   ]
 }
 ```
-Obtener un de detalle de un atributo dinámico
----------------------------------------------
+## Obtener un de detalle de un atributo dinámico
 
 * `GET /v1/dynamic_attributes/8/details/9.json`
 ```json
