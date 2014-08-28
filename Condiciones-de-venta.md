@@ -1,5 +1,24 @@
-Obtener colección de condiciones de venta
------------------------------------------
+## Estructura JSON
+
+Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente estructura:
+```json
+{
+  "href": "https://api.bsale.cl/v1/sale_conditions/1.json",
+  "id": 1,
+  "name": "Al dia",
+  "timeCondition": 7,
+  "timeUnity": 0,
+  "state": 0
+}
+```
+- **href**, url del cliente (String).
+- **id**, identificador único del codigo tributario (Integer).
+- **name**, nombre de la condicion (String).
+- **timeCondition**, tiempo de la condicion (Integer).
+- **timeUnity**, unidad de tiempo de la condicion (Integer).
+- **state**, estado de la condicion indica si esta activa(0) o inactiva(1) (Boolean).
+
+## GET lista de condiciones de venta
 
 * `GET /v1/sale_conditions.json` retornara todas las condiciones de venta.
 
@@ -38,8 +57,7 @@ Obtener colección de condiciones de venta
   ]
 }
 ```
-Obtener una condicion de venta
-------------------------------
+## GET única condicion de venta
 
 * `GET /v1/sale_conditions/1.json` retornara una condicion de venta específica.
 
@@ -52,9 +70,9 @@ Obtener una condicion de venta
   "timeCondition": 7,
   "timeUnity": 0,
   "state": 0
-}```
-Cantidad de condiciones de venta
---------------------------------
+}
+```
+## GET cantidad de condiciones de venta
 
 * `GET /v1/sale_conditions/count.json`
 ```json
