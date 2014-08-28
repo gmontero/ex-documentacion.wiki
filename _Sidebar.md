@@ -22,7 +22,7 @@
   * [[GET único código|Códigos-tributarios#wiki-get-único-código-tributario]]
 * [[Condiciones de venta]]
   * [[Estructura JSON|Condiciones-de-venta#wiki-estructura-json]]
-  * [[GET lista de condiciones|Condiciones-de-ventas#wiki-get-lista-de-condiciones-de-venta]]
+  * [[GET lista de condiciones|Condiciones-de-venta#wiki-get-lista-de-condiciones-de-venta]]
   * [[GET única condicion|Condiciones-de-venta#wiki-get-única-condicion-de-venta]]
   * [[GET cantidad de condiciones|Condiciones-de-venta#wiki-get-cantidad-de-condiciones-de-venta]]
 * [[Descuentos]]
