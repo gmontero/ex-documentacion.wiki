@@ -191,8 +191,7 @@ Se debe enviar un Json con la siguiente esctructura.
   "type": 1,
   "client": {
     "code": "1-9",
-    "city": "Puerto Varas",
-    "company": "Imaginex",
+    "city": "Puerto Varas",S
     "municipality": "comuna",
     "activity": "giro",
     "address": "direccion"
