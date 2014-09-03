@@ -10,6 +10,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   "state": 1,
   "automatic": 0
 }
+```
 - **href**, url del descuento (String).
 - **id**, identificador único del descuento (Integer).
 - **name**, nombre del descuento (String).
