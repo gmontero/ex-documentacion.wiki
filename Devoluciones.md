@@ -1,5 +1,49 @@
-Obtener colección de devoluciones
----------------------------------
+## Estructura JSON
+
+Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente estructura:
+```json
+{
+  "href": "https://api.bsale.cl/v1/returns/1.json",
+  "id": 1,
+  "code": "137615600351",
+  "returnDate": 1376107200,
+  "motive": "Cambio a Factura",
+  "type": 1,
+  "priceAdjustment": 0,
+  "editTexts": 0,
+  "amount": 27541.0,
+  "office": {
+    "href": "https://api.bsale.cl/v1/offices/1.json",
+    "id": "1"
+  },
+  "reference_document": {
+    "href": "https://api.bsale.cl/v1/documents/472.json",
+    "id": "472"
+  },
+  "credit_note": {
+    "href": "https://api.bsale.cl/v1/documents/477.json",
+    "id": "477"
+  },
+  "details": {
+    "href": "https://api.bsale.cl/v1/returns/1/details.json"
+  }
+}
+```
+- **href**, url de la devolución (String).
+- **id**, identificador único de la devolución (Integer).
+- **code**, codigo inter único de la la devolución (String).
+- **returnDate**, fecha de la devolución (Integer).
+- **motive**, razón de por que fue efectuada la devolución (String).
+- **type**, identifica si la forma de pago de la devolución (Integer).
+- **priceAdjustment**, indica si la nota de credito relacionada fue por ajuste de precio No(0) o Si(1) (Boolean).
+- **editTexts**,  indica si la nota de credito relacionada fue por corrección de texto (forma) No(0) o Si(1) (Boolean).
+- **amount**, monto total de la devolución (float).
+- **office**, nodo que indica la relación con la sucursal en la que fue emitida la devolución.
+- **reference_document**, nodo que indica la relación con el documento de referencia que se devuelve.
+- **credit_note**, nodo que indica el documento nota de credito.
+- **details**, nodo que indica los detalles de la devolución.
+
+## GET lista de devoluciones
 
 * `GET /v1/returns.json` retornara todos las devoluciones.
 
@@ -84,8 +128,7 @@ Obtener colección de devoluciones
   ]
 }
 ```
-Obtener una devolución
-----------------------
+## GET única devolución
 
 * `GET /v1/returns/1.json` retornara una devolución específica.
 
@@ -126,8 +169,7 @@ Obtener una devolución
   }
 }
 ```
-Obtener detalles de una devolución
-----------------------------------
+## GET detalles de una devolución
 
 * `GET /v1/returns/1/details.json`
 ```json
@@ -156,8 +198,7 @@ Obtener detalles de una devolución
   ]
 }
 ```
-Obtener un de detalle de una devolución
----------------------------------------
+## GET un de detalle de una devolución
 
 * `GET /v1/returns/1/details/1.json`
 ```json
@@ -170,8 +211,7 @@ Obtener un de detalle de una devolución
   "variantCost": 3200.0
 }
 ```
-Crear una devolución
---------------------
+## POST una devolución
 
 * `POST /v1/returns.json`
 
