@@ -36,7 +36,7 @@
   * [[GET lista de despachos|Despachos#wiki-get-lista-de-despachos]]
   * [[GET único despacho|Despachos#wiki-get-único-despacho]]
   * [[GET detalles|Despachos#wiki-get-detalles-de-un-despacho]]
-  * [[GET detalle único|Despachoss#wiki-get-un-de-detalle-de-un-despacho]]
+  * [[GET detalle único|Despachos#wiki-get-un-de-detalle-de-un-despacho]]
 * [[Devoluciones]]
 * [[Documentos]]
   * [[Estructura JSON|Documentos#wiki-estructura-json]]
