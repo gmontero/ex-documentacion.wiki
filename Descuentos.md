@@ -1,5 +1,23 @@
-Obtener colección de descuentos
--------------------------------
+## Estructura JSON
+
+Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente estructura:
+```json
+{
+  "href": "https://api.bsale.cl/v1/discounts/1.json",
+  "id": 1,
+  "name": "Ajuste Precio",
+  "percentage": "14.3",
+  "state": 1,
+  "automatic": 0
+}
+- **href**, url del descuento (String).
+- **id**, identificador único del descuento (Integer).
+- **name**, nombre del descuento (String).
+- **percentage**, porcentaje del decuento (String).
+- **state**, estado del descuento indica si el descuento esta activo(0) o inactivo (1) (Boolean).
+- **automatic**, indica si el descuento se aplica automaticamente, No(0) o Si (1)(Boolean).
+
+## GET lista de descuentos
 
 * `GET /v1/discounts.json` retornara todos los descuentos.
 
@@ -53,8 +71,7 @@ Obtener colección de descuentos
   ]
 }
 ```
-Obtener una moneda
-------------------
+## GET único descuento
 
 * `GET /v1/discounts/1.json` retornara un descuento específico.
 
@@ -69,8 +86,7 @@ Obtener una moneda
   "automatic": 0
 }
 ```
-Cantidad de descuentos.
------------------------------------
+## GET cantidad de descuentos
 
 * `GET /v1/discounts/count.json`
 ```json
