@@ -1,5 +1,47 @@
-Obtener colección de despachos
-------------------------------
+## Estructura JSON
+
+Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente estructura:
+```json
+{
+  "href": "https://api.bsale.cl/v1/shippings/22.json",
+  "id": 22,
+  "shippingDate": 1370318400,
+  "address": null,
+  "municipality": "",
+  "city": "",
+  "recipient": null,
+  "state": 0,
+  "office": {
+    "href": "https://api.bsale.cl/v1/offices/1.json",
+    "id": "1"
+  },
+  "shipping_type": {
+    "href": "https://api.bsale.cl/v1/shipping_types/1.json",
+    "id": "1"
+  },
+  "guide": {
+    "href": "https://api.bsale.cl/v1/documents/23.json",
+    "id": "23"
+  },
+  "details": {
+    "href": "https://api.bsale.cl/v1/shippings/22/details.json"
+  }
+}
+```
+- **href**, url del despacho (String).
+- **id**, identificador único del despacho (Integer).
+- **shippingDate**, fecha del despacho (Integer).
+- **address**, direccion del despacho (String).
+- **municipality**, comuna del despacho (String).
+- **city**, ciudad del despacho (String).
+- **recipient**, destinatario del despacho (String).
+- **state**, estado del descuento indica si el descuento esta activo(0) o inactivo (1) (Boolean).
+- **office**, nodo que indica la relación con la sucursal en la que fue emitida el despacho.
+- **shipping_type**, nodo que indica la relación con el tipo de despacho.
+- **guide**, nodo que indica el documento guía de despacho.
+- **details**, nodo que indica los detalles del despacho.
+
+## GET lista de despachos
 
 * `GET /v1/shippings.json` retornara todos los despachos.
 
@@ -107,8 +149,7 @@ Obtener colección de despachos
   ]
 }
 ```
-Obtener un despacho
--------------------
+## GET único despacho
 
 * `GET /v1/shippings/22.json` retornara un despacho específico.
 
@@ -148,8 +189,7 @@ Obtener un despacho
   }
 }
 ```
-Obtener detalles de un despacho
--------------------------------
+## GET detalles de un despacho
 
 * `GET /v1/shippings/22/details.json`
 ```json
@@ -169,8 +209,7 @@ Obtener detalles de un despacho
   ]
 }
 ```
-Obtener un de detalle de un despacho
-------------------------------------
+## GET un de detalle de un despacho
 
 * `GET /v1/shippings/22/details/31.json`
 ```json
@@ -182,8 +221,7 @@ Obtener un de detalle de un despacho
   "variantCost": 0.0
 }
 ```
-Crear un despacho
------------------
+## POST un despacho
 
 * `POST /v1/shippings.json`
 
