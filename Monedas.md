@@ -1,5 +1,24 @@
-Obtener colección de monedas
-----------------------------
+## Estructura JSON
+
+Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente estructura:
+```json
+{
+  "href": "https://api.bsale.cl/v1/coins/1.json",
+  "id": 1,
+  "name": "Peso Chileno",
+  "symbol": "$",
+  "decimals": 0,
+  "totalRound": 0
+}
+```
+- **href**, url de la moneda (String).
+- **id**, identificador único de la moneda (Integer).
+- **name**, nombre de la moneda (String).
+- **symbol**, simbolo de la moneda (String).
+- **decimals**, decimales que permite la moneda.
+- **totalRound**, indica si la moneda redondea totales, No(0) o Si (1)(Boolean).
+
+## GET listas de monedas
 
 * `GET /v1/coins.json` retornara todas las monedas.
 
@@ -53,8 +72,7 @@ Obtener colección de monedas
   ]
 }
 ```
-Obtener una moneda
-------------------
+## GET una moneda
 
 * `GET /v1/coins/1.json` retornara una moneda específica.
 
@@ -69,8 +87,7 @@ Obtener una moneda
   "totalRound": 0
 }
 ```
-Cantidad de monedas.
------------------------------------
+## GET cantidad de monedas
 
 * `GET /v1/coins/count.json`
 ```json
