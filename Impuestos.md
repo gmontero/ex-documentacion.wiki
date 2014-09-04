@@ -1,5 +1,28 @@
-Obtener colección de impuestos
-------------------------------
+## Estructura JSON
+
+Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente estructura:
+```json
+{
+  "href": "https://api.bsale.cl/v1/taxes/1.json",
+  "id": 1,
+  "name": "IVA",
+  "percentage": "19.0",
+  "forAllProducts": 0,
+  "ledgerAccount": null,
+  "code": "14",
+  "state": 0
+}
+```
+- **href**, url de la forma de pago (String).
+- **id**, identificador único del impuesto (Integer).
+- **name**, nombre del impuesto (String).
+- **percentage**, porcentaje de impuesto (Float).
+- **forAllProducts**, indica si es aplicado para todos los productos, No(0) o Si (1)(Boolean).
+- **ledgerAccount**, cuenta contable del impuesto (String).
+- **code**, codigo del impuesto (Boolean).
+- **state**, estado del impuesto indica si el impuesto esta activo(0) o inactivo (1) (Boolean).
+
+## GET lista de impuestos
 
 * `GET /v1/taxes.json` retornara todos los impuestos.
 
@@ -51,8 +74,7 @@ Obtener colección de impuestos
   ]
 }
 ```
-Obtener un impuesto
--------------------
+## GET un impuesto
 
 * `GET /v1/taxes/1.json` retornara un impuesto específico.
 
@@ -69,8 +91,7 @@ Obtener un impuesto
   "state": 0
 }
 ```
-Obtener cantidad de impuestos.
------------------------------------
+## GET cantidad de impuestos
 
 * `GET /v1/taxes/count.json`
 ```json
