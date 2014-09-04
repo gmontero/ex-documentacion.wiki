@@ -1,5 +1,38 @@
-Obtener colección de pagos
---------------------------
+## Estructura JSON
+
+Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente estructura:
+```json
+{
+  "href": "https://api.bsale.cl/v1/payments/950.json",
+  "id": 950,
+  "recordDate": null,
+  "amount": "68643.0",
+  "checkDate": null,
+  "checkNumber": null,
+  "checkAmount": "0",
+  "state": 0,
+  "payment_type": {
+    "href": "https://api.bsale.cl/v1/payment_types/1.json",
+    "id": "1"
+  },
+  "office": {
+    "href": "https://api.bsale.cl/v1/offices/2.json",
+    "id": "2"
+  }
+}
+```
+- **href**, url de un pago (String).
+- **id**, identificador único del pago (Integer).
+- **recordDate**, fecha en que se realizo el pago (Integer).
+- **amount**, monto del pago (Float).
+- **checkDate**, fecha del cheque (Integer).
+- **checkNumber**, numero del cheque (Integer).
+- **checkAmount**, monto del cheque (Float).
+- *state*, boolean (0 o 1) indica si el pago esta activos(0) inactivos(1).
+- **payment_type**, nodo que indica la forma de pago en la cual se realizo el pago.
+- **office**, nodo que indica la sucursal donde se realizo el pago.
+
+## GET lista de pagos
 
 * `GET /v1/payments.json` retornara todos los pagos realizados.
 
@@ -101,8 +134,7 @@ Obtener colección de pagos
   ]
 }
 ```
-Obtener un pago
----------------
+## GET un pago
 
 * `GET /v1/payments/950.json` retornara un pago específico.
 
@@ -127,8 +159,7 @@ Obtener un pago
   }
 }
 ```
-Obtener pagos agrupados por forma de pago
------------------------------------------
+## GET pagos agrupados por forma de pago
 
 * `GET /v1/payments/group_payment_types.json` retornara todos los pagos realizados.
 
@@ -305,8 +336,7 @@ Obtener pagos agrupados por forma de pago
 ```
 
 
-Obtener cantidad de pagos.
---------------------------
+## GET cantidad de pagos
 
 * `GET /v1/payments/count.json`
 ```json
