@@ -209,7 +209,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   ]
 }
 ```
-## GET un de detalle de un despacho
+## GET un detalle de un despacho
 
 * `GET /v1/shippings/22/details/31.json`
 ```json

@@ -198,7 +198,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   ]
 }
 ```
-## GET un de detalle de una devolución
+## GET un detalle de una devolución
 
 * `GET /v1/returns/1/details/1.json`
 ```json

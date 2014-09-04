@@ -1,5 +1,30 @@
-Obtener colección de listas de precio
--------------------------------------
+## Estructura JSON
+
+Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente estructura:
+```json
+{
+  "href": "https://localhost:9292/v1/price_lists/3.json",
+  "id": "3",
+  "name": "LISTA USD",
+  "description": null,
+  "state": 0,
+  "coin": {
+    "href": "https://localhost:9292/v1/coins/3.json",
+    "id": "3"
+  },
+  "details": {
+    "href": "https://localhost:9292/v1/price_lists/3/details.json"
+  }
+}
+```
+- **href**, url de la lista de precio (String).
+- **id**, identificador único de la lista de precio (Integer).
+- **name**, nombre de la lista de precio (String).
+- **state**, estado de la lista de precio indica si esta activo(0) o inactivo (1) (Boolean).
+- **coin**, nodo que indica la moneda que utiliza la lista de precio.
+- **details**, nodo que indica los detalles de la lista de precio.
+
+## GET listas de precio
 
 * `GET /v1/price_lists.json` retornara todas las listas de precio.
 
@@ -73,8 +98,7 @@ Obtener colección de listas de precio
   ]
 }
 ```
-Obtener una lista de precio
----------------------------
+## GET una lista de precio
 
 * `GET /v1/price_lists/3.json` retornara un cliente específico.
 
@@ -103,8 +127,7 @@ Obtener una lista de precio
   }
 }
 ```
-Obtener detalles de una lista de precio
----------------------------------------
+## GET detalles de una lista de precio
 
 * `GET /v1/price_lists/3/details.json`
 ```json
@@ -146,8 +169,7 @@ Obtener detalles de una lista de precio
   "next": "https://localhost:9292/v1/price_lists/3/details.json?limit=25\u0026offset=25"
 }
 ```
-Obtener un de detalle de una lista de precio
---------------------------------------------
+## GET un detalle de una lista de precio
 
 * `GET /v1/price_lists/3/details/349.json`
 ```json
@@ -159,8 +181,7 @@ Obtener un de detalle de una lista de precio
   "variantValue": "1.0"
 }
 ```
-Cantidad de clientes.
------------------------------
+## GET cantidad de listas de precio
 
 * `GET /v1/price_lists/count.json`
 ```json
@@ -168,8 +189,7 @@ Cantidad de clientes.
   "count": 3
 }
 ```
-Modifica un de detalle de una lista de precio
----------------------------------------------
+## PUT un detalle de una lista de precio
 
 * `PUT /v1/price_lists/19/details/1412.json`
 
