@@ -18,7 +18,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - **decimals**, decimales que permite la moneda.
 - **totalRound**, indica si la moneda redondea totales, No(0) o Si (1)(Boolean).
 
-## GET listas de monedas
+## GET lista de monedas
 
 * `GET /v1/coins.json` retornara todas las monedas.
 
