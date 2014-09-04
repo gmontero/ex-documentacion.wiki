@@ -1,5 +1,78 @@
-Obtener colección de documentos de tercero
-------------------------------------------
+## Estructura JSON
+
+Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente estructura:
+```json
+{
+  "href": "https://api.bsale.cl/v1/third_pary_documents/38.json",
+  "id": 38,
+  "codeSii": "34",
+  "emissionDate": 1330657200,
+  "number": 1179981,
+  "clientCode": "89862200-2",
+  "clientActivity": "LAN AIRLINES S.A.",
+  "exemptAmount": 66488.0,
+  "netAmount": 66488.0,
+  "iva": 19.0,
+  "ivaAmount": 0.0,
+  "ivaOutOfTimeAmount": 0.0,
+  "specificTaxCode": null,
+  "specificTaxAmount": "0",
+  "additionalTaxAmount": null,
+  "ivaNotRecoverableAmount": 0.0,
+  "totalAmount": 66488.0,
+  "bookType": "compra",
+  "reportedSii": 0,
+  "thirdSii": 0,
+  "month": 4,
+  "year": 2012,
+  "specificTaxRate": null,
+  "canceled": 0,
+  "ivaAmountWithheld": 0.0,
+  "addBook": 1,
+  "urlPdf": null,
+  "fixedAssetAmount": 0.0,
+  "liquidationCode": null,
+  "commissionTotalNetAmount": 0,
+  "commissionTotalExemptAmount": 0,
+  "commissionTotalIvaAmount": 0,
+  "docsCount": 0
+}
+```
+- **href**, url del documento (String).
+- **id**, identificador único del documento (Integer).
+- **codeSii**, codigo tributario del documento (String).
+- **emissionDate**, fecha de emision del documento (Integer).
+- **number**, folio del documento (Integer).
+- **clientCode**, rut del cliente (String).
+- **clientActivity**, razon social del cliente (String).
+- **exemptAmount**, monto exento del documento (Float).
+- **netAmount**, monto neto del documento (Float).
+- **iva**, porcentaje de IVA (Float).
+- **ivaAmount**, monto iva del documento (Float).
+- **ivaOutOfTimeAmount**, monto iva fueza de plazo del documento (Float).
+- **specificTaxCode**, codigo del impuesto especifico (String).
+- **specificTaxAmount**, monto del impuesto especifico (String).
+- **additionalTaxAmount**, monto de impuestos adicionales (String).
+- **ivaNotRecoverableAmount**, monto de iva no recuperable (Float).
+- **totalAmount**, monto total del documento.
+- **bookType**, tipo de libro al que pertenece el documento (String).
+- **reportedSii**, indica si el documento fue infomado al SII, 0 es correcto, 1 es enviado, 2 es rechazado (Integer).
+- **thirdSii**, indica si el documento es de compra No(0) Si(1) (Boolean).
+- **month**, mes al cual pertenece el documento (Integer).
+- **year**, año al cual pertenece el documento (Integer).
+- **specificTaxRate**, tasa de impuesto especifico (String).
+- **canceled**, indica si el documento esta anulado No(0) Si(1) (Boolean).
+- **ivaAmountWithheld**, monto de iva retenido (Float).
+- **addBook**, indica si el documento fue agregado al libro No(0) Si(1) (Boolean).
+- **urlPdf**, url pdf del documento (String).
+- **fixedAssetAmount**, monto del activo fijo (Float).
+- **liquidationCode**, rut de liquidacion (String).
+- **commissionTotalNetAmount**, monto total neto de la comision (Float).
+- **commissionTotalExemptAmount**, monto total exento de la comision (Float).
+- **commissionTotalIvaAmount**, monto total iva de la comision (Float).
+- **docsCount**, cantidad de documentos (Integer).
+
+## GET lista de documentos de terceros
 
 * `GET /v1/third_pary_documents.json` retornara todos los documentos de terceros.
 
@@ -138,8 +211,7 @@ Obtener colección de documentos de tercero
   ]
 }
 ```
-Obtener un documento de tercero
--------------------------------
+## GET un documento de tercero
 
 * `GET /v1/third_pary_documents/38.json` retornara un documento específico.
 
