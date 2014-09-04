@@ -1,5 +1,38 @@
-Obtener colección de formas de pago
------------------------------------
+## Estructura JSON
+
+Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente estructura:
+```json
+{
+  "href": "https://api.bsale.cl/v1/payment_types/1.json",
+  "id": 1,
+  "name": "Deposito en Cuenta Corriente",
+  "isVirtual": 1,
+  "isCheck": 0,
+  "maxCheck": null,
+  "isCreditNote": 0,
+  "isClientCredit": 0,
+  "isCash": 0,
+  "isCreditMemo": 0,
+  "state": 0,
+  "maxClientCuota": 0,
+  "ledgerAccount": null
+}
+```
+- **href**, url de la forma de pago (String).
+- **id**, identificador único de la forma de pago (Integer).
+- **name**, nombre de la forma de pago (String).
+- **isVirtual**, indica si se puede trabajar con la forma de pago en la web (el cheque no puede), No(0) o Si (1) (Boolean).
+- **isCheck**, indica si la forma de pago es cheque, No(0) o Si (1)(Boolean).
+- **maxCheck**, indica el maximo de cheques permitidos (Integer).
+- **isCreditNote**, indica si la forma de pago es una nota de credito, No(0) o Si (1)(Boolean).
+- **isClientCredit**, indica si la forma de pago es credito para un cliente, No(0) o Si (1)(Boolean).
+- **isCash**, indica si la forma de pago es efectivo, No(0) o Si (1)(Boolean)..
+- **isCreditMemo**, indica si la forma de pago es un abono, No(0) o Si (1)(Boolean)..
+- **state**, estado de la forma de pago activo(0) o inactivo (1) (Boolean).
+- **maxClientCuota**, indica el maximo de cuotas disponibles para un cliente (Integer).
+- **ledgerAccount**, indica la cuenta contable de la forma de pago (String).
+
+## GET lista de formas de pago
 
 * `GET /v1/payment_types.json` retornara todos los tipos de producto.
 
@@ -75,8 +108,7 @@ Obtener colección de formas de pago
   ]
 }
 ```
-Obtener una forma de pago
--------------------------
+## GET una forma de pago
 
 * `GET /v1/payment_types/1.json` retornara una forma de pago específica.
 
@@ -98,8 +130,7 @@ Obtener una forma de pago
   "ledgerAccount": null
 }
 ```
-Cantidad de formas de pago.
---------------------------
+## GET cantidad de formas de pago
 
 * `GET /v1/payment_types/count.json`
 ```json
