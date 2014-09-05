@@ -1,5 +1,41 @@
-Obtener colección de sucursales
--------------------------------
+## Estructura JSON
+
+Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente estructura:
+```json
+{
+  "href": "https://api.bsale.cl/v1/offices/1.json",
+  "id": 1,
+  "name": "Tienda Online",
+  "description": "",
+  "address": "",
+  "latitude": "",
+  "longitude": "",
+  "isVirtual": 1,
+  "country": null,
+  "municipality": "",
+  "city": null,
+  "zipCode": null,
+  "costCenter": "",
+  "state": 1,
+  "imagestionCellarId": 0
+}
+```
+- **href**, url de la sucursal (String).
+- **id**, identificador único de al sucursal (Integer).
+- **name**, nombre de la sucursal (String).
+- **description**, descripcion de la sucursal (String).
+- **address**, dirección de la sucursal (String).
+- **latitude**, latitud de la sucursal (String).
+- **longitude**, longuitud la sucursal (String).
+- **isVirtual**, indica si la sucursal estara disponible para trabajar en una pagian web No(0) o Si (1) (Boolean).
+- **municipality**, comuna de la sucursal (String).
+- **city**, ciudad de la sucursal (String).
+- **zipCode**, código postas de la sucursal (String).
+- **costCenter**, centro de costo de la sucursal (String).
+- **state**, estado de la sucursal activo(0) o inactivo (1) (Boolean).
+- **imagestionCellarId**, identificador de la bodega en imagestion (Integer).
+
+## GET lista de sucursales
 
 * `GET /v1/offices.json` retornara todas las sucursales.
 
@@ -102,8 +138,7 @@ Obtener colección de sucursales
   ]
 }
 ```
-Obtener una sucursal
---------------------
+## GET una sucursal
 
 * `GET /v1/offices/1.json` retornara una sucursal específica.
 
@@ -127,8 +162,7 @@ Obtener una sucursal
   "imagestionCellarId": 0
 }
 ```
-Cantidad de sucursales
-----------------------
+## GET cantidad de sucursales
 
 * `GET /v1/offices/count.json`
 ```json
@@ -136,8 +170,7 @@ Cantidad de sucursales
   "count": 4
 }
 ```
-Crea una sucursal
------------------
+## POST una sucursal
 
 * `POST /v1/offices.json`
 
@@ -177,8 +210,7 @@ Se debe enviar un Json con la siguiente esctructura.
   "imagestionCellarId": 0
 }
 ```
-Modifica una sucursal
----------------------
+## PUT una sucursal
 
 * `PUT /v1/offices/5.json`
 
@@ -210,8 +242,7 @@ Se debe enviar un Json con la siguiente esctructura.
   "imagestionCellarId": 0
 }
 ```
-Eliminar una sucursal virtualmente (desactivar)
------------------------------------------------
+## DELETE una sucursal virtualmente
 
 * `DELETE /v1/offices/5.json` cambia el estado de la sucursal.
 ```json
