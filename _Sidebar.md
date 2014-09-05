@@ -105,7 +105,7 @@
   * [[POST una recepción|Stocks#wiki-post-una-recepción-de-stock]]
   * [[GET consumos|Stocks#wiki-get-consumos-de-stock]]
   * [[GET único consumo|Stocks#wiki-get-un-consumo]]
-  * [[GET detalles consumo|Stocks#wiki-get-detalles-de-consumo]]
+  * [[GET detalles consumo|Stocks#wiki-get-detalles-de-un-consumo]]
   * [[GET único detalle consumo|Stocks#wiki-get-un-de-detalle-de-un-consumo]]
   * [[POST un consumo|Stocks#wiki-post-un-consumo-de-stock]]
 * [[Sucursales]]
