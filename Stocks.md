@@ -1,5 +1,28 @@
-Obtener colección de stocks
----------------------------
+## Estructura JSON
+
+Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente estructura:
+```json
+{
+  "href": "https://api.bsale.cl/v1/stocks/629.json",
+  "id": 629,
+  "quantity": 60.36,
+  "variant": {
+    "href": "https://api.bsale.cl/v1/variants/351.json",
+    "id": "351"
+  },
+  "office": {
+    "href": "https://api.bsale.cl/v1/offices/2.json",
+    "id": "2"
+  }
+}
+```
+- **href**, url del producto (String).
+- **id**, identificador único del producto (Integer).
+- **quantity**, cantidad de la variante (Integer).
+- **variant**, nodo que indica la relación con la variante.
+- **office**, nodo que indica la relación con la sucursal.
+
+## GET lista de stocks
 
 * `GET /v1/stocks.json` retornara todos los stocks.
 
@@ -55,8 +78,7 @@ Obtener colección de stocks
   ]
 }
 ```
-Obtener un stock
-----------------
+## GET un stock
 
 * `GET /v1/stocks/629.json` retornara un stock específico.
 
@@ -84,8 +106,7 @@ Obtener un stock
   }
 }
 ```
-Obtener recepciones de stock
-----------------------------
+## GET recepciones de stock
 
 * `GET /v1/stocks/receptions.json` retornara todos las recepciones.
 
@@ -170,8 +191,7 @@ Obtener recepciones de stock
   ]
 }
 ```
-Obtener una recepcion
----------------------
+## GET una recepción
 
 * `GET /v1/stocks/receptions/12.json` retorna una recepcion específica.
 
@@ -204,8 +224,7 @@ Obtener una recepcion
   }
 }
 ```
-Obtener detalles de una recepcion
----------------------------------
+## GET detalles de una recepción
 
 * `GET /v1/stocks/receptions/12/details.json`
 ```json
@@ -254,8 +273,7 @@ Obtener detalles de una recepcion
   ]
 }
 ```
-Obtener un de detalle de una recepcion
---------------------------------------
+## GET un de detalle de una recepción
 
 * `GET /v1/stocks/receptions/12/details/65.json`
 ```json
@@ -272,8 +290,7 @@ Obtener un de detalle de una recepcion
   }
 }
 ```
-Crear una recepcion de stock
----------------------------
+## POST una recepción de stock
 
 * `POST /v1/stocks/receptions.json`
 
@@ -314,8 +331,7 @@ Se debe enviar un Json con la siguiente esctructura.
   "internalDispatchId": 0
 }
 ```
-Obtener consumos de stock
--------------------------
+## GET consumos de stock
 
 * `GET /v1/stocks/consumptions.json` retornara todos las recepciones.
 
@@ -390,8 +406,7 @@ Obtener consumos de stock
   ]
 }
 ```
-Obtener un consumo
-------------------
+## GET un consumo
 
 * `GET /v1/stocks/consumptions/1.json` retorna un consumo específico.
 
@@ -421,8 +436,7 @@ Obtener un consumo
   }
 }
 ```
-Obtener detalles de un consumo
-------------------------------
+## GET detalles de un consumo
 
 * `GET /v1/stocks/consumptions/1/details.json`
 ```json
@@ -457,8 +471,7 @@ Obtener detalles de un consumo
   ]
 }
 ```
-Obtener un de detalle de un consumo
------------------------------------
+## GET un de detalle de un consumo
 
 * `GET /v1/stocks/consumptions/1/details/1.json`
 ```json
@@ -474,8 +487,7 @@ Obtener un de detalle de un consumo
   }
 }
 ```
-Crear un consumo de stock
--------------------------
+## POST un consumo de stock
 
 * `POST /v1/stocks/receptions.json`
 
