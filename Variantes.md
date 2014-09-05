@@ -1,5 +1,51 @@
-Obtener colección de variantes
-------------------------------
+## Estructura JSON
+
+Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente estructura:
+```json
+{
+  "href": "https://api.bsale.cl/v1/variants/101.json",
+  "id": 101,
+  "description": " Sitio Web",
+  "unlimitedStock": 1,
+  "allowNegativeStock": 0,
+  "state": 0,
+  "barCode": "6584",
+  "code": "6584",
+  "imagestionCenterCost": null,
+  "imagestionAccount": null,
+  "imagestionConceptCod": null,
+  "imagestionProyectCod": null,
+  "imagestionCategoryCod": 0,
+  "imagestionProductId": 0,
+  "serialNumber": 0,
+  "prestashopCombinationId": 0,
+  "prestashopValueId": 0,
+  "product": {
+    "href": "https://api.bsale.cl/v1/products/26.json",
+    "id": "26"
+  }
+}
+```
+- **href**, url de la variante (String).
+- **id**, identificador único de la variante (Integer).
+- **description**, nombre de la variante (String).
+- **unlimitedStock**, indica si la variante posee stock ilimitado No(0) o Si (1) (Boolean).
+- **allowNegativeStock**, indica si la variante permite stock negativo No(0) o Si (1) (Boolean).
+- **state**, estado de la variante activo(0) o inactivo (1) (Boolean).
+- **barCode**, codigo de barras de la variante (String) .
+- **code**, SKU de la variante (String) .
+- **imagestionCenterCost**, centro de costo imagestion (String).
+- **imagestionAccount**, cuenta imagestion (String).
+- **imagestionConceptCod**, concepto imagestion (String).
+- **imagestionProyectCod**, proyecto imagestion (String).
+- **imagestionCategoryCod**, categoria imagestion (Integer).
+- **imagestionProductId**, producto imagestion (Integer).
+- **serialNumber**, numero de serie del producto (Integer).
+- **prestashopCombinationId**, identificador en prestashop (Integer).
+- **prestashopValueId**, identificador en prestashop (Integer).
+- **product**, nodo que indica la relación con el producto.
+
+## GET lista de variantes
 
 * `GET /v1/variants.json` retornara todas las variantes.
 
@@ -127,8 +173,7 @@ Obtener colección de variantes
   ]
 }
 ```
-Obtener una variante
---------------------
+## GET una variante
 
 * `GET /v1/variants/101.json` retornara una variante específica.
 
@@ -166,8 +211,7 @@ Obtener una variante
   }
 }
 ```
-Cantidad de variantes
----------------------
+## GET Cantidad de variantes
 
 * `GET /v1/variants/count.json`
 ```json
@@ -218,8 +262,7 @@ Se debe enviar un Json con la siguiente esctructura.
   "id": 208
 }
 ```
-Modifica una variante
----------------------
+## PUT una variante
 
 * `PUT /v1/variants/208.json`
 
@@ -256,8 +299,7 @@ Se debe enviar un Json con la siguiente esctructura.
   "id": 208
 }
 ```
-Eliminar una variante virtualmente (desactivar).
-----------------------------------------------
+## DELETE una variante virtualmente
 
 * `DELETE /v1/variants/208.json` cambia el estado de la variante.
 ```json
