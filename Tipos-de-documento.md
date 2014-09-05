@@ -1,5 +1,54 @@
-Obtener colección de tipos de documento
----------------------------------------
+## Estructura JSON
+
+Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente estructura:
+```json
+{
+  "href": "https://api.bsale.cl/v1/document_types/1.json",
+  "id": 1,
+  "name": "NOTA VENTA",
+  "initialNumber": 1,
+  "codeSii": "",
+  "isElectronicDocument": 0,
+  "breakdownTax": 1,
+  "use": 0,
+  "isSalesNote": 1,
+  "isExempt": 0,
+  "restrictsTax": 0,
+  "useClient": 1,
+  "messageBodyFormat": null,
+  "thermalPrinter": 1,
+  "state": 0,
+  "copyNumber": 3,
+  "isCreditNote": 0,
+  "continuedHigh": 0,
+  "ledgerAccount": null,
+  "ipadPrint": 0,
+  "ipadPrintHigh": "0"
+}
+```
+- **href**, url del tipo de documento (String).
+- **id**, identificador único del tipo de documento (Integer).
+- **name**, nombre del del tipo de documento (String).
+- **initialNumber**, folio inicial del tipo de documento (Integer).
+- **codeSii**, código tributario del tipo de documento (String).
+- **isElectronicDocument**, indica si el tipo de documento es electronico No(0) o Si(1) (Boolean).
+- **breakdownTax**, indica si el tipo de documento desglosa impuesto No(0) o Si(1) (Boolean).
+- **use**, indica si el uso que se le da al tipo de documento venta(0), devolución(1), despacho(2), liquidación(3) (Integer),
+- **isSalesNote**, indica si el tipo de documento es una nota de venta No(0) o Si(1) (Boolean).
+- **isExempt**, indica si el tipo de documento es exento No(0) o Si(1) (Boolean).
+- **restrictsTax**, indica si el tipo de documento restringe impuestos No(0) o Si(1) (Boolean).
+- **useClient**, indica si el tipo de documento requiere un cliente No(0) o Si(1) (Boolean).
+- **messageBodyFormat**, formato del tipo de documento (String).
+- **thermalPrinter**, indica si el tipo de documento es impreso en impresora térmica No(0) o Si(1) (Boolean).
+- **state**, estado del tipo de documento activo(0) o inactivo (1) (Boolean).
+- **copyNumber**, numero de copias del tipo de documento (Integer)
+- **isCreditNote**, indica si el tipo de documento es una nota de credito No(0) o Si(1) (Boolean).
+- **continuedHigh**, indica si el tipo de documento se imprime con alto continuo No(0) o Si(1) (Boolean).
+- **ledgerAccount**, cuenta contable del tipo de documento (String).
+- **ipadPrint**, configuración para Ipad (Boolean).
+- **ipadPrintHigh**, configuración para Ipad (Boolean).
+
+## GET lista de tipos de documento
 
 * `GET /v1/document_types.json` retornara todos los tipos de documento.
 
@@ -110,8 +159,7 @@ Obtener colección de tipos de documento
   ]
 }
 ```
-Obtener un tipo de documento
-----------------------------
+## GET un tipo de documento
 
 * `GET /v1/document_types/1.json` retornara un tipo de libro específico.
 
@@ -149,8 +197,7 @@ Obtener un tipo de documento
   "ipadPrintHigh": "0"
 }
 ```
-Cantidad de tipos de libro
-----------------------------------
+## GET cantidad de tipos de documento
 
 * `GET /v1/document_types/count.json`
 ```json
