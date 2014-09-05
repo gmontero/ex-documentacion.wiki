@@ -1,5 +1,26 @@
-Obtener colección de tipos de producto
---------------------------------------
+## Estructura JSON
+
+Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente estructura:
+```json
+{
+  "href": "https://api.bsale.cl/v1/product_types/2.json",
+  "id": 2,
+  "name": "APPS Recurrente",
+  "isEditable": 1,
+  "state": 0,
+  "imagestionCategoryId": 0,
+  "prestashopCategoryId": 0
+}
+```
+- **href**, url del tipo de producto (String).
+- **id**, identificador único del tipo de producto (Integer).
+- **name**, nombre del del tipo de producto (String).
+- **isEditable**, indica si el tipo de producto es editable No(0) o Si (1) (Boolean)..
+- **state**, estado del tipo de producto activo(0) o inactivo (1) (Boolean).
+- **imagestionCategoryId**, identificador en imagestion (Integer).
+- **prestashopCategoryId**, identificador en prestashop (Integer) .
+
+## GET lista de tipos de producto
 
 * `GET /v1/product_types.json` retornara todos los tipos de producto.
 
@@ -91,8 +112,7 @@ Obtener colección de tipos de producto
   ]
 }
 ```
-Obtener un tipo de producto
----------------------------
+## GET un tipo de producto
 
 * `GET /v1/product_types/2.json` retornara un tipo de producto específico.
 
@@ -109,8 +129,7 @@ Obtener un tipo de producto
 }
 ```
 
-Obtener productos de un tipo de producto
-----------------------------------------
+## GET productos de un tipo de producto
 
 * `GET /v1/product_types/3/products.json`
 ```json
@@ -162,8 +181,7 @@ Obtener productos de un tipo de producto
 }
 ```
 
-Cantidad de tipos de producto.
---------------------------
+## GET cantidad de tipos de producto
 
 * `GET /v1/product_types/count.json`
 ```json
