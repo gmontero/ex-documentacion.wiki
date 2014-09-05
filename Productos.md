@@ -1,5 +1,43 @@
-Obtener colección de productos
-------------------------------
+## Estructura JSON
+
+Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente estructura:
+```json
+{
+  "href": "https://api.bsale.cl/v1/products/62.json",
+  "id": 62,
+  "name": "Activox Desarrollo Controles de Cambio",
+  "description": "",
+  "classification": 1,
+  "ledgerAccount": "",
+  "costCenter": "",
+  "allowDecimal": 1,
+  "stockControl": 0,
+  "printDetailPack": 0,
+  "state": 0,
+  "prestashopProductId": 0,
+  "presashopAttributeId": 0,
+  "product_type": {
+    "href": "https://api.bsale.cl/v1/product_types/4.json",
+    "id": "4"
+  }
+}
+```
+- **href**, url del producto (String).
+- **id**, identificador único del producto (Integer).
+- **name**, nombre del producto (String).
+- **description**, descripción del producto (String).
+- **classification**, indica la clase del producto 0 es producto, 1 es servicio y 3 si es un pack o promocion(Integer).
+- **ledgerAccount**, cuenta contable del producto (String).
+- **costCenter**, centro de costo del producto (String).
+- *allowDecimal*, indica si el producto permite trabajar con decimales No(0) o Si (1) (Boolean).
+- **stockControl**, indica si el producto controlara strock No(0) o Si (1) (Boolean).
+- **printDetailPack**, indica si se muestra el detalle del pack No(0) o Si (1) (Boolean).
+- **state**, estado del producto activo(0) o inactivo (1) (Boolean).
+- **prestashopProductId**, identificador del producto en prestashop en el caso de existir la integración.
+- **presashopAttributeId**, identificador del producto en prestashop en el caso de existir la integración.
+- **product_type**, nodo que indica la relación con el tipo de producto.
+
+## GET lista de productos
 
 * `GET /v1/products.json` retornara todos los productos.
 
@@ -90,8 +128,7 @@ Obtener colección de productos
   ]
 }
 ```
-Obtener un producto
--------------------
+## GET un producto
 
 * `GET /v1/products/62.json` retornara un producto específico.
 
@@ -125,8 +162,7 @@ Obtener un producto
   }
 }
 ```
-Obtener variantes de un producto
---------------------------------
+## GET variantes de un producto
 
 * `GET /v1/products/62/variants.json`
 ```json
@@ -162,8 +198,7 @@ Obtener variantes de un producto
   ]
 }
 ```
-Cantidad de productos
----------------------
+## GET cantidad de productos
 
 * `GET /v1/products/count.json`
 ```json
@@ -171,8 +206,7 @@ Cantidad de productos
   "count": 53
 }
 ```
-Crea un producto
-----------------
+## POST un producto
 
 * `POST /v1/clients.json`
 
@@ -209,8 +243,7 @@ Se debe enviar un Json con la siguiente esctructura.
   "allowDecimal": 0
 }
 ```
-Modifica un producto
---------------------
+## PUT un producto
 
 * `PUT /v1/products/67.json`
 
@@ -243,8 +276,7 @@ Se debe enviar un Json con la siguiente esctructura.
   "allowDecimal": 0
 }
 ```
-Eliminar un producto virtualmente (desactivar).
-----------------------------------------------
+## DELETE un producto virtualmente
 
 * `DELETE /v1/products/97.json` cambia el estado del producto.
 ```json
