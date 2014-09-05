@@ -1,5 +1,24 @@
-Obtener colección de tipos de libro
------------------------------------
+## Estructura JSON
+
+Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente estructura:
+```json
+{
+  "href": "https://api.bsale.cl/v1/book_types/1.json",
+  "id": 1,
+  "name": "Libro Venta",
+  "dteProcess": "Venta",
+  "code": "0",
+  "state": 1
+}
+```
+- **href**, url del tipo de libro (String).
+- **id**, identificador único del tipo de libro (Integer).
+- **name**, nombre del del tipo de libro (String).
+- **dteProcess**, proceso al que pertenece el tipo de libro (String).
+- **code**, código interno del tipo de libro (String).
+- **state**, estado del tipo de documento activo(0) o inactivo (1) (Boolean).
+
+## GET lista de tipos de libro
 
 * `GET /v1/book_types.json` retornara todos los tipos de libro.
 
@@ -54,8 +73,7 @@ Obtener colección de tipos de libro
   ]
 }
 ```
-Obtener un tipo de libro
-------------------------
+## GET un tipo de libro
 
 * `GET /v1/book_types/1.json` retornara un tipo de libro específico.
 
@@ -70,8 +88,7 @@ Obtener un tipo de libro
   "state": 1
 }
 ```
-Cantidad de tipos de libro.
------------------------------------
+## GET cantidad de tipos de libro
 
 * `GET /v1/book_types/count.json`
 ```json
