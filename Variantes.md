@@ -219,8 +219,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   "count": 165
 }
 ```
-Crea un cliente.
---------------------
+## POST una variante
 
 * `POST /v1/variants.json`
 
