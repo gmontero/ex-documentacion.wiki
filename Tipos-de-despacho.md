@@ -1,5 +1,24 @@
-Obtener colección de tipos de despacho
---------------------------------------
+## Estructura JSON
+
+Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente estructura:
+```json
+{
+  "href": "https://api.bsale.cl/v1/shipping_types/6.json",
+  "id": 6,
+  "name": "Otros traslados no venta",
+  "codeSii": 6,
+  "useDestinationOffice": 0,
+  "state": 0
+}
+```
+- **href**, url del tipo de despacho (String).
+- **id**, identificador único del tipo de despacho (Integer).
+- **name**, nombre del tipo de despacho (String).
+- **codeSii**, código sii del tipo de despacho (String).
+- **useDestinationOffice**, indica si el tipo de despacho requiere una sucursal de destino No(0) o Si (1) (Boolean).
+- **state**, estado del tipo de despacho activo(0) o inactivo (1) (Boolean).
+
+## GET lista de tipos de despacho
 
 * `GET /v1/shipping_types.json` retornara todos los tipos de libro.
 
@@ -101,8 +120,7 @@ Obtener colección de tipos de despacho
   ]
 }
 ```
-Obtener un tipo de despacho
----------------------------
+## GET un tipo de despacho
 
 * `GET /v1/shipping_types/6.json` retornara un tipo de despacho específico.
 
