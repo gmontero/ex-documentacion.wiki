@@ -100,7 +100,7 @@
   * [[GET único stock|Stocks#wiki-get-un-stock]]
   * [[GET recepciones|Stocks#wiki-get-recepciones-de-stock]]
   * [[GET única recepción|Stocks#wiki-get-una-recepción]]
-  * [[GET detalles recepción|Stocks#wiki-detalles-de-una-recepción]]
+  * [[GET detalles recepción|Stocks#wiki-get-detalles-de-una-recepción]]
   * [[GET único detalle recepción|Stocks#wiki-get-un-de-detalle-de-una-recepción]]
   * [[POST una recepción|Stocks#wiki-post-una-recepción-de-stock]]
   * [[GET consumos|Stocks#wiki-get-consumos-de-stock]]
