@@ -86,6 +86,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - *clientid*, filtra documentos por el cliente.
 - *officeid*, filtra documentos por la sucursal.
 - *saleconditionid*, filtra documentos por la condicion de venta.
+- **informedsii**, filtra documentos si fue declarado en el SII, 0 es correcto, 1 es enviado, 2 es rechazado (Integer).
 - *state*, boolean (0 o 1) indica si los documentos estan activos(0) inactivos (1).
 
 ####Ejemplos
