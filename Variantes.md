@@ -32,13 +32,13 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - **unlimitedStock**, indica si la variante posee stock ilimitado No(0) o Si (1) (Boolean).
 - **allowNegativeStock**, indica si la variante permite stock negativo No(0) o Si (1) (Boolean).
 - **state**, estado de la variante activo(0) o inactivo (1) (Boolean).
-- **barCode**, codigo de barras de la variante (String) .
+- **barCode**, código de barras de la variante (String) .
 - **code**, SKU de la variante (String) .
 - **imagestionCenterCost**, centro de costo imagestion (String).
 - **imagestionAccount**, cuenta imagestion (String).
 - **imagestionConceptCod**, concepto imagestion (String).
 - **imagestionProyectCod**, proyecto imagestion (String).
-- **imagestionCategoryCod**, categoria imagestion (Integer).
+- **imagestionCategoryCod**, categoría imagestion (Integer).
 - **imagestionProductId**, producto imagestion (Integer).
 - **serialNumber**, numero de serie del producto (Integer).
 - **prestashopCombinationId**, identificador en prestashop (Integer).
@@ -51,16 +51,16 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 ####Parametros
 
-- *limit*, limita la cantidad de items de una respuesta JSON, si no se envia el limit es 25.
-- *offset*, permite paginar los items de una respuesta JSON, si no se envia el offset es 0.
-- *fields*, solo devolver atributos especificos de un recurso
+- *limit*, limita la cantidad de items de una respuesta JSON, si no se envía el limit es 25.
+- *offset*, permite paginar los items de una respuesta JSON, si no se envía el offset es 0.
+- *fields*, solo devolver atributos específicos de un recurso
 - *expand*, permite expandir instancias y colecciones.
 - *description*, Permite filtrar por nombre de la variante.
-- *barcode*, filtra por codigo de barra del producto.
-- *code*, filtra por codigo del producto.
+- *barcode*, filtra por código de barra del producto.
+- *code*, filtra por código del producto.
 - *serialnumber*, filtra los clientes por email.
 - *productid*, recupera los clientes con forma de pago.
-- *state*, boolean (0 o 1) indica si los clientes estan activos(0) inactivos (1).
+- *state*, boolean (0 o 1) indica si los clientes están activos(0) inactivos (1).
 
 ####Ejemplos
 
@@ -223,7 +223,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `POST /v1/variants.json`
 
-Se debe enviar un Json con la siguiente esctructura.
+Se debe enviar un Json con la siguiente estructura.
 ```json
 {
   "unlimitedStock": 0,
@@ -265,7 +265,7 @@ Se debe enviar un Json con la siguiente esctructura.
 
 * `PUT /v1/variants/208.json`
 
-Se debe enviar un Json con la siguiente esctructura.
+Se debe enviar un Json con la siguiente estructura.
 ```json
 {
   "id": 208,
