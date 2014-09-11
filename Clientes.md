@@ -55,17 +55,17 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 ####Parametros
 
-- *limit*, limita la cantidad de items de una respuesta JSON, si no se envia el limit es 25.
-- *offset*, permite paginar los items de una respuesta JSON, si no se envia el offset es 0.
-- *fields*, solo devolver atributos especificos de un recurso
+- *limit*, limita la cantidad de items de una respuesta JSON, si no se envía el limit es 25.
+- *offset*, permite paginar los items de una respuesta JSON, si no se envía el offset es 0.
+- *fields*, solo devolver atributos específicos de un recurso
 - *expand*, permite expandir instancias y colecciones.
 - *code*, Permite filtrar por rut del cliente.
 - *firstname*, filtra los clientes por nombre.
 - *lastname*, filtra los clientes por apellido.
 - *email*, filtra los clientes por email.
 - *paymenttypeid*, recupera los clientes con forma de pago.
-- *salesconditionid*, recupera los clientes por la condicion de venta.
-- *state*, boolean (0 o 1) indica si los clientes estan activos(0) inactivos (1).
+- *salesconditionid*, recupera los clientes por la condición de venta.
+- *state*, boolean (0 o 1) indica si los clientes están activos(0) inactivos (1).
 
 ####Ejemplos
 
@@ -230,7 +230,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `POST /v1/clients.json`
 
-Se debe enviar un Json con la siguiente esctructura.
+Se debe enviar un Json con la siguiente estructura.
 ```json
 {
   "facebook": "",
@@ -282,7 +282,7 @@ Se debe enviar un Json con la siguiente esctructura.
 
 * `PUT /v1/clients/67.json`
 
-Se debe enviar un Json con la siguiente esctructura.
+Se debe enviar un Json con la siguiente estructura.
 ```json
 {
   "id": "67",
