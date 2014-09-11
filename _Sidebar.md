@@ -52,7 +52,7 @@
   * [[GET resumen|Documentos#wiki-get-resumen-de-documentos-emitidos]]
   * [[GET referencias|Documentos#wiki-get-referencias-de-un-documento]]
   * [[GET detalles|Documentos#wiki-get-detalles-de-un-documento]]
-  * [[GET detalle único|Documentos#wiki-get-detalle-de-un-documento]]
+  * [[GET detalle único|Documentos#wiki-get-un-detalle-de-un-documento]]
   * [[GET referencia única|Documentos#wiki-get-una-única-referencia-de-un-documento]]
   * [[GET cantidad de documentos|Documentos#wiki-get-cantidad-de-documentos]]
   * [[POST un documento|Documentos#wiki-post-un-documento]]
