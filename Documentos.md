@@ -481,6 +481,45 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   }
 }
 ```
+## GET impuestos de un documento
+
+* `GET /v1/documents/12644/document_taxes.json`
+```json
+{
+  "href": "https://api.bsale.cl/v1/documents/12644/document_taxes.json",
+  "count": 1,
+  "limit": 25,
+  "offset": 0,
+  "items": [
+    {
+      "href": "https://api.bsale.cl/v1/documents/12644/document_taxes/12626.json",
+      "id": 12626,
+      "totalAmount": 797.0,
+      "exemptAmount": 0.0,
+      "tax": {
+        "href": "https://api.bsale.cl/v1/taxes/1.json",
+        "id": "1"
+      }
+    }
+  ]
+}
+```
+## GET un impuesto de un documento
+
+* `GET /v1/documents/12644/document_taxes/12626.json`
+```json
+{
+  "href": "https://api.bsale.cl/v1/documents/12644/document_taxes/12626.json",
+  "id": 12626,
+  "totalAmount": 797.0,
+  "exemptAmount": 0.0,
+  "tax": {
+    "href": "https://api.bsale.cl/v1/taxes/1.json",
+    "id": "1"
+  }
+}
+```
+
 ## GET cantidad de documentos
 
 * `GET /v1/documents/count.json`
