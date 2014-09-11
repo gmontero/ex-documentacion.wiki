@@ -43,8 +43,8 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 }
 ```
 - **href**, url del documento (String).
-- **id**, identificador unico del documento (Integer).
-- **emissionDate**, fecha de emision del documento (Integer).
+- **id**, identificador único del documento (Integer).
+- **emissionDate**, fecha de emisión del documento (Integer).
 - **expirationDate**, fecha de vencimiento del documento (Integer).
 - **number**, folio del documento (Integer).
 - **totalAmount**, monto total del documento (Float).
@@ -54,16 +54,16 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - **urlTimbre**, url de la firma de un documento (String).
 - **urlPublicView**, url publica para visualizar el documento (String).
 - **urlPdf**, url del pdf del documento (String).
-- **token**, token unico del documento (String).
+- **token**, token único del documento (String).
 - **state**, estado del documento indica si el documento esta activo(0) o inactivo (1) (Boolean).
-- **userId**, identificador unico del usuario que emite el documento (Integer).
-- **urlXml**, respaldo del documento electronico (String).
+- **userId**, identificador único del usuario que emite el documento (Integer).
+- **urlXml**, respaldo del documento electrónico (String).
 - **address**, direccion del documento (String).
 - **municipality**, comuna del documento (String).
 - **city**, ciudad del documento (String).
-- **informedSii**, indica si el documento fue infomado al SII, 0 es correcto, 1 es enviado, 2 es rechazado (Integer).
-- **document_type**, nodo que indica el tipo del documento al cual pertene el documento
-- **office**, nodo que indica la sucursal a la cual pertene el documento
+- **informedSii**, indica si el documento fue informado al SII, 0 es correcto, 1 es enviado, 2 es rechazado (Integer).
+- **document_type**, nodo que indica el tipo del documento al cual pertenece el documento
+- **office**, nodo que indica la sucursal a la cual pertenece el documento
 - **references**, nodo que indica las referencias de un documento.
 - **document_taxes**, nodo que indica el detalle de impuesto de un documento.
 - **details**, nodo que indica los detalles de un documento.
@@ -74,20 +74,20 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 ####Parametros
 
-- *limit*, limita la cantidad de items de una respuesta JSON, si no se envia el limit es 25.
-- *offset*, permite paginar los items de una respuesta JSON, si no se envia el offset es 0.
-- *fields*, solo devolver atributos especificos de un recurso
+- *limit*, limita la cantidad de items de una respuesta JSON, si no se envía el limit es 25.
+- *offset*, permite paginar los items de una respuesta JSON, si no se envía el offset es 0.
+- *fields*, solo devolver atributos específicos de un recurso
 - *expand*, permite expandir instancias y colecciones para traer relaciones en una sola petición.
-- *emissiondate*, filtra documentos por la fecha de emision.
+- *emissiondate*, filtra documentos por la fecha de emisión.
 - *expirationdate*, filtra documentos por la fecha de vencimiento.
 - *number*, filtra documentos por el folio.
 - *token*, filtra documentos por el token.
 - *documenttypeid*, filtra documentos por el tipo de documento.
 - *clientid*, filtra documentos por el cliente.
 - *officeid*, filtra documentos por la sucursal.
-- *saleconditionid*, filtra documentos por la condicion de venta.
+- *saleconditionid*, filtra documentos por la condición de venta.
 - *informedsii*, filtra documentos si fue declarado en el SII, 0 es correcto, 1 es enviado, 2 es rechazado (Integer).
-- *state*, boolean (0 o 1) indica si los documentos estan activos(0) inactivos (1).
+- *state*, boolean (0 o 1) indica si los documentos están activos(0) inactivos (1).
 
 ####Ejemplos
 
@@ -291,12 +291,12 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 ####Parametros
 
-- *limit*, limita la cantidad de items de una respuesta JSON, si no se envia el limit es 25.
-- *offset*, permite paginar los items de una respuesta JSON, si no se envia el offset es 0.
-- *fields*, solo devolver atributos especificos de un recurso
+- *limit*, limita la cantidad de items de una respuesta JSON, si no se envía el limit es 25.
+- *offset*, permite paginar los items de una respuesta JSON, si no se envía el offset es 0.
+- *fields*, solo devolver atributos específicos de un recurso
 - *expand*, permite expandir instancias y colecciones.
-- *emissiondaterange*, filtra por rango de fecha de emision.
-- *generationdaterange*, filtra por rango de fecha de generacion.
+- *emissiondaterange*, filtra por rango de fecha de emisión.
+- *generationdaterange*, filtra por rango de fecha de generación.
 - *codesii*, Código documento basado en los identificadores del SII, pueden ser varios separados por coma.
 - *perdocument*, Boolean (0 o 1) indica si el resultado lo agrupa por documento.
 
@@ -438,29 +438,29 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `POST /v1/documents.json`
 
-Para crear una factura electrónica, se debe enviar un Json con la siguiente esctructura.
+Para crear una factura electrónica, se debe enviar un Json con la siguiente estructura.
 ```json
 {
   "documentTypeId": 8,          # Identificador del tipo del documento, se debe enviar el que pertenece a factura electrónica.
   "officeId": 1,                # Sucursal donde se emite el documento.
-  "emissionDate": 1407715200,   # Fecha de emision del documento, se envia en integer GMT.
-  "expirationDate": 1407715200, # Fecha vencimiento del documento, se envia en integer GMT.
-  "declareSii": 1,              # Si se desea declarar el documento se envia 1 en caso contrario 0.
-  "priceListId": 18,            # Identificador de la lista de precio, si no se envia usara la por defecto de la sucursal.
+  "emissionDate": 1407715200,   # Fecha de emisión del documento, se envía en integer GMT.
+  "expirationDate": 1407715200, # Fecha vencimiento del documento, se envía en integer GMT.
+  "declareSii": 1,              # Si se desea declarar el documento se envía 1 en caso contrario 0.
+  "priceListId": 18,            # Identificador de la lista de precio, si no se envía usara la por defecto de la sucursal.
   "payments": [
     {
       "paymentTypeId": 1,       # Identificador de la forma de pago.
       "amount": 70000,          # Monto de la forma de pago.
-      "recordDate": 1407715200  # Fecha del pago, se envia en integer GMT..
+      "recordDate": 1407715200  # Fecha del pago, se envía en integer GMT..
     }
   ],
   "details": [
     {
-      "variantId":1,            # Identificador de la variante, si se utiliza glosa dinamica no se debe enviar.
+      "variantId":1,            # Identificador de la variante, si se utiliza glosa dinámica no se debe enviar.
       "netUnitValue": 53975,    # Valor neto.
       "quantity": 1,            # cantidad.
       "taxId": "[1,2]",         # Identificadores de los impuesto a utilizar.
-      "comment": "Producto 1"   # Glosa dinamica.
+      "comment": "Producto 1"   # Glosa dinámica.
       "discount": 0             # % de descuento.
     }
   ],
@@ -468,14 +468,14 @@ Para crear una factura electrónica, se debe enviar un Json con la siguiente esc
       {
         "number": 123,                   # Folio de la referencia.
         "referenceDate": 1407715200,     # Fecha del documento de referencia.
-        "reason": "Orden de Compra 123", # Razon del documento
-        "codeSii": 801                   # Codigo tributario del documento de referencia.
+        "reason": "Orden de Compra 123", # Razón del documento
+        "codeSii": 801                   # Código tributario del documento de referencia.
       }
   ],
-  "dynamicAttributes": [                 # atributos dinamicos, es opcional
+  "dynamicAttributes": [                 # atributos dinámicos, es opcional
     {
       "description": "098",              # Valor del atributo
-      "dynamicAttributeId": 17           # Identificador del atributo dinamico
+      "dynamicAttributeId": 17           # Identificador del atributo dinámico
     },
     {
       "description": "nombre",
@@ -485,10 +485,10 @@ Para crear una factura electrónica, se debe enviar un Json con la siguiente esc
   "client": {
     "code": "1-9",              # Rut cliente.
     "city": "Puerto Varas",     # Ciudad.
-    "company": "Imaginex",      # Razon social.
+    "company": "Imaginex",      # Razón social.
     "municipality": "comuna",   # Comuna.
     "activity": "giro",         # Giro empresa.
-    "address": "direccion"      # Direccion.
+    "address": "direccion"      # Dirección.
   }
 }
 ```
