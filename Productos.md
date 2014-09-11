@@ -30,7 +30,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - **ledgerAccount**, cuenta contable del producto (String).
 - **costCenter**, centro de costo del producto (String).
 - *allowDecimal*, indica si el producto permite trabajar con decimales No(0) o Si (1) (Boolean).
-- **stockControl**, indica si el producto controlara strock No(0) o Si (1) (Boolean).
+- **stockControl**, indica si el producto controlara stock No(0) o Si (1) (Boolean).
 - **printDetailPack**, indica si se muestra el detalle del pack No(0) o Si (1) (Boolean).
 - **state**, estado del producto activo(0) o inactivo (1) (Boolean).
 - **prestashopProductId**, identificador del producto en prestashop en el caso de existir la integración.
@@ -43,15 +43,15 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 ####Parametros
 
-- *limit*, limita la cantidad de items de una respuesta JSON, si no se envia el limit es 25.
-- *offset*, permite paginar los items de una respuesta JSON, si no se envia el offset es 0.
-- *fields*, solo devolver atributos especificos de un recurso
+- *limit*, limita la cantidad de items de una respuesta JSON, si no se envía el limit es 25.
+- *offset*, permite paginar los items de una respuesta JSON, si no se envía el offset es 0.
+- *fields*, solo devolver atributos específicos de un recurso
 - *expand*, permite expandir instancias y colecciones.
 - *name*, Permite filtrar por nombre del producto.
 - *ledgeraccount*, filtra por cuenta contable de los productos.
 - *costcenter*, filtra centro de costo de los productos.
 - *producttypeid*, filtra por tipo de producto.
-- *state*, boolean (0 o 1) indica si los productos estan activos(0) inactivos (1).
+- *state*, boolean (0 o 1) indica si los productos están activos(0) inactivos (1).
 
 ####Ejemplos
 
@@ -210,7 +210,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `POST /v1/clients.json`
 
-Se debe enviar un Json con la siguiente esctructura.
+Se debe enviar un Json con la siguiente estructura.
 ```json
 {
   "name": "Calcetines",
