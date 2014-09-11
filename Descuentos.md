@@ -14,9 +14,9 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - **href**, url del descuento (String).
 - **id**, identificador único del descuento (Integer).
 - **name**, nombre del descuento (String).
-- **percentage**, porcentaje del decuento (String).
+- **percentage**, porcentaje del descuento (String).
 - **state**, estado del descuento indica si el descuento esta activo(0) o inactivo (1) (Boolean).
-- **automatic**, indica si el descuento se aplica automaticamente, No(0) o Si (1)(Boolean).
+- **automatic**, indica si el descuento se aplica automáticamente, No(0) o Si (1) (Boolean).
 
 ## GET lista de descuentos
 
@@ -24,13 +24,13 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 ####Parametros
 
-- *limit*, limita la cantidad de items de una respuesta JSON, si no se envia el limit es 25.
-- *offset*, permite paginar los items de una respuesta JSON, si no se envia el offset es 0.
-- *fields*, solo devolver atributos especificos de un recurso
+- *limit*, limita la cantidad de items de una respuesta JSON, si no se envía el limit es 25.
+- *offset*, permite paginar los items de una respuesta JSON, si no se envía el offset es 0.
+- *fields*, solo devolver atributos específicos de un recurso
 - *expand*, permite expandir instancias y colecciones.
 - *name*, Permite filtrar por nombre del descuento.
 - *percentage*, filtra por porcentaje de descuento.
-- *state*, boolean (0 o 1) indica si los descuentos estan activos(0) inactivos(1).
+- *state*, boolean (0 o 1) indica si los descuentos están activos(0) inactivos(1).
 
 ####Ejemplos
 
