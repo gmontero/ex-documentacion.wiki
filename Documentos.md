@@ -375,6 +375,61 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   }
 ]
 ```
+## GET detalles de un documento
+
+* `GET /v1/documents/12644/details.json`
+```json
+{
+  "href": "https://api.bsale.cl/v1/documents/12644/details.json",
+  "count": 1,
+  "limit": 25,
+  "offset": 0,
+  "items": [
+    {
+      "href": "https://api.bsale.cl/v1/documents/12644/details/23596.json",
+      "id": 23596,
+      "quantity": 1.0,
+      "netUnitValue": 4193,
+      "totalUnitValue": 4990,
+      "netAmount": 4193.0,
+      "taxAmount": 797.0,
+      "totalAmount": 4990.0,
+      "netDiscount": 0.0,
+      "totalDiscount": 0.0,
+      "variant": {
+        "href": "https://api.bsale.cl/v1/variants/418.json",
+        "id": 418,
+        "description": "Radio reloj",
+        "code": "1375139891"
+      }
+    }
+  ]
+}
+```
+## GET un detalle de un documento
+
+* `GET /v1/documents/12644/details/23596.json`
+```json
+{
+  "href": "https://api.bsale.cl/v1/documents/12644/details/23596.json",
+  "id": 23596,
+  "quantity": 1.0,
+  "netUnitValue": 4193,
+  "totalUnitValue": 4990,
+  "netAmount": 4193.0,
+  "taxAmount": 797.0,
+  "totalAmount": 4990.0,
+  "netDiscount": 0.0,
+  "totalDiscount": 0.0,
+  "variant": {
+    "href": "https://api.bsale.cl/v1/variants/418.json",
+    "id": 418,
+    "description": "",
+    "code": "1375139891"
+  }
+}
+```
+
 ## GET referencias de un documento
 
 * `GET /v1/documents/11561/references.json`
