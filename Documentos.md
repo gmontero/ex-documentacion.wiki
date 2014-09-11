@@ -540,7 +540,7 @@ se debe enviar un JSON con la siguiente estructura:
 {
   "documentTypeId": 8,
   "officeId": 1,
-  "priceListId": 18
+  "priceListId": 18,
   "emissionDate": 1407715200,
   "expirationDate": 1407715200,
   "declareSii": 1
@@ -567,7 +567,7 @@ En el caso de manejar tu stock con Bsale, el detalle tendria una estructura simi
       "netUnitValue": 53975,
       "quantity": 1,
       "taxId": "[1,2]",
-      "comment": "Producto 1"
+      "comment": "Producto 1",
       "discount": 0
     }
   ]
@@ -579,7 +579,7 @@ En el caso de solo necesitar declarar documentos en el SII con Bsale, el detalle
       "netUnitValue": 53975,
       "quantity": 1,
       "taxId": "[1,2]",
-      "comment": "el nombre del producto que voy a vender"
+      "comment": "el nombre del producto que voy a vender",
       "discount": 5
     }
   ]
