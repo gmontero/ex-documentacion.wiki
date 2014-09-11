@@ -31,7 +31,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - **href**, url del despacho (String).
 - **id**, identificador único del despacho (Integer).
 - **shippingDate**, fecha del despacho (Integer).
-- **address**, direccion del despacho (String).
+- **address**, dirección del despacho (String).
 - **municipality**, comuna del despacho (String).
 - **city**, ciudad del despacho (String).
 - **recipient**, destinatario del despacho (String).
@@ -47,14 +47,14 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 ####Parametros
 
-- *limit*, limita la cantidad de items de una respuesta JSON, si no se envia el limit es 25.
-- *offset*, permite paginar los items de una respuesta JSON, si no se envia el offset es 0.
-- *fields*, solo devolver atributos especificos de un recurso
+- *limit*, limita la cantidad de items de una respuesta JSON, si no se envía el limit es 25.
+- *offset*, permite paginar los items de una respuesta JSON, si no se envía el offset es 0.
+- *fields*, solo devolver atributos específicos de un recurso
 - *expand*, permite expandir instancias y colecciones.
 - *shippingdate*, Permite filtrar por fecha de devolución.
 - *officeid*, Permite filtrar por sucursal.
 - *shippingtypeid*, filtra por documento de referencia.
-- *state*, boolean (0 o 1) indica si los documentos estan activos(0) inactivos (1).
+- *state*, boolean (0 o 1) indica si los documentos están activos(0) inactivos (1).
 
 
 ####Ejemplos
@@ -225,7 +225,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `POST /v1/shippings.json`
 
-Se debe enviar un Json con la siguiente esctructura.
+Se debe enviar un Json con la siguiente estructura.
 ```json
 {
   "documentTypeId": 10,
