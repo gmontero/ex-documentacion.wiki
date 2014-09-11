@@ -14,7 +14,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - **href**, url de la moneda (String).
 - **id**, identificador único de la moneda (Integer).
 - **name**, nombre de la moneda (String).
-- **symbol**, simbolo de la moneda (String).
+- **symbol**, símbolo de la moneda (String).
 - **decimals**, decimales que permite la moneda.
 - **totalRound**, indica si la moneda redondea totales, No(0) o Si (1)(Boolean).
 
@@ -24,13 +24,13 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 ####Parametros
 
-- *limit*, limita la cantidad de items de una respuesta JSON, si no se envia el limit es 25.
-- *offset*, permite paginar los items de una respuesta JSON, si no se envia el offset es 0.
+- *limit*, limita la cantidad de items de una respuesta JSON, si no se envía el limit es 25.
+- *offset*, permite paginar los items de una respuesta JSON, si no se envía el offset es 0.
 - *fields*, solo devolver atributos especificos de un recurso
 - *expand*, permite expandir instancias y colecciones.
 - *name*, Permite filtrar por nombre de la moneda.
-- *symbol*, filtra por simbolo de la moneda.
-- *state*, boolean (0 o 1) indica si las monedas estan activas(0) inactivas(1).
+- *symbol*, filtra por símbolo de la moneda.
+- *state*, boolean (0 o 1) indica si las monedas están activas(0) inactivas(1).
 
 ####Ejemplos
 
