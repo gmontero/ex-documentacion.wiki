@@ -31,16 +31,16 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 ```
 - **href**, url de la devolución (String).
 - **id**, identificador único de la devolución (Integer).
-- **code**, codigo inter único de la la devolución (String).
+- **code**, código interno único de la la devolución (String).
 - **returnDate**, fecha de la devolución (Integer).
 - **motive**, razón de por que fue efectuada la devolución (String).
 - **type**, identifica si la forma de pago de la devolución (Integer).
-- **priceAdjustment**, indica si la nota de credito relacionada fue por ajuste de precio No(0) o Si(1) (Boolean).
-- **editTexts**,  indica si la nota de credito relacionada fue por corrección de texto (forma) No(0) o Si(1) (Boolean).
+- **priceAdjustment**, indica si la nota de crédito relacionada fue por ajuste de precio No(0) o Si(1) (Boolean).
+- **editTexts**,  indica si la nota de crédito relacionada fue por corrección de texto (forma) No(0) o Si(1) (Boolean).
 - **amount**, monto total de la devolución (float).
 - **office**, nodo que indica la relación con la sucursal en la que fue emitida la devolución.
 - **reference_document**, nodo que indica la relación con el documento de referencia que se devuelve.
-- **credit_note**, nodo que indica el documento nota de credito.
+- **credit_note**, nodo que indica el documento nota de crédito.
 - **details**, nodo que indica los detalles de la devolución.
 
 ## GET lista de devoluciones
@@ -49,12 +49,12 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 ####Parametros
 
-- *limit*, limita la cantidad de items de una respuesta JSON, si no se envia el limit es 25.
-- *offset*, permite paginar los items de una respuesta JSON, si no se envia el offset es 0.
-- *fields*, solo devolver atributos especificos de un recurso
+- *limit*, limita la cantidad de items de una respuesta JSON, si no se envía el limit es 25.
+- *offset*, permite paginar los items de una respuesta JSON, si no se envía el offset es 0.
+- *fields*, solo devolver atributos específicos de un recurso
 - *expand*, permite expandir instancias y colecciones.
 - *returndate*, Permite filtrar por fecha de devolución.
-- *code*, filtra por codigo de la devolución.
+- *code*, filtra por código de la devolución.
 - *type*, filtra por tipo de devolución.
 - *officeid*, Permite filtrar por sucursal.
 - *referencedocumentid*, filtra por documento de referencia.
@@ -215,7 +215,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `POST /v1/returns.json`
 
-Se debe enviar un Json con la siguiente esctructura.
+Se debe enviar un Json con la siguiente estructura.
 ```json
 {
   "documentTypeId": 9,
