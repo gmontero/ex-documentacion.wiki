@@ -602,9 +602,9 @@ es decir no se envia el id de la [variante] y el atributo "comment" contiene el 
 [variante]:https://github.com/gmontero/API-Bsale/wiki/Variantes
 [impuestos]:https://github.com/gmontero/API-Bsale/wiki/Impuestos
 
-#### Pagos asociados al documento
+#### Pagos asociados al documento (opcional)
 
-En caso de necesitar especificar los pagos asociados al documento se debe enviar un nodo similar al siguiente:
+Se pueden especificar los pagos asociados al documento, se requiere un nodo similar a:
 ```json
 {
   "payments": [
@@ -623,6 +623,28 @@ de lo contrario Bsale detectara la [forma de pago] por defecto y asignara el mon
 - **recordDate**, Fecha en la cual se realizo el pago del documento, se envía en formato GMT (Integer).
 
 [forma de pago]:https://github.com/gmontero/API-Bsale/wiki/Formas-de-pago
+
+#### Referencias de documentos (opcional)
+
+Se pueden enviar referencias par aun documento como ordenes de compra, guias de despacho etc. Se requiere un nodo similar a:
+```json
+{
+  "references": [
+      {
+        "number": 123,
+        "referenceDate": 1407715200,
+        "reason": "Orden de Compra 123",
+        "codeSii": 801
+      }
+  ],
+}
+```
+- **number**, Folio del documento de referencia (Integer).
+- **referenceDate**, Fecha del documento de referencia (Integer).
+- **reason**, Razón del documento (String).
+- **codeSii**, [Código tributario] del documento de referencia (Integer).
+
+[Código tributario]:https://github.com/gmontero/API-Bsale/wiki/C%C3%B3digos-tributarios
 
 #### Ejemplo de JSON
 ```json
@@ -650,12 +672,12 @@ de lo contrario Bsale detectara la [forma de pago] por defecto y asignara el mon
       "recordDate": 1407715200
     }
   ],
-  "references": [                        # Documentos de referencia de un documento, es opcional
+  "references": [
       {
-        "number": 123,                   # Folio de la referencia.
-        "referenceDate": 1407715200,     # Fecha del documento de referencia.
-        "reason": "Orden de Compra 123", # Razón del documento
-        "codeSii": 801                   # Código tributario del documento de referencia.
+        "number": 123,
+        "referenceDate": 1407715200,
+        "reason": "Orden de Compra 123",
+        "codeSii": 801
       }
   ],
   "dynamicAttributes": [                 # atributos dinámicos, es opcional
