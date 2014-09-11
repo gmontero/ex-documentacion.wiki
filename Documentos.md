@@ -532,30 +532,96 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `POST /v1/documents.json`
 
-Para crear una factura electrónica, se debe enviar un Json con la siguiente estructura.
+Para crear un documento de venta ya sea electronico(Factura y Boleta Electronica) o no (Nota de venta, Factura y Boleta manual),
+se debe enviar un JSON con la siguiente estructura:
+
+#### Referencias y Fechas
 ```json
 {
-  "documentTypeId": 8,          # Identificador del tipo del documento, se debe enviar el que pertenece a factura electrónica.
-  "officeId": 1,                # Sucursal donde se emite el documento.
-  "emissionDate": 1407715200,   # Fecha de emisión del documento, se envía en integer GMT.
-  "expirationDate": 1407715200, # Fecha vencimiento del documento, se envía en integer GMT.
-  "declareSii": 1,              # Si se desea declarar el documento se envía 1 en caso contrario 0.
-  "priceListId": 18,            # Identificador de la lista de precio, si no se envía usara la por defecto de la sucursal.
+  "documentTypeId": 8,
+  "officeId": 1,
+  "priceListId": 18
+  "emissionDate": 1407715200,
+  "expirationDate": 1407715200,
+  "declareSii": 1
+}
+```
+- **documentTypeId**, Id del [tipo de documento] que indicara si es factura, boleta, nota de venta etc. (Integer).
+- **officeId**, Id de la [sucursal] donde se emite el documento, si no es especificada el documento quedara asignado a la sucursal por defecto del sistema (Integer).
+- **priceListId**, Id de la [lista de precio] utilizada por el documento, si no es especificada se utilizara la lista de precio por defecto de la sucursal (Integer).
+- **emissionDate**, Fecha de emisión del documento, se envía en formato GMT (Integer).
+- **expirationDate**, Fecha vencimiento del documento, se envía en formato GMT (Integer).
+- **declareSii**, Si se desea declarar el documento al Servicio de impuestos internos se envía 1, en caso contrario un 0 (Boolean).
+
+[tipo de documento]:https://github.com/gmontero/API-Bsale/wiki/Tipos-de-documento
+[sucursal]:https://github.com/gmontero/API-Bsale/wiki/Sucursales
+[lista de precio]:https://github.com/gmontero/API-Bsale/wiki/Listas-de-precio
+
+#### Detalles del documento
+
+En el caso de manejar tu stock con Bsale, el detalle tendria una estructura similar a:
+```json
+  "details": [
+    {
+      "variantId":1,
+      "netUnitValue": 53975,
+      "quantity": 1,
+      "taxId": "[1,2]",
+      "comment": "Producto 1"
+      "discount": 0
+    }
+  ]
+```
+En el caso de solo necesitar declarar documentos en el SII con Bsale, el detalle tendria una estructura similar a:
+```json
+  "details": [
+    {
+      "netUnitValue": 53975,
+      "quantity": 1,
+      "taxId": "[1,2]",
+      "comment": "el nombre del producto que voy a vender"
+      "discount": 5
+    }
+  ]
+```
+es decir no se envia el id de la [variante] y el atributo "commet" contiene el nombre del producto que voy a vender.
+
+- **variantId**, Id de la [variante] que indicara cual variante es la que se esta vendiendo de la variante (Integer).
+- **code**, De forma alternativa al Id, se puede utilizar el SKU de la [variante] (String).
+- **barCode**, De forma alternativa al Id, se puede utilizar el codigo de barras de la [variante] (String).
+- **netUnitValue**, Valor unitario neto de la variante (Float).
+- **quantity**, Cantidad de la variante que se esta vendiendo (Integer).
+- **taxId**,  Arreglo de identificadores de los [impuestos] a utilizar, estos tienen que ir dentro de "[]" (String).
+- **comment**,  Descripcion breve de la variante (String).
+- **discount**, Porcentaje del descuento si se desea aplicar uno. (Float).
+
+[variante]:https://github.com/gmontero/API-Bsale/wiki/Variantes
+[impuestos]:https://github.com/gmontero/API-Bsale/wiki/Impuestos
+
+#### Ejemplo de JSON
+```json
+{
+  "documentTypeId": 8,
+  "officeId": 1,
+  "emissionDate": 1407715200,
+  "expirationDate": 1407715200,
+  "declareSii": 1,
+  "priceListId": 18,
+  "details": [
+    {
+      "variantId":1,
+      "netUnitValue": 53975,
+      "quantity": 1,
+      "taxId": "[1,2]",
+      "comment": "Producto 1"
+      "discount": 0
+    }
+  ],
   "payments": [
     {
       "paymentTypeId": 1,       # Identificador de la forma de pago.
       "amount": 70000,          # Monto de la forma de pago.
       "recordDate": 1407715200  # Fecha del pago, se envía en integer GMT..
-    }
-  ],
-  "details": [
-    {
-      "variantId":1,            # Identificador de la variante, si se utiliza glosa dinámica no se debe enviar.
-      "netUnitValue": 53975,    # Valor neto.
-      "quantity": 1,            # cantidad.
-      "taxId": "[1,2]",         # Identificadores de los impuesto a utilizar.
-      "comment": "Producto 1"   # Glosa dinámica.
-      "discount": 0             # % de descuento.
     }
   ],
   "references": [                        # Documentos de referencia de un documento, es opcional
