@@ -19,7 +19,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - **percentage**, porcentaje de impuesto (Float).
 - **forAllProducts**, indica si es aplicado para todos los productos, No(0) o Si (1)(Boolean).
 - **ledgerAccount**, cuenta contable del impuesto (String).
-- **code**, codigo del impuesto (Boolean).
+- **code**, código del impuesto (Boolean).
 - **state**, estado del impuesto indica si el impuesto esta activo(0) o inactivo (1) (Boolean).
 
 ## GET lista de impuestos
@@ -28,15 +28,15 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 ####Parametros
 
-- *limit*, limita la cantidad de items de una respuesta JSON, si no se envia el limit es 25.
-- *offset*, permite paginar los items de una respuesta JSON, si no se envia el offset es 0.
-- *fields*, solo devolver atributos especificos de un recurso
+- *limit*, limita la cantidad de items de una respuesta JSON, si no se envía el limit es 25.
+- *offset*, permite paginar los items de una respuesta JSON, si no se envía el offset es 0.
+- *fields*, solo devolver atributos específicos de un recurso
 - *expand*, permite expandir instancias y colecciones.
 - *name*, Permite filtrar por nombre del impuesto.
 - *percentage*, filtra por porcentaje de impuesto.
-- *code*, filtra codigo.
+- *code*, filtra código.
 - *ledgeraccount*, filtra por cuenta contable.
-- *state*, boolean (0 o 1) indica si los impuestos estan activos(0) inactivos(1).
+- *state*, boolean (0 o 1) indica si los impuestos están activos(0) inactivos(1).
 
 ####Ejemplos
 
