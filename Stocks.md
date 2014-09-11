@@ -28,9 +28,9 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 ####Parametros
 
-- *limit*, limita la cantidad de items de una respuesta JSON, si no se envia el limit es 25.
-- *offset*, permite paginar los items de una respuesta JSON, si no se envia el offset es 0.
-- *fields*, solo devolver atributos especificos de un recurso
+- *limit*, limita la cantidad de items de una respuesta JSON, si no se envía el limit es 25.
+- *offset*, permite paginar los items de una respuesta JSON, si no se envía el offset es 0.
+- *fields*, solo devolver atributos específicos de un recurso
 - *expand*, permite expandir instancias y colecciones.
 - *officeid*, Permite filtrar por sucursal.
 - *variantid*, filtra por porcentaje de variante.
@@ -112,12 +112,12 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 ####Parametros
 
-- *limit*, limita la cantidad de items de una respuesta JSON, si no se envia el limit es 25.
-- *offset*, permite paginar los items de una respuesta JSON, si no se envia el offset es 0.
-- *fields*, solo devolver atributos especificos de un recurso
+- *limit*, limita la cantidad de items de una respuesta JSON, si no se envía el limit es 25.
+- *offset*, permite paginar los items de una respuesta JSON, si no se envía el offset es 0.
+- *fields*, solo devolver atributos específicos de un recurso
 - *expand*, permite expandir instancias y colecciones.
-- *admissiondate*, Permite filtrar por la fecha de la recepcion.
-- *documentnumber*, filtra por el numero del documento de la recepcion.
+- *admissiondate*, Permite filtrar por la fecha de la recepción.
+- *documentnumber*, filtra por el numero del documento de la recepción.
 - *officeid*, Permite filtrar por sucursal.
 
 ####Ejemplos
@@ -193,7 +193,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 ```
 ## GET una recepción
 
-* `GET /v1/stocks/receptions/12.json` retorna una recepcion específica.
+* `GET /v1/stocks/receptions/12.json` retorna una recepción específica.
 
 ####Parametros
 
@@ -294,7 +294,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `POST /v1/stocks/receptions.json`
 
-Se debe enviar un Json con la siguiente esctructura.
+Se debe enviar un Json con la siguiente estructura.
 ```json
 {
   "document": "Guía",
@@ -337,9 +337,9 @@ Se debe enviar un Json con la siguiente esctructura.
 
 ####Parametros
 
-- *limit*, limita la cantidad de items de una respuesta JSON, si no se envia el limit es 25.
-- *offset*, permite paginar los items de una respuesta JSON, si no se envia el offset es 0.
-- *fields*, solo devolver atributos especificos de un recurso.
+- *limit*, limita la cantidad de items de una respuesta JSON, si no se envía el limit es 25.
+- *offset*, permite paginar los items de una respuesta JSON, si no se envía el offset es 0.
+- *fields*, solo devolver atributos específicos de un recurso.
 - *expand*, permite expandir instancias y colecciones.
 - *consumptiondate*, Permite filtrar por la fecha del consumo.
 - *officeid*, Permite filtrar por sucursal.
@@ -491,7 +491,7 @@ Se debe enviar un Json con la siguiente esctructura.
 
 * `POST /v1/stocks/receptions.json`
 
-Se debe enviar un Json con la siguiente esctructura.
+Se debe enviar un Json con la siguiente estructura.
 ```json
 {
   "note": "prueba api",
