@@ -561,6 +561,7 @@ se debe enviar un JSON con la siguiente estructura:
 
 En el caso de manejar tu stock con Bsale, el detalle tendria una estructura similar a:
 ```json
+{
   "details": [
     {
       "variantId":1,
@@ -568,12 +569,14 @@ En el caso de manejar tu stock con Bsale, el detalle tendria una estructura simi
       "quantity": 1,
       "taxId": "[1,2]",
       "comment": "Producto 1",
-      "discount": 0
+      "discount": 0,
     }
   ]
+}
 ```
 En el caso de solo necesitar declarar documentos en el SII con Bsale, el detalle tendria una estructura similar a:
 ```json
+{
   "details": [
     {
       "netUnitValue": 53975,
@@ -582,7 +585,8 @@ En el caso de solo necesitar declarar documentos en el SII con Bsale, el detalle
       "comment": "el nombre del producto que voy a vender",
       "discount": 5
     }
-  ]
+  ],
+}
 ```
 es decir no se envia el id de la [variante] y el atributo "comment" contiene el nombre del producto que voy a vender.
 
@@ -597,6 +601,28 @@ es decir no se envia el id de la [variante] y el atributo "comment" contiene el 
 
 [variante]:https://github.com/gmontero/API-Bsale/wiki/Variantes
 [impuestos]:https://github.com/gmontero/API-Bsale/wiki/Impuestos
+
+#### Pagos asociados al documento
+
+En caso de necesitar especificar los pagos asociados al documento se debe enviar un nodo similar al siguiente:
+```json
+{
+  "payments": [
+    {
+      "paymentTypeId": 1,
+      "amount": 70000,
+      "recordDate": 1407715200
+    }
+  ],
+}
+```
+de lo contrario Bsale detectara la [forma de pago] por defecto y asignara el monto total del documento a esa [forma de pago].
+
+- **paymentTypeId**, Id de la [forma de pago] utilizada en el pago del documento (Integer).
+- **amount**, monto del pago del documento (Integer).
+- **recordDate**, Fecha en la cual se realizo el pago del documento, se envía en formato GMT (Integer).
+
+[forma de pago]:https://github.com/gmontero/API-Bsale/wiki/Formas-de-pago
 
 #### Ejemplo de JSON
 ```json
@@ -619,9 +645,9 @@ es decir no se envia el id de la [variante] y el atributo "comment" contiene el 
   ],
   "payments": [
     {
-      "paymentTypeId": 1,       # Identificador de la forma de pago.
-      "amount": 70000,          # Monto de la forma de pago.
-      "recordDate": 1407715200  # Fecha del pago, se envía en integer GMT..
+      "paymentTypeId": 1,
+      "amount": 70000,
+      "recordDate": 1407715200
     }
   ],
   "references": [                        # Documentos de referencia de un documento, es opcional
