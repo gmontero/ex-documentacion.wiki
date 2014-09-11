@@ -584,7 +584,7 @@ En el caso de solo necesitar declarar documentos en el SII con Bsale, el detalle
     }
   ]
 ```
-es decir no se envia el id de la [variante] y el atributo "commet" contiene el nombre del producto que voy a vender.
+es decir no se envia el id de la [variante] y el atributo "comment" contiene el nombre del producto que voy a vender.
 
 - **variantId**, Id de la [variante] que indicara cual variante es la que se esta vendiendo de la variante (Integer).
 - **code**, De forma alternativa al Id, se puede utilizar el SKU de la [variante] (String).
