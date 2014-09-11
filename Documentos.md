@@ -532,7 +532,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `POST /v1/documents.json`
 
-Para crear un documento de venta ya sea electronico(Factura y Boleta Electronica) o no (Nota de venta, Factura y Boleta manual),
+Para crear un documento de venta ya sea electrónico (Factura y Boleta Electrónica) o no (Nota de venta, Factura y Boleta manual),
 se debe enviar un JSON con la siguiente estructura:
 
 #### Referencias y Fechas
@@ -558,7 +558,7 @@ se debe enviar un JSON con la siguiente estructura:
 [lista de precio]:https://github.com/gmontero/API-Bsale/wiki/Listas-de-precio
 
 #### Cliente del documento (opcional)
-En algunos documentos no es necesario agregar el cliente como en el caso de la boleta, sin emabargo, para la factura es obligatorio.
+En algunos documentos no es necesario agregar el cliente como en el caso de la boleta, sin embargo, para la factura es obligatorio.
 ```json
 {
   "client": {
@@ -579,7 +579,7 @@ En algunos documentos no es necesario agregar el cliente como en el caso de la b
 - **address**, Dirección del cliente (String).
 
 #### Detalles del documento
-En el caso de manejar tu stock con Bsale, el detalle tendria una estructura similar a:
+En el caso de manejar tu stock con Bsale, el detalle tendría una estructura similar a:
 ```json
 {
   "details": [
@@ -594,7 +594,7 @@ En el caso de manejar tu stock con Bsale, el detalle tendria una estructura simi
   ]
 }
 ```
-En el caso de solo necesitar declarar documentos en el SII con Bsale, el detalle tendria una estructura similar a:
+En el caso de solo necesitar declarar documentos en el SII con Bsale, el detalle tendría una estructura similar a:
 ```json
 {
   "details": [
@@ -608,7 +608,7 @@ En el caso de solo necesitar declarar documentos en el SII con Bsale, el detalle
   ],
 }
 ```
-es decir no se envia el id de la [variante] y el atributo "comment" contiene el nombre del producto que voy a vender.
+es decir no se envía el id de la [variante] y el atributo "comment" contiene el nombre del producto que voy a vender.
 
 - **variantId**, Id de la [variante] que indicara cual variante es la que se esta vendiendo de la variante (Integer).
 - **code**, De forma alternativa al Id, se puede utilizar el SKU de la [variante] (String).
@@ -616,7 +616,7 @@ es decir no se envia el id de la [variante] y el atributo "comment" contiene el 
 - **netUnitValue**, Valor unitario neto de la variante (Float).
 - **quantity**, Cantidad de la variante que se esta vendiendo (Integer).
 - **taxId**,  Arreglo de identificadores de los [impuestos] a utilizar, estos tienen que ir dentro de "[]" (String).
-- **comment**,  Descripcion breve de la variante (String).
+- **comment**,  Descripción breve de la variante (String).
 - **discount**, Porcentaje del descuento si se desea aplicar uno. (Float).
 
 [variante]:https://github.com/gmontero/API-Bsale/wiki/Variantes
@@ -644,7 +644,7 @@ de lo contrario Bsale detectara la [forma de pago] por defecto y asignara el mon
 [forma de pago]:https://github.com/gmontero/API-Bsale/wiki/Formas-de-pago
 
 #### Referencias de documentos (opcional)
-Se pueden enviar referencias par aun documento como ordenes de compra, guias de despacho etc. Se requiere un nodo similar a:
+Se pueden enviar referencias par aun documento como ordenes de compra, guías de despacho etc. Se requiere un nodo similar a:
 ```json
 {
   "references": [
@@ -664,7 +664,7 @@ Se pueden enviar referencias par aun documento como ordenes de compra, guias de 
 
 [Código tributario]:https://github.com/gmontero/API-Bsale/wiki/C%C3%B3digos-tributarios
 
-#### Atributos dinamicos (opcional)
+#### Atributos dinámicos (opcional)
 En el caso de necesitar agregar atributos adicionales al documento, se necesita un nodo similar a:
 ```json
 {
@@ -681,9 +681,9 @@ En el caso de necesitar agregar atributos adicionales al documento, se necesita 
 }
 ```
 - **description**, Valor del atributo  (String).
-- **dynamicAttributeId**, Id de la [atributo dinamico] (Integer).
+- **dynamicAttributeId**, Id de la [atributo dinámico] (Integer).
 
-[atributo dinamico]:https://github.com/gmontero/API-Bsale/wiki/Atributos-din%C3%A1micos
+[atributo dinámico]:https://github.com/gmontero/API-Bsale/wiki/Atributos-din%C3%A1micos
 
 #### Ejemplo de estructura JSON
 ```json
