@@ -23,11 +23,11 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - **href**, url de la sucursal (String).
 - **id**, identificador único de al sucursal (Integer).
 - **name**, nombre de la sucursal (String).
-- **description**, descripcion de la sucursal (String).
+- **description**, descripción de la sucursal (String).
 - **address**, dirección de la sucursal (String).
 - **latitude**, latitud de la sucursal (String).
-- **longitude**, longuitud la sucursal (String).
-- **isVirtual**, indica si la sucursal estara disponible para trabajar en una pagian web No(0) o Si (1) (Boolean).
+- **longitude**, longitud la sucursal (String).
+- **isVirtual**, indica si la sucursal estará disponible para trabajar en una pagina web No(0) o Si (1) (Boolean).
 - **municipality**, comuna de la sucursal (String).
 - **city**, ciudad de la sucursal (String).
 - **zipCode**, código postas de la sucursal (String).
@@ -41,17 +41,17 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 ####Parametros
 
-- *limit*, limita la cantidad de items de una respuesta JSON, si no se envia el limit es 25.
-- *offset*, permite paginar los items de una respuesta JSON, si no se envia el offset es 0.
-- *fields*, solo devolver atributos especificos de un recurso
+- *limit*, limita la cantidad de items de una respuesta JSON, si no se envía el limit es 25.
+- *offset*, permite paginar los items de una respuesta JSON, si no se envía el offset es 0.
+- *fields*, solo devolver atributos específicos de un recurso
 - *expand*, permite expandir instancias y colecciones.
 - *name*, Permite filtrar por nombre de las sucursales.
-- *address*, filtra por direccion dde las sucursales.
-- *country*, filtra por pais de las sucursales.
+- *address*, filtra por dirección dde las sucursales.
+- *country*, filtra por país de las sucursales.
 - *city*, filtra por ciudad de las sucursales.
 - *municipality*, filtra por comuna de las sucursales.
 - *costcenter*, filtra centro de costo de las sucursales.
-- *state*, boolean (0 o 1) indica si las sucursales estan activas(0) inactivas (1).
+- *state*, boolean (0 o 1) indica si las sucursales están activas(0) inactivas (1).
 
 ####Ejemplos
 
@@ -174,7 +174,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `POST /v1/offices.json`
 
-Se debe enviar un Json con la siguiente esctructura.
+Se debe enviar un Json con la siguiente estructura.
 ```json
 {
   "longitude": "",
@@ -214,7 +214,7 @@ Se debe enviar un Json con la siguiente esctructura.
 
 * `PUT /v1/offices/5.json`
 
-Se debe enviar un Json con la siguiente esctructura.
+Se debe enviar un Json con la siguiente estructura.
 ```json
 {
   "id":"97",
