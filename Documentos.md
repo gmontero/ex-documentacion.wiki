@@ -557,8 +557,28 @@ se debe enviar un JSON con la siguiente estructura:
 [sucursal]:https://github.com/gmontero/API-Bsale/wiki/Sucursales
 [lista de precio]:https://github.com/gmontero/API-Bsale/wiki/Listas-de-precio
 
-#### Detalles del documento
+#### Cliente del documento (opcional)
+En algunos documentos no es necesario agregar el cliente como en el caso de la boleta, sin emabargo, para la factura es obligatorio.
+```json
+{
+  "client": {
+    "code": "1-9",
+    "city": "Puerto Varas",
+    "company": "Imaginex",
+    "municipality": "comuna",
+    "activity": "giro",
+    "address": "direccion"
+  },
+}
+```
+- **code**, Rut del cliente (String).
+- **city**, Ciudad del cliente (String).
+- **company**, Razón social del cliente (String).
+- **municipality**, Comuna del cliente (String).
+- **activity**, Giro del cliente (String).
+- **address**, Dirección del cliente (String).
 
+#### Detalles del documento
 En el caso de manejar tu stock con Bsale, el detalle tendria una estructura similar a:
 ```json
 {
@@ -603,7 +623,6 @@ es decir no se envia el id de la [variante] y el atributo "comment" contiene el 
 [impuestos]:https://github.com/gmontero/API-Bsale/wiki/Impuestos
 
 #### Pagos asociados al documento (opcional)
-
 Se pueden especificar los pagos asociados al documento, se requiere un nodo similar a:
 ```json
 {
@@ -625,7 +644,6 @@ de lo contrario Bsale detectara la [forma de pago] por defecto y asignara el mon
 [forma de pago]:https://github.com/gmontero/API-Bsale/wiki/Formas-de-pago
 
 #### Referencias de documentos (opcional)
-
 Se pueden enviar referencias par aun documento como ordenes de compra, guias de despacho etc. Se requiere un nodo similar a:
 ```json
 {
@@ -646,7 +664,28 @@ Se pueden enviar referencias par aun documento como ordenes de compra, guias de 
 
 [Código tributario]:https://github.com/gmontero/API-Bsale/wiki/C%C3%B3digos-tributarios
 
-#### Ejemplo de JSON
+#### Atributos dinamicos (opcional)
+En el caso de necesitar agregar atributos adicionales al documento, se necesita un nodo similar a:
+```json
+{
+  "dynamicAttributes": [
+    {
+      "description": "098",
+      "dynamicAttributeId": 17
+    },
+    {
+      "description": "nombre",
+      "dynamicAttributeId": 18
+    }
+  ],
+}
+```
+- **description**, Valor del atributo  (String).
+- **dynamicAttributeId**, Id de la [atributo dinamico] (Integer).
+
+[atributo dinamico]:https://github.com/gmontero/API-Bsale/wiki/Atributos-din%C3%A1micos
+
+#### Ejemplo de estructura JSON
 ```json
 {
   "documentTypeId": 8,
@@ -655,13 +694,21 @@ Se pueden enviar referencias par aun documento como ordenes de compra, guias de 
   "expirationDate": 1407715200,
   "declareSii": 1,
   "priceListId": 18,
+  "client": {
+    "code": "1-9",
+    "city": "Puerto Varas",
+    "company": "Imaginex",
+    "municipality": "comuna",
+    "activity": "giro",
+    "address": "direccion"
+  },
   "details": [
     {
       "variantId":1,
       "netUnitValue": 53975,
       "quantity": 1,
       "taxId": "[1,2]",
-      "comment": "Producto 1"
+      "comment": "Producto 1",
       "discount": 0
     }
   ],
@@ -680,24 +727,16 @@ Se pueden enviar referencias par aun documento como ordenes de compra, guias de 
         "codeSii": 801
       }
   ],
-  "dynamicAttributes": [                 # atributos dinámicos, es opcional
+  "dynamicAttributes": [
     {
-      "description": "098",              # Valor del atributo
-      "dynamicAttributeId": 17           # Identificador del atributo dinámico
+      "description": "098",
+      "dynamicAttributeId": 17
     },
     {
       "description": "nombre",
       "dynamicAttributeId": 18
     }
-  ],
-  "client": {
-    "code": "1-9",              # Rut cliente.
-    "city": "Puerto Varas",     # Ciudad.
-    "company": "Imaginex",      # Razón social.
-    "municipality": "comuna",   # Comuna.
-    "activity": "giro",         # Giro empresa.
-    "address": "direccion"      # Dirección.
-  }
+  ]
 }
 ```
 ####Respuesta
