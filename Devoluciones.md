@@ -215,7 +215,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `POST /v1/returns.json`
 
-Para crear una devolución y su respectiva nota da credito se debe enviar un JSON con la siguiente estructura:
+Para crear una devolución y su respectiva nota da crédito se debe enviar un JSON con la siguiente estructura:
 
 #### Referencias y Fechas
 ```json
@@ -232,23 +232,23 @@ Para crear una devolución y su respectiva nota da credito se debe enviar un JSO
   "type": 1
 }
 ```
-- **documentTypeId**, Id del [tipo de documento], en este caso uno que sea nota de credito (Integer).
+- **documentTypeId**, Id del [tipo de documento], en este caso, uno que sea nota de crédito (Integer).
 - **officeId**, Id de la [sucursal] donde se emite el documento (Integer).
 - **referenceDocumentId**, Id del [documento] original al cual se le va hacer la devolución (Integer).
 - **emissionDate**, Fecha de emisión de la devolución, se envía en formato GMT (Integer).
 - **expirationDate**, Fecha vencimiento de la devolución, se envía en formato GMT (Integer).
 - **motive**, Indica el motivo de la devolución (String).
 - **declareSii**, Si se desea declarar el documento al Servicio de impuestos internos se envía 1, en caso contrario un 0 (Boolean).
-- **priceAdjustment**, Si la devolución corresponde a un ajuste de precio de los productos se envia 1, en caso contrario 0 (Boolean).
-- **editTexts**, Si la devolución corresponde a una correccion de texto (por forma) se envia 1, en caso contrario 0 (Boolean).
-- **type**, Indica como se va a devoler el dinero del [documento], 0 para devolucion dinero, 1 para forma pago nueva venta, 2 para abono linea de credito (Integer).
+- **priceAdjustment**, Si la devolución corresponde a un ajuste de precio de los productos se envía 1, en caso contrario 0 (Boolean).
+- **editTexts**, Si la devolución corresponde a una corrección de texto (por forma) se envía 1, en caso contrario 0 (Boolean).
+- **type**, Indica como se va a devolver el dinero del [documento], 0 para devolución dinero, 1 para forma pago nueva venta, 2 para abono linea de crédito (Integer).
 
 [tipo de documento]:https://github.com/gmontero/API-Bsale/wiki/Tipos-de-documento
 [sucursal]:https://github.com/gmontero/API-Bsale/wiki/Sucursales
 [documento]:https://github.com/gmontero/API-Bsale/wiki/Documentos
 
 #### Cliente de la devolución
-Para las notas de credito es obligatorio especificar el cliente.
+Para las notas de crédito es obligatorio especificar el cliente.
 ```json
 {
   "client": {
@@ -268,7 +268,7 @@ Para las notas de credito es obligatorio especificar el cliente.
 - **address**, Dirección del cliente (String).
 
 #### Detalles de la devolución
-Para las notas de credito es obligatorio especificar el cliente.
+Para las notas de crédito es obligatorio especificar el cliente.
 ```json
 {
   "details": [
@@ -286,13 +286,13 @@ Para las notas de credito es obligatorio especificar el cliente.
 [detalle del documento]:https://github.com/gmontero/API-Bsale/wiki/Documentos#get-un-detalle-de-un-documento
 
 #### Tres clases de la devolución
-- Si se desea crear una devolucion para corregir informacion, se debe enviar el **editTexts** en 1 y el **priceAdjustment** en 0, ademas de enviar
-en el nodo **details** todos los detalles originales del documento.
+- Si se desea crear una devolución para corregir información, se debe enviar el **editTexts** en 1 y el **priceAdjustment** en 0, ademas de enviar
+en el nodo **details** todos los detalles originales del documento (**quantity** = 0, **unitValue** = 0).
 
-- Si se desea crear una devolucion para ajustar el precio de los productos, se debe enviar el **editTexts** en 0 y el **priceAdjustment** en 1, ademas de enviar
-en el nodo **details** solo los detalles que van a cambair de precio del documento original (**quantity** = 0, **unitValue** = nuevo precio)
+- Si se desea crear una devolución para ajustar el precio de los productos, se debe enviar el **editTexts** en 0 y el **priceAdjustment** en 1, ademas de enviar
+en el nodo **details** solo los detalles que van a cambiar de precio del documento original (**quantity** = 0, **unitValue** = nuevo precio)
 
-- Si se desea crear una devolucion solo para retornar productos, se debe enviar el **editTexts** en 0 y el **priceAdjustment** en 0, ademas de enviar
+- Si se desea crear una devolución solo para retornar productos, se debe enviar el **editTexts** en 0 y el **priceAdjustment** en 0, ademas de enviar
 en el nodo **details** solo los detalles que van a cambiar de cantidad del documento original (**quantity** = nueva cantidad, **unitValue** = 0).
 
 #### Ejemplo de estructura JSON
