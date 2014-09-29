@@ -608,6 +608,17 @@ En el caso de solo necesitar declarar documentos en el SII con Bsale, el detalle
   ],
 }
 ```
+Si se desea generar un documento a partir de otro, se debe enviar el identificador del detalle del documento original:
+```json
+{
+  "details": [
+    {
+      "detailId": 105,
+      "quantity": 1
+    }
+  ],
+}
+```
 es decir no se envía el id de la [variante] y el atributo "comment" contiene el nombre del producto que voy a vender.
 
 - **variantId**, Id de la [variante] que indicara cual variante es la que se esta vendiendo de la variante (Integer).
