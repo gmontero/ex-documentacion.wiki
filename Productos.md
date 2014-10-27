@@ -208,7 +208,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 ```
 ## POST un producto
 
-* `POST /v1/clients.json`
+* `POST /v1/products.json`
 
 Se debe enviar un Json con la siguiente estructura.
 ```json
