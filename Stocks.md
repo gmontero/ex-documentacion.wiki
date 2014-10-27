@@ -16,8 +16,8 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   }
 }
 ```
-- **href**, url del producto (String).
-- **id**, identificador único del producto (Integer).
+- **href**, url del stock (String).
+- **id**, identificador único del stock (Integer).
 - **quantity**, cantidad de la variante (Integer).
 - **variant**, nodo que indica la relación con la variante.
 - **office**, nodo que indica la relación con la sucursal.
