@@ -3,26 +3,29 @@
 Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente estructura:
 ```json
 {
-  "href": "https://api.bsale.cl/v1/variants/101.json",
-  "id": 101,
-  "description": " Sitio Web",
-  "unlimitedStock": 1,
+  "href": "https://api.bsale.cl/v1/variants/5730.json",
+  "id": 5730,
+  "description": "360",
+  "unlimitedStock": 0,
   "allowNegativeStock": 0,
   "state": 0,
-  "barCode": "6584",
-  "code": "6584",
-  "imagestionCenterCost": null,
-  "imagestionAccount": null,
-  "imagestionConceptCod": null,
-  "imagestionProyectCod": null,
+  "barCode": "885370145717",
+  "code": "15",
+  "imagestionCenterCost": 0,
+  "imagestionAccount": 0,
+  "imagestionConceptCod": 0,
+  "imagestionProyectCod": 0,
   "imagestionCategoryCod": 0,
   "imagestionProductId": 0,
   "serialNumber": 0,
   "prestashopCombinationId": 0,
   "prestashopValueId": 0,
   "product": {
-    "href": "https://api.bsale.cl/v1/products/26.json",
-    "id": "26"
+    "href": "https://api.bsale.cl/v1/products/2308.json",
+    "id": "2308"
+  },
+  "attribute_values": {
+    "href": "https://api.bsale.cl/v1/variants/5730/attribute_values.json"
   }
 }
 ```
@@ -44,6 +47,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - **prestashopCombinationId**, identificador en prestashop (Integer).
 - **prestashopValueId**, identificador en prestashop (Integer).
 - **product**, nodo que indica la relación con el producto.
+- **attribute_values**, nodo que indica los valores de los atributos del tipo de producto.
 
 ## GET lista de variantes
 
@@ -74,88 +78,19 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 ```json
 {
   "href": "https://api.bsale.cl/v1/variants.json",
-  "count": 165,
-  "limit": 4,
+  "count": 4591,
+  "limit": 25,
   "offset": 0,
   "items": [
     {
-      "href": "https://api.bsale.cl/v1/variants/101.json",
-      "id": 101,
-      "description": " Sitio Web",
-      "unlimitedStock": 1,
+      "href": "https://api.bsale.cl/v1/variants/5730.json",
+      "id": 5730,
+      "description": "360",
+      "unlimitedStock": 0,
       "allowNegativeStock": 0,
       "state": 0,
-      "barCode": "6584",
-      "code": "6584",
-      "imagestionCenterCost": null,
-      "imagestionAccount": null,
-      "imagestionConceptCod": null,
-      "imagestionProyectCod": null,
-      "imagestionCategoryCod": 0,
-      "imagestionProductId": 0,
-      "serialNumber": 0,
-      "prestashopCombinationId": 0,
-      "prestashopValueId": 0,
-      "product": {
-        "href": "https://api.bsale.cl/v1/products/26.json",
-        "id": "26"
-      }
-    },
-    {
-      "href": "https://api.bsale.cl/v1/variants/167.json",
-      "id": 167,
-      "description": "Anual",
-      "unlimitedStock": 1,
-      "allowNegativeStock": 0,
-      "state": 0,
-      "barCode": "619904148",
-      "code": "619904148",
-      "imagestionCenterCost": null,
-      "imagestionAccount": null,
-      "imagestionConceptCod": null,
-      "imagestionProyectCod": null,
-      "imagestionCategoryCod": 0,
-      "imagestionProductId": 0,
-      "serialNumber": 0,
-      "prestashopCombinationId": 0,
-      "prestashopValueId": 0,
-      "product": {
-        "href": "https://api.bsale.cl/v1/products/75.json",
-        "id": "75"
-      }
-    },
-    {
-      "href": "https://api.bsale.cl/v1/variants/170.json",
-      "id": 170,
-      "description": "Anual",
-      "unlimitedStock": 1,
-      "allowNegativeStock": 0,
-      "state": 0,
-      "barCode": "621165228",
-      "code": "621165228",
-      "imagestionCenterCost": null,
-      "imagestionAccount": null,
-      "imagestionConceptCod": null,
-      "imagestionProyectCod": null,
-      "imagestionCategoryCod": 0,
-      "imagestionProductId": 0,
-      "serialNumber": 0,
-      "prestashopCombinationId": 0,
-      "prestashopValueId": 0,
-      "product": {
-        "href": "https://api.bsale.cl/v1/products/78.json",
-        "id": "78"
-      }
-    },
-    {
-      "href": "https://api.bsale.cl/v1/variants/206.json",
-      "id": 206,
-      "description": "Asesoria Informatica",
-      "unlimitedStock": 1,
-      "allowNegativeStock": 0,
-      "state": 55,
-      "barCode": "1401120184",
-      "code": "1401120184",
+      "barCode": "885370145717",
+      "code": "15",
       "imagestionCenterCost": 0,
       "imagestionAccount": 0,
       "imagestionConceptCod": 0,
@@ -166,8 +101,89 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
       "prestashopCombinationId": 0,
       "prestashopValueId": 0,
       "product": {
-        "href": "https://api.bsale.cl/v1/products/93.json",
-        "id": "93"
+        "href": "https://api.bsale.cl/v1/products/2308.json",
+        "id": "2308"
+      },
+      "attribute_values": {
+        "href": "https://api.bsale.cl/v1/variants/5730/attribute_values.json"
+      }
+    },
+    {
+      "href": "https://api.bsale.cl/v1/variants/5731.json",
+      "id": 5731,
+      "description": "360",
+      "unlimitedStock": 0,
+      "allowNegativeStock": 0,
+      "state": 0,
+      "barCode": "885370202908",
+      "code": "16",
+      "imagestionCenterCost": 0,
+      "imagestionAccount": 0,
+      "imagestionConceptCod": 0,
+      "imagestionProyectCod": 0,
+      "imagestionCategoryCod": 0,
+      "imagestionProductId": 0,
+      "serialNumber": 0,
+      "prestashopCombinationId": 0,
+      "prestashopValueId": 0,
+      "product": {
+        "href": "https://api.bsale.cl/v1/products/2309.json",
+        "id": "2309"
+      },
+      "attribute_values": {
+        "href": "https://api.bsale.cl/v1/variants/5731/attribute_values.json"
+      }
+    },
+    {
+      "href": "https://api.bsale.cl/v1/variants/5732.json",
+      "id": 5732,
+      "description": "360",
+      "unlimitedStock": 0,
+      "allowNegativeStock": 0,
+      "state": 0,
+      "barCode": "885370114850",
+      "code": "17",
+      "imagestionCenterCost": 0,
+      "imagestionAccount": 0,
+      "imagestionConceptCod": 0,
+      "imagestionProyectCod": 0,
+      "imagestionCategoryCod": 0,
+      "imagestionProductId": 0,
+      "serialNumber": 0,
+      "prestashopCombinationId": 0,
+      "prestashopValueId": 0,
+      "product": {
+        "href": "https://api.bsale.cl/v1/products/2310.json",
+        "id": "2310"
+      },
+      "attribute_values": {
+        "href": "https://api.bsale.cl/v1/variants/5732/attribute_values.json"
+      }
+    },
+    {
+      "href": "https://api.bsale.cl/v1/variants/5733.json",
+      "id": 5733,
+      "description": "360",
+      "unlimitedStock": 0,
+      "allowNegativeStock": 0,
+      "state": 0,
+      "barCode": "885370117806",
+      "code": "32",
+      "imagestionCenterCost": 0,
+      "imagestionAccount": 0,
+      "imagestionConceptCod": 0,
+      "imagestionProyectCod": 0,
+      "imagestionCategoryCod": 0,
+      "imagestionProductId": 0,
+      "serialNumber": 0,
+      "prestashopCombinationId": 0,
+      "prestashopValueId": 0,
+      "product": {
+        "href": "https://api.bsale.cl/v1/products/2311.json",
+        "id": "2311"
+      },
+      "attribute_values": {
+        "href": "https://api.bsale.cl/v1/variants/5733/attribute_values.json"
       }
     }
   ]
@@ -175,7 +191,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 ```
 ## GET una variante
 
-* `GET /v1/variants/101.json` retornara una variante específica.
+* `GET /v1/variants/5730.json` retornara una variante específica.
 
 ####Parametros
 
@@ -183,31 +199,34 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 ####Ejemplos
 
-* `GET /v1/variants/101.json?expand=[product]`
+* `GET /v1/variants/5730.json?expand=[product]`
 
 ####Respuesta
 ```json
 {
-  "href": "https://api.bsale.cl/v1/variants/101.json",
-  "id": 101,
-  "description": " Sitio Web",
-  "unlimitedStock": 1,
+  "href": "https://api.bsale.cl/v1/variants/5730.json",
+  "id": 5730,
+  "description": "360",
+  "unlimitedStock": 0,
   "allowNegativeStock": 0,
   "state": 0,
-  "barCode": "6584",
-  "code": "6584",
-  "imagestionCenterCost": null,
-  "imagestionAccount": null,
-  "imagestionConceptCod": null,
-  "imagestionProyectCod": null,
+  "barCode": "885370145717",
+  "code": "15",
+  "imagestionCenterCost": 0,
+  "imagestionAccount": 0,
+  "imagestionConceptCod": 0,
+  "imagestionProyectCod": 0,
   "imagestionCategoryCod": 0,
   "imagestionProductId": 0,
   "serialNumber": 0,
   "prestashopCombinationId": 0,
   "prestashopValueId": 0,
   "product": {
-    "href": "https://api.bsale.cl/v1/products/26.json",
-    "id": "26"
+    "href": "https://api.bsale.cl/v1/products/2308.json",
+    "id": "2308"
+  },
+  "attribute_values": {
+    "href": "https://api.bsale.cl/v1/variants/5730/attribute_values.json"
   }
 }
 ```
@@ -217,6 +236,55 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 ```json
 {
   "count": 165
+}
+```
+## GET valores de atributos de una variante
+
+* `GET /v1/variants/5730/attribute_values.json`
+```json
+{
+  "href": "https://api.bsale.cl/v1/variants/5730/attribute_values.json",
+  "count": 4,
+  "limit": 25,
+  "offset": 0,
+  "items": [
+    {
+      "href": "https://api.bsale.cl/v1/variants/5730/attribute_values/34192.json",
+      "id": 34192,
+      "description": "Microsoft",
+      "attribute": {
+        "href": "https://api.bsale.cl/v1/product_types/6/attributes/25.json",
+        "id": "25"
+      }
+    },
+    {
+      "href": "https://api.bsale.cl/v1/variants/5730/attribute_values/34193.json",
+      "id": 34193,
+      "description": "14-09-2010",
+      "attribute": {
+        "href": "https://api.bsale.cl/v1/product_types/6/attributes/28.json",
+        "id": "28"
+      }
+    },
+    {
+      "href": "https://api.bsale.cl/v1/variants/5730/attribute_values/34194.json",
+      "id": 34194,
+      "description": "370",
+      "attribute": {
+        "href": "https://api.bsale.cl/v1/product_types/6/attributes/29.json",
+        "id": "29"
+      }
+    },
+    {
+      "href": "https://api.bsale.cl/v1/variants/5730/attribute_values/34195.json",
+      "id": 34195,
+      "description": "360",
+      "attribute": {
+        "href": "https://api.bsale.cl/v1/product_types/6/attributes/24.json",
+        "id": "24"
+      }
+    }
+  ]
 }
 ```
 ## POST una variante
@@ -246,6 +314,9 @@ Se debe enviar un Json con la siguiente estructura.
   "product": {
     "href": "https://api.bsale.cl/v1/products/1.json",
     "id": "1"
+  },
+  "attribute_values": {
+    "href": "https://api.bsale.cl/v1/variants/208/attribute_values.json"
   },
   "prestashopCombinationId": 0,
   "imagestionProyectCod": 0,
@@ -284,6 +355,9 @@ Se debe enviar un Json con la siguiente estructura.
     "href": "https://api.bsale.cl/v1/products/1.json",
     "id": "1"
   },
+  "attribute_values": {
+    "href": "https://api.bsale.cl/v1/variants/208/attribute_values.json"
+  },
   "prestashopCombinationId": 0,
   "imagestionProyectCod": 0,
   "barCode": "1394725851",
@@ -311,6 +385,9 @@ Se debe enviar un Json con la siguiente estructura.
   "product": {
     "href": "https://api.bsale.cl/v1/products/1.json",
     "id": "1"
+  },
+  "attribute_values": {
+    "href": "https://api.bsale.cl/v1/variants/208/attribute_values.json"
   },
   "prestashopCombinationId": 0,
   "imagestionProyectCod": 0,

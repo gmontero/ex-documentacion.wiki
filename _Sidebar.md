@@ -149,6 +149,7 @@
   * [[GET lista de variantes|Variantes#wiki-get-lista-de-variantes]]
   * [[GET única variante|Variantes#wiki-get-una-variante]]
   * [[GET cantidad de variantes|Variantes#wiki-get-cantidad-de-variantes]]
+  * [[GET valores de atributos|Variantes#wiki-get-valores-de-atributos-de-una-variantes]]
   * [[POST una variante|Variantes#wiki-post-una-variante]]
   * [[PUT una variante|Variantes#wiki-put-una-variante]]
   * [[DELETE una variante|Variantes#wiki-delete-una-variante-virtualmente]]
