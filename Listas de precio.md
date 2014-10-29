@@ -136,7 +136,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - *expand*, permite expandir instancias y colecciones.
 - *variantid*, filtra por el identificador de la variante (Integer)
 - *code*, filtra por el SKU de la variante (String).
-- *barcode*, filtra por el codigo de barras de la variante (String).
+- *barcode*, filtra por el código de barras de la variante (String).
 
 ####Ejemplos
 
