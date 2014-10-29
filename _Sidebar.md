@@ -45,6 +45,7 @@
   * [[GET detalles|Devoluciones#wiki-get-detalles-de-una-devolución]]
   * [[GET detalle único|Devoluciones#wiki-get-un-detalle-de-una-devolución]]
   * [[POST una devolución|Devoluciones#wiki-post-una-devolución]]
+  * [[POST anular devolución|Devoluciones#wiki-post-anular-devolución]]
 * [[Documentos]]
   * [[Estructura JSON|Documentos#wiki-estructura-json]]
   * [[GET lista de documentos|Documentos#wiki-get-lista-de-documentos]]
