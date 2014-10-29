@@ -358,8 +358,8 @@ en el nodo **details** solo los detalles que van a cambiar de cantidad del docum
 
 * `POST /v1/returns/146/annulments.json`
 
-En la url de la peticion se debe especificar el id de la devolucion, en este caso es 146.
-Para anular una devolucion y generar la nota de debito correspondiente se debe enviar un JSON con la siguiente estructura:
+En la url de la petición se debe especificar el **id** de la devolución, en este caso es 146.
+Para anular una devolución y generar la nota de débito correspondiente se debe enviar un JSON con la siguiente estructura:
 ```json
 {
   "documentTypeId": 37,
@@ -370,12 +370,12 @@ Para anular una devolucion y generar la nota de debito correspondiente se debe e
   "number": 1,
 }
 ```
-- **documentTypeId**, Id del [tipo de documento], en este caso, uno que sea nota de debito (Integer).
-- **referenceDocumentId**, Id de la nota de crédito original al cual se le va hacer la anulacion (Integer).
-- **emissionDate**, Fecha de emisión de la anulacion, se envía en formato GMT (Integer).
-- **expirationDate**, Fecha vencimiento de la anulacion, se envía en formato GMT (Integer).
-- **declareSii**, Si se desea declarar la nota de debito al servicio de impuestos internos se envía 1, en caso contrario un 0 (Boolean).
-- **number**, Es el folio de la nota de debito, si no se envia tomara el siguiente numero disponible (Integer)
+- **documentTypeId**, Id del [tipo de documento], en este caso, uno que sea nota de débito (Integer).
+- **referenceDocumentId**, Id de la nota de crédito original al cual se le va hacer la anulación (Integer).
+- **emissionDate**, Fecha de emisión de la anulación, se envía en formato GMT (Integer).
+- **expirationDate**, Fecha vencimiento de la anulación, se envía en formato GMT (Integer).
+- **declareSii**, Si se desea declarar la nota de débito al servicio de impuestos internos se envía 1, en caso contrario un 0 (Boolean).
+- **number**, Es el folio de la nota de débito, si no se envía tomara el siguiente numero disponible (Integer)
 
 [tipo de documento]:https://github.com/gmontero/API-Bsale/wiki/Tipos-de-documento
 
