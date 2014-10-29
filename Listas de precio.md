@@ -129,7 +129,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 ```
 ## GET detalles de una lista de precio
 
-* `GET /v1/price_lists/3/details.json`
+* `GET /v1/price_lists/1/details.json`
 
 ####Parametros
 
@@ -140,49 +140,65 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 ####Ejemplos
 
-* `GET /v1/price_lists/3/details.json?expand=[variant]`
-* `GET /v1/price_lists/3/details.json?variantid=149`
-* `GET /v1/price_lists/3/details.json?code=12345`
-* `GET /v1/price_lists/3/details.json?barcode=45412431`
+* `GET /v1/price_lists/1/details.json?expand=[variant]`
+* `GET /v1/price_lists/1/details.json?variantid=149`
+* `GET /v1/price_lists/1/details.json?code=12345`
+* `GET /v1/price_lists/1/details.json?barcode=45412431`
 
 ####Respuesta
 ```json
 {
-  "href": "https://api.bsale.cl/v1/price_lists/3/details.json",
-  "count": 114,
-  "limit": 4,
+  "href": "https://api.bsale.cl/v1/price_lists/1/details.json",
+  "count": 1940,
+  "limit": 25,
   "offset": 0,
   "items": [
     {
-      "href": "https://api.bsale.cl/v1/price_lists/3/details/349.json",
-      "id": 349,
-      "priceListId": 3,
-      "variantId": 149,
-      "variantValue": "1.0"
+      "href": "https://api.bsale.cl/v1/price_lists/1/details/1.json",
+      "id": 1,
+      "variantValue": 10000.0,
+      "variant": {
+        "href": "https://api.bsale.cl/v1/variant/5.json",
+        "id": "5"
+      }
     },
     {
-      "href": "https://api.bsale.cl/v1/price_lists/3/details/350.json",
-      "id": 350,
-      "priceListId": 3,
-      "variantId": 83,
-      "variantValue": "1.0"
+      "href": "https://api.bsale.cl/v1/price_lists/1/details/2.json",
+      "id": 2,
+      "variantValue": 102345.0,
+      "variant": {
+        "href": "https://api.bsale.cl/v1/variant/6.json",
+        "id": "6"
+      }
     },
     {
-      "href": "https://api.bsale.cl/v1/price_lists/3/details/351.json",
-      "id": 351,
-      "priceListId": 3,
-      "variantId": 78,
-      "variantValue": "1.0"
+      "href": "https://api.bsale.cl/v1/price_lists/1/details/3.json",
+      "id": 3,
+      "variantValue": 10000.0,
+      "variant": {
+        "href": "https://api.bsale.cl/v1/variant/8.json",
+        "id": "8"
+      }
     },
     {
-      "href": "https://api.bsale.cl/v1/price_lists/3/details/352.json",
-      "id": 352,
-      "priceListId": 3,
-      "variantId": 169,
-      "variantValue": "50.0"
+      "href": "https://api.bsale.cl/v1/price_lists/1/details/4.json",
+      "id": 4,
+      "variantValue": 10000.0,
+      "variant": {
+        "href": "https://api.bsale.cl/v1/variant/9.json",
+        "id": "9"
+      }
+    },
+    {
+      "href": "https://api.bsale.cl/v1/price_lists/1/details/5.json",
+      "id": 5,
+      "variantValue": 10000.0,
+      "variant": {
+        "href": "https://api.bsale.cl/v1/variant/10.json",
+        "id": "10"
+      }
     }
-  ],
-  "next": "https://api.bsale.cl/v1/price_lists/3/details.json?limit=25\u0026offset=25"
+  ]
 }
 ```
 ## GET un detalle de una lista de precio
