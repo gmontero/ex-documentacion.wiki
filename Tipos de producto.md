@@ -5,11 +5,14 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 {
   "href": "https://api.bsale.cl/v1/product_types/2.json",
   "id": 2,
-  "name": "APPS Recurrente",
+  "name": "Sin Tipo de Producto",
   "isEditable": 1,
   "state": 0,
   "imagestionCategoryId": 0,
-  "prestashopCategoryId": 0
+  "prestashopCategoryId": 0,
+  "attributes": {
+    "href": "https://api.bsale.cl/v1/product_types/2/attributes.json"
+  }
 }
 ```
 - **href**, url del tipo de producto (String).
@@ -42,72 +45,57 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 ```json
 {
   "href": "https://api.bsale.cl/v1/product_types.json",
-  "count": 7,
+  "count": 4,
   "limit": 25,
   "offset": 0,
   "items": [
     {
-      "href": "https://api.bsale.cl/v1/product_types/3.json",
-      "id": 3,
-      "name": "APPS One Time",
+      "href": "https://api.bsale.cl/v1/product_types/30.json",
+      "id": 30,
+      "name": "Accesorios Computación",
       "isEditable": 1,
       "state": 0,
       "imagestionCategoryId": 0,
-      "prestashopCategoryId": 0
+      "prestashopCategoryId": 0,
+      "attributes": {
+        "href": "https://api.bsale.cl/v1/product_types/30/attributes.json"
+      }
     },
     {
-      "href": "https://api.bsale.cl/v1/product_types/2.json",
-      "id": 2,
-      "name": "APPS Recurrente",
+      "href": "https://api.bsale.cl/v1/product_types/9.json",
+      "id": 9,
+      "name": "Arriendo de producto",
       "isEditable": 1,
       "state": 0,
       "imagestionCategoryId": 0,
-      "prestashopCategoryId": 0
+      "prestashopCategoryId": 0,
+      "attributes": {
+        "href": "https://api.bsale.cl/v1/product_types/9/attributes.json"
+      }
     },
     {
-      "href": "https://api.bsale.cl/v1/product_types/4.json",
-      "id": 4,
-      "name": "Desarrollo One Time",
+      "href": "https://api.bsale.cl/v1/product_types/16.json",
+      "id": 16,
+      "name": "ARRIENDOS CHILEAN",
       "isEditable": 1,
       "state": 0,
       "imagestionCategoryId": 0,
-      "prestashopCategoryId": 0
-    },
-    {
-      "href": "https://api.bsale.cl/v1/product_types/7.json",
-      "id": 7,
-      "name": "Desarrollo Recurrente",
-      "isEditable": 1,
-      "state": 0,
-      "imagestionCategoryId": 0,
-      "prestashopCategoryId": 0
-    },
-    {
-      "href": "https://api.bsale.cl/v1/product_types/6.json",
-      "id": 6,
-      "name": "Plataforma One Time",
-      "isEditable": 1,
-      "state": 0,
-      "imagestionCategoryId": 0,
-      "prestashopCategoryId": 0
+      "prestashopCategoryId": 0,
+      "attributes": {
+        "href": "https://api.bsale.cl/v1/product_types/16/attributes.json"
+      }
     },
     {
       "href": "https://api.bsale.cl/v1/product_types/5.json",
       "id": 5,
-      "name": "Plataforma Recurrente",
+      "name": "Artículos Oficina",
       "isEditable": 1,
       "state": 0,
       "imagestionCategoryId": 0,
-      "prestashopCategoryId": 0
-    },
-    {
-      "href": "https://api.bsale.cl/v1/product_types/1.json",
-      "id": 1,
-      "name": "Sin Tipo",
-      "isEditable": 0,
-      "state": 0,
-      "imagestionCategoryId": 0,
-      "prestashopCategoryId": 0
+      "prestashopCategoryId": 0,
+      "attributes": {
+        "href": "https://api.bsale.cl/v1/product_types/5/attributes.json"
+      }
     }
   ]
 }
@@ -121,11 +109,14 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 {
   "href": "https://api.bsale.cl/v1/product_types/2.json",
   "id": 2,
-  "name": "APPS Recurrente",
+  "name": "Sin Tipo de Producto",
   "isEditable": 1,
   "state": 0,
   "imagestionCategoryId": 0,
-  "prestashopCategoryId": 0
+  "prestashopCategoryId": 0,
+  "attributes": {
+    "href": "https://api.bsale.cl/v1/product_types/2/attributes.json"
+  }
 }
 ```
 
@@ -187,5 +178,39 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 ```json
 {
   "count": 1926
+}
+```
+
+## GET atributos de un tipo de producto
+
+* `GET /v1/product_types/2/attributes.json`
+```json
+{
+  "href": "https://api.bsale.cl/v1/product_types/2/attributes.json",
+  "count": 2,
+  "limit": 25,
+  "offset": 0,
+  "items": [
+    {
+      "href": "https://api.bsale.cl/v1/product_types/2/attributes/2.json",
+      "id": 2,
+      "name": "Familia",
+      "isMandatory": 0,
+      "generateVariantName": 0,
+      "hasOptions": 0,
+      "options": null,
+      "state": 0
+    },
+    {
+      "href": "https://api.bsale.cl/v1/product_types/2/attributes/3.json",
+      "id": 3,
+      "name": "Categoria",
+      "isMandatory": 0,
+      "generateVariantName": 0,
+      "hasOptions": 0,
+      "options": null,
+      "state": 0
+    }
+  ]
 }
 ```

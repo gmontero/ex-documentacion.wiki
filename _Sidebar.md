@@ -143,6 +143,7 @@
   * [[GET único tipo de producto|Tipos-de-producto#wiki-get-un-tipo-de-producto]]
   * [[GET productos de un tipo|Tipos-de-producto#wiki-get-productos-de-un-tipo-de-producto]]
   * [[GET cantidad de tipos de producto|Tipos-de-producto#wiki-get-cantidad-de-tipos-de-producto]]
+  * [[GET atributos|Tipos-de-producto#wiki-get-atributos-de-un-tipo-de-producto]]
 * [[Variantes]]
   * [[Estructura JSON|Variantes#wiki-estructura-json]]
   * [[GET lista de variantes|Variantes#wiki-get-lista-de-variantes]]
