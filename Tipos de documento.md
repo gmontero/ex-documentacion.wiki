@@ -59,9 +59,9 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - *fields*, solo devolver atributos específicos de un recurso
 - *expand*, permite expandir instancias y colecciones.
 - *name*, Permite filtrar por nombre del tipo de documento.
-- *codesii*, filtra por el código tributario del tipo de documento.
+- *codesii*, filtra por el código tributario del tipo de documento (String).
 - *ledgeraccount*, filtra por la cuenta contable del tipo de documento.
-- *booktypeid*, filtra por el tipo de libro que pertenece.
+- *booktypeid*, filtra por el tipo de libro que pertenece (Integer).
 - *iselectronicdocument*, permite filtrar si el tipo de documento es electrónico No(0) o Si(1) (Boolean).
 - *state*, boolean (0 o 1) indica si los tipos de documento están activos(0) inactivos(1).
 
@@ -162,7 +162,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 ```
 ## GET un tipo de documento
 
-* `GET /v1/document_types/1.json` retornara un tipo de libro específico.
+* `GET /v1/document_types/1.json` retornara un tipo de documento específico.
 
 ####Parametros
 
@@ -204,5 +204,26 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 ```json
 {
   "count": 3
+}
+```
+
+## GET folios disponibles de un tipo de documento
+
+* `GET /v1/document_types/number_availables.json`
+
+####Parametros
+
+- *codesii*, filtra por el código tributario del tipo de documento (String).
+- *documenttypeid*, filtra por el identificador del tipo de documento (Integer).
+
+####Ejemplos
+
+* `GET /v1/document_types/number_availables.json?codesii=33`
+* `GET /v1/document_types/number_availables.json?documenttypeid=1`
+
+####Respuesta
+```json
+{
+  "numbers_available": 430
 }
 ```
