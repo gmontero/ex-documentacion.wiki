@@ -33,7 +33,9 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - *fields*, solo devolver atributos específicos de un recurso
 - *expand*, permite expandir instancias y colecciones.
 - *officeid*, Permite filtrar por sucursal.
-- *variantid*, filtra por porcentaje de variante.
+- *variantid*, filtra por el identificador de la variante (Integer)
+- *code*, filtra por el SKU de la variante (String).
+- *barcode*, filtra por el codigo de barras de la variante (String).
 
 ####Ejemplos
 
