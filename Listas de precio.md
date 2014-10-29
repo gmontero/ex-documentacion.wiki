@@ -133,16 +133,17 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 ####Parametros
 
+- *expand*, permite expandir instancias y colecciones.
 - *variantid*, filtra por el identificador de la variante (Integer)
 - *code*, filtra por el SKU de la variante (String).
 - *barcode*, filtra por el codigo de barras de la variante (String).
 
 ####Ejemplos
 
+* `GET /v1/price_lists/3/details.json?expand=[variant]`
 * `GET /v1/price_lists/3/details.json?variantid=149`
 * `GET /v1/price_lists/3/details.json?code=12345`
 * `GET /v1/price_lists/3/details.json?barcode=45412431`
-* `GET /v1/price_lists/3/details.json?expand=[variant]`
 
 ####Respuesta
 ```json
