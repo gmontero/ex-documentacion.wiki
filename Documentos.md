@@ -608,7 +608,7 @@ En el caso de solo necesitar declarar documentos en el SII con Bsale, el detalle
   ],
 }
 ```
-Tambien es posible especificar los impuestos, enviando su codigo tributario y el porcentaje que se le quiere aplicar al producto.
+También es posible especificar los impuestos, enviando su código tributario y el porcentaje que se le quiere aplicar al producto.
 ```json
 {
   "details": [
