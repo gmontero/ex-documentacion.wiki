@@ -608,6 +608,29 @@ En el caso de solo necesitar declarar documentos en el SII con Bsale, el detalle
   ],
 }
 ```
+Tambien es posible especificar los impuestos, enviando su codigo tributario y el porcentaje que se le quiere aplicar al producto.
+```json
+{
+  "details": [
+    {
+      "netUnitValue": 53975,
+      "quantity": 1,
+      "taxes": [
+        {
+          "code": 14,
+          "percentage": 19
+        },
+        {
+          "code": 35,
+          "percentage": 46.9
+        }
+      ],
+      "comment": "el nombre del producto que voy a vender",
+      "discount": 5
+    }
+  ],
+}
+```
 Si se desea generar un documento a partir de otro, se debe enviar el identificador del detalle del documento original:
 ```json
 {
