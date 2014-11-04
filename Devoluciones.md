@@ -268,7 +268,6 @@ Para las notas de crédito es obligatorio especificar el cliente.
 - **address**, Dirección del cliente (String).
 
 #### Detalles de la devolución
-Para las notas de crédito es obligatorio especificar el cliente.
 ```json
 {
   "details": [
