@@ -61,5 +61,4 @@ respuesta = JSON.parse(response.body)
 
 #Esto es sólo para poder visualizar lo que se está retornando
 puts respuesta
-
 ```

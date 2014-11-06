@@ -57,5 +57,4 @@ namespace get_bsale_api
         }
     }
 }
-
 ```
