@@ -1,6 +1,7 @@
 * [[Home]]
 * [[Comenzando a utilizar la API]]
 * [[Herramientas útiles]]
+* [[Ejemplos de peticion en PHP]]
 * [[Atributos dinámicos]]
   * [[Estructura JSON|Atributos-dinámicos#wiki-estructura-json]]
   * [[GET lista de atributos|Atributos-dinámicos#wiki-obtener-una-colección-de-atributos-dinámicos]]
