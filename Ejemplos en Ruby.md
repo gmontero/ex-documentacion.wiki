@@ -17,7 +17,7 @@ request = Net::HTTP::Get.new(uri.request_uri)
 
 # Configura cabeceras
 request['Content-Type'] = 'application/json'
-request['access_token'] = '09133626ffa3718dfedb58be12f7cba880cfcfea'
+request['access_token'] = 'tu token de acceso'
 response = http.request(request)
 respuesta = JSON.parse(response.body)
 
@@ -51,7 +51,7 @@ request = Net::HTTP::Post.new(uri.request_uri)
 
 # Configura cabeceras
 request['Content-Type'] = 'application/json'
-request['access_token'] = '09133626ffa3718dfedb58be12f7cba880cfcfea'
+request['access_token'] = 'tu token de acceso'
 
 #Parametros
 request.body = estructura_json.to_json
