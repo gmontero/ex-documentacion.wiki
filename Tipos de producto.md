@@ -214,3 +214,31 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   ]
 }
 ```
+## POST un tipo de producto
+
+* `POST /v1/product_types.json`
+
+Se debe enviar un Json con la siguiente estructura.
+```json
+{
+  "name": "Consolas Next GEN",
+  "attributes": [
+    {
+      "name": "Fabricante",
+      "isMandatory": 0,
+      "generateVariantName": 1,
+      "hasOptions": 1,
+      "options": "Nintendo|Microsoft|Sony",
+      "state": 0
+    },
+    {
+      "name": "Sistema",
+      "isMandatory": 0,
+      "generateVariantName": 1,
+      "hasOptions": 1,
+      "options": "Wii U|Xone|PS4",
+      "state": 0
+    }
+  ]
+}
+```
