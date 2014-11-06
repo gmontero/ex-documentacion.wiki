@@ -14,7 +14,7 @@ Module Module1
 
         'se define la url del método de la api.
         Dim url As String = "https://api.bsale.cl/v1/clients.json"
-        Dim token As String = "a09e3c71e5276d9343acdcd9a56f3dad4e3598c3"
+        Dim token As String = "tu token de acceso"
 
         'Se configura la peticion.
         Dim peticion As HttpWebRequest = WebRequest.Create(url)
