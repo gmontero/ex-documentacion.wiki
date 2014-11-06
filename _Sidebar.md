@@ -2,6 +2,7 @@
 * [[Comenzando a utilizar la API]]
 * [[Herramientas útiles]]
 * [[Ejemplos en PHP]]
+* [[Ejemplos en C#]]
 * [[Atributos dinámicos]]
   * [[Estructura JSON|Atributos-dinámicos#wiki-estructura-json]]
   * [[GET lista de atributos|Atributos-dinámicos#wiki-obtener-una-colección-de-atributos-dinámicos]]
