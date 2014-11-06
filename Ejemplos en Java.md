@@ -1,11 +1,6 @@
 ## Enviar un GET
 
 ```java
-/*
- * To change this license header, choose License Headers in Project Properties.
- * To change this template file, choose Tools | Templates
- * and open the template in the editor.
- */
 package testbsale;
 
 import java.io.BufferedReader;
@@ -16,15 +11,7 @@ import org.apache.http.HttpResponse;
 import org.apache.http.client.methods.HttpGet;
 import org.apache.http.impl.client.DefaultHttpClient;
 
-/**
- *
- * @author carlos
- */
 public class Testbsale {
-
-    /**
-     * @param args the command line arguments
-     */
     public static void main(String[] args) {
 
         String error;
