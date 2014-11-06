@@ -104,6 +104,7 @@ public class Testbsale {
             BufferedReader br = new BufferedReader(
                     new InputStreamReader((response.getEntity().getContent())));
 
+            //Esto es sólo para poder visualizar lo que se está retornando
             String output;
             System.out.println("Respuesta de Bsale: \n");
             while ((output = br.readLine()) != null) {
