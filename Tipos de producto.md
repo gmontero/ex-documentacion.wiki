@@ -222,6 +222,41 @@ Se debe enviar un Json con la siguiente estructura.
 ```json
 {
   "name": "Consolas Next GEN",
+}
+```
+#### Atributos (Opcional)
+Si se desean crear atributos especiales para el tipo de producto se debe enviar la siguiente estructura.
+```json
+"attributes": [
+  {
+    "name": "Fabricante",
+    "isMandatory": 0,
+    "generateVariantName": 1,
+    "hasOptions": 1,
+    "options": "Nintendo|Microsoft|Sony",
+    "state": 0
+  },
+  {
+    "name": "Sistema",
+    "isMandatory": 0,
+    "generateVariantName": 1,
+    "hasOptions": 1,
+    "options": "Wii U|Xone|PS4",
+    "state": 0
+  }
+]
+```
+- **name**, nombre del atributo (String).
+- **isMandatory**, indica si el atributo es obligatorio, 0 es No 1 es Si (Boolean).
+- **generateVariantName**, indica si el atributo se usara para generar el nombre de la variante, 0 es No 1 es Si(Boolean).
+- **hasOptions**, indica si el atributo tendra opciones, 0 es No 1 es Si (Boolean).
+- **options**, opciones del atributo, se separan con el caracter "|" (String).
+- **state**, indica el estado del atributo, 0 Activo 1 Inactivo (Boolean).
+
+#### Ejemplo de estructura JSON
+```json
+{
+  "name": "Consolas Next GEN",
   "attributes": [
     {
       "name": "Fabricante",
