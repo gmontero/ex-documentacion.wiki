@@ -314,7 +314,7 @@ el "id" del atributo.
 ]
 ```
 - **description**, Valor del atributo (String).
-- **attributeId**, identificador unico del [atributo] (Integer).
+- **attributeId**, identificador unico del [atributo] esto viene del tipo de producto (Integer).
 [atributo]:https://github.com/gmontero/API-Bsale/wiki/Tipos-de-producto#get-atributos-de-un-tipo-de-producto
 
 #### Ejemplo de estructura JSON
