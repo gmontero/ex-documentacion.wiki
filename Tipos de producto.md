@@ -277,3 +277,82 @@ Si se desean crear atributos especiales para el tipo de producto se debe enviar 
   ]
 }
 ```
+####Respuesta
+```json
+{
+  "href": "https://api.bsale.cl/v1/product_types/44.json",
+  "id": 44,
+  "name": "Consolas Next GEN",
+  "isEditable": 1,
+  "state": 0,
+  "imagestionCategoryId": 0,
+  "prestashopCategoryId": 0,
+  "attributes": {
+    "href": "https://api.bsale.cl/v1/product_types/44/attributes.json"
+  }
+}
+```
+
+## PUT un tipo de producto
+
+* `PUT /v1/variants/44.json`
+
+Se debe enviar un Json con la siguiente estructura, si se desea cambiar los atributos se debe enviar el "id" de lo contrario se crea otro atributo.
+```json
+{
+  "id": 44,
+  "name": "Consolas Next GEN 2",
+  "attributes": [
+    {
+      "id": 1,
+      "name": "Fabricante",
+      "isMandatory": 0,
+      "generateVariantName": 1,
+      "hasOptions": 1,
+      "options": "Nintendo|Microsoft|Sony",
+      "state": 0
+    },
+    {
+      "id": 2,
+      "name": "Sistema",
+      "isMandatory": 0,
+      "generateVariantName": 1,
+      "hasOptions": 1,
+      "options": "Wii U|Xone|PS4",
+      "state": 0
+    }
+  ]
+}
+```
+####Respuesta
+```json
+{
+  "href": "https://api.bsale.cl/v1/product_types/44.json",
+  "id": 44,
+  "name": "Consolas Next GEN",
+  "isEditable": 1,
+  "state": 0,
+  "imagestionCategoryId": 0,
+  "prestashopCategoryId": 0,
+  "attributes": {
+    "href": "https://api.bsale.cl/v1/product_types/44/attributes.json"
+  }
+}
+```
+## DELETE un tipo de producto
+
+* `DELETE /v1/product_types/44.json` cambia el estado del tipo de producto.
+```json
+{
+  "href": "https://api.bsale.cl/v1/product_types/44.json",
+  "id": 44,
+  "name": "Consolas Next GEN 2",
+  "isEditable": 1,
+  "state": 1,
+  "imagestionCategoryId": 0,
+  "prestashopCategoryId": 0,
+  "attributes": {
+    "href": "https://api.bsale.cl/v1/product_types/44/attributes.json"
+  }
+}
+```

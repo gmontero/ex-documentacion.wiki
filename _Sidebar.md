@@ -150,6 +150,8 @@
   * [[GET cantidad de tipos de producto|Tipos-de-producto#wiki-get-cantidad-de-tipos-de-producto]]
   * [[GET atributos|Tipos-de-producto#wiki-get-atributos-de-un-tipo-de-producto]]
   * [[POST un tipo de producto|Tipos-de-producto#wiki-post-un-tipo-de-producto]]
+  * [[PUT un tipo de producto|Tipos-de-producto#wiki-put-un-tipo-de-producto]]
+  * [[DELETE un tipo de producto|Tipos-de-producto#wiki-delete-un-tipo-de-producto]]
 * [[Variantes]]
   * [[Estructura JSON|Variantes#wiki-estructura-json]]
   * [[GET lista de variantes|Variantes#wiki-get-lista-de-variantes]]
