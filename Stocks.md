@@ -6,6 +6,8 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   "href": "https://api.bsale.cl/v1/stocks/629.json",
   "id": 629,
   "quantity": 60.36,
+  "quantityReserved": 0.0,
+  "quantityAvailable": 60.36,
   "variant": {
     "href": "https://api.bsale.cl/v1/variants/351.json",
     "id": "351"
@@ -18,7 +20,9 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 ```
 - **href**, url del stock (String).
 - **id**, identificador único del stock (Integer).
-- **quantity**, cantidad de la variante (Integer).
+- **quantity**, cantidad de la variante (Float).
+- **quantityReserved**, cantidad reservada de la variante en borradores o en documento pendientes de despachar (Float).
+- **quantityAvailable**, cantidad disponible de la variante (Float).
 - **variant**, nodo que indica la relación con la variante.
 - **office**, nodo que indica la relación con la sucursal.
 
@@ -55,6 +59,8 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
       "href": "https://api.bsale.cl/v1/stocks/629.json",
       "id": 629,
       "quantity": 60.36,
+      "quantityReserved": 0.0,
+      "quantityAvailable": 60.36,
       "variant": {
         "href": "https://api.bsale.cl/v1/variants/351.json",
         "id": "351"
@@ -68,6 +74,8 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
       "href": "https://api.bsale.cl/v1/stocks/630.json",
       "id": 630,
       "quantity": 0.0,
+      "quantityReserved": 0.0,
+      "quantityAvailable": 0.0,
       "variant": {
         "href": "https://api.bsale.cl/v1/variants/351.json",
         "id": "351"
@@ -98,6 +106,8 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   "href": "https://api.bsale.cl/v1/stocks/629.json",
   "id": 629,
   "quantity": 60.36,
+  "quantityReserved": 0.0,
+  "quantityAvailable": 60.36,
   "variant": {
     "href": "https://api.bsale.cl/v1/variants/351.json",
     "id": "351"
