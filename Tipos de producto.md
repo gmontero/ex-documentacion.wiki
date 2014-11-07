@@ -183,32 +183,32 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 ## GET atributos de un tipo de producto
 
-* `GET /v1/product_types/2/attributes.json`
+* `GET /v1/product_types/44/attributes.json`
 ```json
 {
-  "href": "https://api.bsale.cl/v1/product_types/2/attributes.json",
+  "href": "https://api.bsale.cl/v1/product_types/44/attributes.json",
   "count": 2,
   "limit": 25,
   "offset": 0,
   "items": [
     {
-      "href": "https://api.bsale.cl/v1/product_types/2/attributes/2.json",
-      "id": 2,
-      "name": "Familia",
+      "href": "https://api.bsale.cl/v1/product_types/44/attributes/46.json",
+      "id": 46,
+      "name": "Fabricante",
       "isMandatory": 0,
-      "generateVariantName": 0,
-      "hasOptions": 0,
-      "options": null,
+      "generateVariantName": 1,
+      "hasOptions": 1,
+      "options": "Nintendo|Microsoft|Sony",
       "state": 0
     },
     {
-      "href": "https://api.bsale.cl/v1/product_types/2/attributes/3.json",
-      "id": 3,
-      "name": "Categoria",
+      "href": "https://api.bsale.cl/v1/product_types/44/attributes/47.json",
+      "id": 47,
+      "name": "Sistema",
       "isMandatory": 0,
-      "generateVariantName": 0,
-      "hasOptions": 0,
-      "options": null,
+      "generateVariantName": 1,
+      "hasOptions": 1,
+      "options": "Wii U|Xone|PS4",
       "state": 0
     }
   ]
