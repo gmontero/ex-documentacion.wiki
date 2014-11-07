@@ -20,7 +20,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 ```
 - **href**, url del stock (String).
 - **id**, identificador único del stock (Integer).
-- **quantity**, cantidad de la variante (Float).
+- **quantity**, cantidad real de la variante (Float).
 - **quantityReserved**, cantidad reservada de la variante en borradores o en documento pendientes de despachar (Float).
 - **quantityAvailable**, cantidad disponible de la variante (Float).
 - **variant**, nodo que indica la relación con la variante.
