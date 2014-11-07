@@ -295,6 +295,32 @@ Se debe enviar un Json con la siguiente estructura.
 ```json
 {
   "productId": 595,
+  "description": "Nintendo Wii U Pro Controller"
+}
+```
+#### Valor de los atributos
+Si el tipo de producto al que pertenece la variante posee atributos, se deben enviar los valores que eston van a tener, junto con
+el "id" del atributo.
+```json
+"attribute_values": [
+  {
+    "description": "Nintendo",
+    "attributeId": 46
+  },
+  {
+    "description": "Wii U",
+    "attributeId": 47
+  }
+]
+```
+- **description**, Valor del atributo (String).
+- **attributeId**, identificador unico del [atributo] (Integer).
+[atributo]:https://github.com/gmontero/API-Bsale/wiki/Tipos-de-producto#get-atributos-de-un-tipo-de-producto
+
+#### Ejemplo de estructura JSON
+```json
+{
+  "productId": 595,
   "description": "Nintendo Wii U Pro Controller",
   "attribute_values": [
     {
@@ -359,6 +385,7 @@ Se debe enviar un Json con la siguiente estructura.
   ]
 }
 ```
+
 ####Respuesta
 ```json
 {
