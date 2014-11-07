@@ -294,112 +294,128 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 Se debe enviar un Json con la siguiente estructura.
 ```json
 {
-  "unlimitedStock": 0,
-  "allowNegativeStock": 0,
-  "description": "Calcetas con rombos",
-  "code": "1394725851",
-  "serialNumber": "15269874",
-  "productID": "1",
-  "barCode": "1394725851"
+  "productId": 595,
+  "description": "Nintendo Wii U Pro Controller",
+  "attribute_values": [
+    {
+      "description": "Nintendo",
+      "attributeId": 46
+    },
+    {
+      "description": "Wii U",
+      "attributeId": 47
+    }
+  ]
 }
 ```
 ####Respuesta
 ```json
 {
-  "code": "1394725851",
-  "imagestionAccount": 0,
-  "state": 0,
-  "allowNegativeStock": 0,
+  "href": "https://api.bsale.cl/v1/variants/2110.json",
+  "id": 2110,
+  "description": "Nintendo Wii U Pro Controller",
   "unlimitedStock": 0,
+  "allowNegativeStock": 0,
+  "state": 0,
+  "barCode": 1415381671,
+  "code": 1415381671,
+  "imagestionCenterCost": 0,
+  "imagestionAccount": 0,
+  "imagestionConceptCod": 0,
+  "imagestionProyectCod": 0,
+  "imagestionCategoryCod": 0,
+  "imagestionProductId": 0,
+  "serialNumber": 0,
+  "prestashopCombinationId": 0,
+  "prestashopValueId": 0,
   "product": {
-    "href": "https://api.bsale.cl/v1/products/1.json",
-    "id": "1"
+    "href": "https://api.bsale.cl/v1/products/595.json",
+    "id": "595"
   },
   "attribute_values": {
-    "href": "https://api.bsale.cl/v1/variants/208/attribute_values.json"
-  },
-  "prestashopCombinationId": 0,
-  "imagestionProyectCod": 0,
-  "barCode": "1394725851",
-  "serialNumber": 15269874,
-  "prestashopValueId": 0,
-  "description": "Calcetas con rombos",
-  "href": "https://api.bsale.cl/v1/variants/208.json",
-  "imagestionProductId": 0,
-  "imagestionCategoryCod": 0,
-  "imagestionCenterCost": 0,
-  "imagestionConceptCod": 0,
-  "id": 208
+    "href": "https://api.bsale.cl/v1/variants/2110/attribute_values.json"
+  }
 }
 ```
 ## PUT una variante
 
-* `PUT /v1/variants/208.json`
+* `PUT /v1/variants/2110.json`
 
 Se debe enviar un Json con la siguiente estructura.
 ```json
 {
-  "id": 208,
-  "description": "Calcetas con rombos rojos"
+  "id": 2110,
+  "productId": 595,
+  "description": "Nintendo Wii U Basic Controller",
+  "attribute_values": [
+    {
+      "description": "Nintendo",
+      "attributeId": 46
+    },
+    {
+      "description": "Wii U",
+      "attributeId": 47
+    }
+  ]
 }
 ```
 ####Respuesta
 ```json
 {
-  "code": "1394725851",
-  "imagestionAccount": 0,
-  "state": 0,
-  "allowNegativeStock": 0,
+  "href": "https://api.bsale.cl/v1/variants/2110.json",
+  "id": 2110,
+  "description": "Nintendo Wii U Basic Controller",
   "unlimitedStock": 0,
+  "allowNegativeStock": 0,
+  "state": 0,
+  "barCode": 1415381671,
+  "code": 1415381671,
+  "imagestionCenterCost": 0,
+  "imagestionAccount": 0,
+  "imagestionConceptCod": 0,
+  "imagestionProyectCod": 0,
+  "imagestionCategoryCod": 0,
+  "imagestionProductId": 0,
+  "serialNumber": 0,
+  "prestashopCombinationId": 0,
+  "prestashopValueId": 0,
   "product": {
-    "href": "https://api.bsale.cl/v1/products/1.json",
-    "id": "1"
+    "href": "https://api.bsale.cl/v1/products/595.json",
+    "id": "595"
   },
   "attribute_values": {
-    "href": "https://api.bsale.cl/v1/variants/208/attribute_values.json"
-  },
-  "prestashopCombinationId": 0,
-  "imagestionProyectCod": 0,
-  "barCode": "1394725851",
-  "serialNumber": 15269874,
-  "prestashopValueId": 0,
-  "description": "Calcetas con rombos rojos",
-  "href": "https://api.bsale.cl/v1/variants/208.json",
-  "imagestionProductId": 0,
-  "imagestionCategoryCod": 0,
-  "imagestionCenterCost": 0,
-  "imagestionConceptCod": 0,
-  "id": 208
+    "href": "https://api.bsale.cl/v1/variants/2110/attribute_values.json"
+  }
 }
 ```
 ## DELETE una variante virtualmente
 
-* `DELETE /v1/variants/208.json` cambia el estado de la variante.
+* `DELETE /v1/variants/2110.json` cambia el estado de la variante.
 ```json
 {
-  "code": "1394725851",
-  "imagestionAccount": 0,
-  "state": 1,
-  "allowNegativeStock": 0,
+  "href": "https://api.bsale.cl/v1/variants/2110.json",
+  "id": 2110,
+  "description": "Nintendo Wii U Basic Controller",
   "unlimitedStock": 0,
+  "allowNegativeStock": 0,
+  "state": 1,
+  "barCode": 1415381671,
+  "code": 1415381671,
+  "imagestionCenterCost": 0,
+  "imagestionAccount": 0,
+  "imagestionConceptCod": 0,
+  "imagestionProyectCod": 0,
+  "imagestionCategoryCod": 0,
+  "imagestionProductId": 0,
+  "serialNumber": 0,
+  "prestashopCombinationId": 0,
+  "prestashopValueId": 0,
   "product": {
-    "href": "https://api.bsale.cl/v1/products/1.json",
-    "id": "1"
+    "href": "https://api.bsale.cl/v1/products/595.json",
+    "id": "595"
   },
   "attribute_values": {
-    "href": "https://api.bsale.cl/v1/variants/208/attribute_values.json"
-  },
-  "prestashopCombinationId": 0,
-  "imagestionProyectCod": 0,
-  "barCode": "1394725851",
-  "serialNumber": 15269874,
-  "prestashopValueId": 0,
-  "description": "Calcetas con rombos rojos",
-  "href": "https://api.bsale.cl/v1/variants/208.json",
-  "imagestionProductId": 0,
-  "imagestionCategoryCod": 0,
-  "imagestionCenterCost": 0,
-  "imagestionConceptCod": 0,
-  "id": 208
+    "href": "https://api.bsale.cl/v1/variants/2110/attribute_values.json"
+  }
 }
 ```
