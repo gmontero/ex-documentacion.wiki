@@ -249,8 +249,8 @@ Si se desean crear atributos especiales para el tipo de producto se debe enviar 
 - **name**, nombre del atributo (String).
 - **isMandatory**, indica si el atributo es obligatorio, 0 es No 1 es Si (Boolean).
 - **generateVariantName**, indica si el atributo se usara para generar el nombre de la variante, 0 es No 1 es Si(Boolean).
-- **hasOptions**, indica si el atributo tendra opciones, 0 es No 1 es Si (Boolean).
-- **options**, opciones del atributo, se separan con el caracter "|" (String).
+- **hasOptions**, indica si el atributo tendrá opciones, 0 es No 1 es Si (Boolean).
+- **options**, opciones del atributo, se separan con el carácter "|" (String).
 - **state**, indica el estado del atributo, 0 Activo 1 Inactivo (Boolean).
 
 #### Ejemplo de estructura JSON
