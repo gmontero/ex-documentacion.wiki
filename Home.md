@@ -21,7 +21,7 @@ Esta API permite llamadas del tipo [REST] y utiliza [JSON] para el envío y rece
 * Paginacion de la respuesta JSON.
 * Permitir acceder a las relaciones de un recurso a través de la variable expand en una sola petición.
 * Permitir devolver solo los atributos requeridos a través de la variable fields.
-* Las fechas se trabaja como enteros por ejemplo 1388545200 corresponde a la fecha '2014-01-01', la conversion se trabaja como Tiempo Unix
+* Las fechas se trabaja como enteros por ejemplo 1388545200 corresponde a la fecha '2014-01-01', la conversion se trabaja como [Tiempo Unix]
 
 [REST]:http://es.wikipedia.org/wiki/Representational_State_Transfer
 [JSON]:http://www.json.org/
