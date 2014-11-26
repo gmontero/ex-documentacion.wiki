@@ -501,7 +501,7 @@ Se debe enviar un Json con la siguiente estructura.
 ```
 ## POST un consumo de stock
 
-* `POST /v1/stocks/receptions.json`
+* `POST /v1/stocks/consumptions.json`
 
 Se debe enviar un Json con la siguiente estructura.
 ```json
