@@ -80,6 +80,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - *expand*, permite expandir instancias y colecciones para traer relaciones en una sola petición.
 - *emissiondate*, filtra documentos por la fecha de emisión.
 - *expirationdate*, filtra documentos por la fecha de vencimiento.
+- *emissiondaterange*, filtra documentos por un rango de fecha.
 - *number*, filtra documentos por el folio.
 - *token*, filtra documentos por el token.
 - *documenttypeid*, filtra documentos por el tipo de documento.
@@ -98,6 +99,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 * `GET /v1/documents.json?informedsii=0`
 * `GET /v1/documents.json?expand=[document_types,client,office]`
 * `GET /v1/documents.json?emissiondate=1309478400&expirationdate=1309478400&state=0`
+* `GET /v1/documents.json?emissiondaterange=[1414800000,1417391990]`
 
 ####Respuesta
 ```json
