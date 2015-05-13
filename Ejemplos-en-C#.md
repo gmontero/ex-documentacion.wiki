@@ -17,13 +17,13 @@ namespace get_bsale_api
         static void Main(string[] args)
         {
             {
-                Console.WriteLine("Haciendo una peticion al servio de clientes....");
+                Console.WriteLine("Haciendo una petición al servio de clientes....");
 
                 //se define la url del método de la api.
                 string url = "https://api.bsale.cl/v1/clients.json";
                 string token = "tu token de acceso";
 
-                //Se configura la peticion.
+                //Se configura la petición.
                 HttpWebRequest peticion;
                 peticion = WebRequest.Create(url) as HttpWebRequest;
                 peticion.Headers.Add("access_token", token);
