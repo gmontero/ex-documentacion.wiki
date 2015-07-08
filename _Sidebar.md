@@ -97,7 +97,7 @@
   * [[GET único pago|Pagos#wiki-get-un-pago]]
   * [[GET pagos agrupados|Pagos#wiki-pagos-agrupados-por-forma-de-pago]]
   * [[GET cantidad de pagos|Pagos#wiki-get-cantidad-de-pagos]]
-  * [[POST un cliente|Pagos#wiki-post-un-pago]]
+  * [[POST un pago|Pagos#wiki-post-un-pago]]
 * [[Productos]]
   * [[Estructura JSON|Productos#wiki-estructura-json]]
   * [[GET lista de productos|Productos#wiki-get-lista-de-productos]]
