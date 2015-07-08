@@ -5,7 +5,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 {
   "href": "https://api.bsale.cl/v1/payments/950.json",
   "id": 950,
-  "recordDate": null,
+  "recordDate": 1396494000,
   "amount": "68643.0",
   "checkDate": null,
   "checkNumber": null,
@@ -15,9 +15,17 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
     "href": "https://api.bsale.cl/v1/payment_types/1.json",
     "id": "1"
   },
+  "document": {
+    "href": "https://api.bsale.cl/v1/documents/3285.json",
+    "id": "3285"
+  },
   "office": {
     "href": "https://api.bsale.cl/v1/offices/2.json",
     "id": "2"
+  },
+  "user": {
+    "href": "https://api.bsale.cl/v1/users/7.json",
+    "id": "7"
   }
 }
 ```
@@ -30,7 +38,9 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - **checkAmount**, monto del cheque (Float).
 - *state*, boolean (0 o 1) indica si el pago esta activos(0) inactivos(1).
 - **payment_type**, nodo que indica la forma de pago en la cual se realizo el pago.
+- **document**, nodo que indica a que documento se le realizo el pago.
 - **office**, nodo que indica la sucursal donde se realizo el pago.
+- **user**, nodo que indica el usuario que realizo el pago.
 
 ## GET lista de pagos
 
@@ -62,7 +72,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
     {
       "href": "https://api.bsale.cl/v1/payments/950.json",
       "id": 950,
-      "recordDate": null,
+      "recordDate": 1396494000,
       "amount": "68643.0",
       "checkDate": null,
       "checkNumber": null,
@@ -72,15 +82,23 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
         "href": "https://api.bsale.cl/v1/payment_types/1.json",
         "id": "1"
       },
+      "document": {
+        "href": "https://api.bsale.cl/v1/documents/3285.json",
+        "id": "3285"
+      },
       "office": {
         "href": "https://api.bsale.cl/v1/offices/2.json",
         "id": "2"
+      },
+      "user": {
+        "href": "https://api.bsale.cl/v1/users/7.json",
+        "id": "7"
       }
     },
     {
       "href": "https://api.bsale.cl/v1/payments/951.json",
       "id": 951,
-      "recordDate": null,
+      "recordDate": 1396494001,
       "amount": "281494.0",
       "checkDate": null,
       "checkNumber": null,
@@ -90,15 +108,23 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
         "href": "https://api.bsale.cl/v1/payment_types/1.json",
         "id": "1"
       },
+      "document": {
+        "href": "https://api.bsale.cl/v1/documents/3286.json",
+        "id": "3286"
+      },
       "office": {
         "href": "https://api.bsale.cl/v1/offices/2.json",
         "id": "2"
+      },
+      "user": {
+        "href": "https://api.bsale.cl/v1/users/7.json",
+        "id": "7"
       }
     },
     {
       "href": "https://api.bsale.cl/v1/payments/957.json",
       "id": 957,
-      "recordDate": null,
+      "recordDate": 1396494000,
       "amount": "52637.0",
       "checkDate": null,
       "checkNumber": null,
@@ -108,15 +134,23 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
         "href": "https://api.bsale.cl/v1/payment_types/1.json",
         "id": "1"
       },
+      "document": {
+        "href": "https://api.bsale.cl/v1/documents/3287.json",
+        "id": "3287"
+      },
       "office": {
         "href": "https://api.bsale.cl/v1/offices/2.json",
         "id": "2"
+      },
+      "user": {
+        "href": "https://api.bsale.cl/v1/users/8.json",
+        "id": "8"
       }
     },
     {
       "href": "https://api.bsale.cl/v1/payments/958.json",
       "id": 958,
-      "recordDate": null,
+      "recordDate": 1396494002,
       "amount": "22837.0",
       "checkDate": null,
       "checkNumber": null,
@@ -126,9 +160,17 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
         "href": "https://api.bsale.cl/v1/payment_types/1.json",
         "id": "1"
       },
+      "document": {
+        "href": "https://api.bsale.cl/v1/documents/3288.json",
+        "id": "3288"
+      },
       "office": {
         "href": "https://api.bsale.cl/v1/offices/2.json",
         "id": "2"
+      },
+      "user": {
+        "href": "https://api.bsale.cl/v1/users/8.json",
+        "id": "8"
       }
     }
   ]
@@ -143,7 +185,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 {
   "href": "https://api.bsale.cl/v1/payments/950.json",
   "id": 950,
-  "recordDate": null,
+  "recordDate": 1396494000,
   "amount": "68643.0",
   "checkDate": null,
   "checkNumber": null,
@@ -153,9 +195,17 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
     "href": "https://api.bsale.cl/v1/payment_types/1.json",
     "id": "1"
   },
+  "document": {
+    "href": "https://api.bsale.cl/v1/documents/3285.json",
+    "id": "3285"
+  },
   "office": {
     "href": "https://api.bsale.cl/v1/offices/2.json",
     "id": "2"
+  },
+  "user": {
+    "href": "https://api.bsale.cl/v1/users/7.json",
+    "id": "7"
   }
 }
 ```
@@ -340,5 +390,48 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 ```json
 {
   "count": 1926
+}
+```
+## POST un Pago
+
+* `POST /v1/payments.json`
+
+Se debe enviar un Json con la siguiente estructura.
+```json
+{
+  "recordDate": 1436214454,
+  "amount": 3791,
+  "documentId": 3004,
+  "paymentTypeId": 11
+}
+```
+####Respuesta
+```json
+{
+  "href": "https://api.bsale.cl/v1/payments/4873.json",
+  "id": 4873,
+  "recordDate": 1436214454,
+  "amount": 3791,
+  "checkDate": null,
+  "checkNumber": null,
+  "checkAmount": null,
+  "checkTaken": 0,
+  "state": 0,
+  "payment_type": {
+    "href": "https://api.bsale.cl/v1/payment_types/11.json",
+    "id": "11"
+  },
+  "document": {
+    "href": "https://api.bsale.cl/v1/documents/3004.json",
+    "id": "3004"
+  },
+  "office": {
+    "href": "https://api.bsale.cl/v1/offices/2.json",
+    "id": "2"
+  },
+  "user": {
+    "href": "https://api.bsale.cl/v1/users/2.json",
+    "id": "2"
+  }
 }
 ```
