@@ -226,6 +226,76 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   "count": 66
 }
 ```
+## GET documentos adeudados de un cliente
+
+* `GET /v1/clients/outstanding_debts.json`
+
+####Parametros
+
+- *clientid*, Permite filtrar por id del cliente.
+- *code*, Permite filtrar por rut del cliente.
+
+####Ejemplos
+
+* `GET /v1/clients/outstanding_debts.json?code=7513098-8`
+* `GET /v1/clients/outstanding_debts.json?clientid=1`
+
+####Respuesta
+```json
+{
+  "href": "https://api.bsale.cl/v1/clients/1.json",
+  "id": 1,
+  "firstName": "Pedro",
+  "lastName": "Mancilla",
+  "code": "7513098-8",
+  "email": "pmancilla@gmail.com",
+  "phone": "232322",
+  "company": "Pedro Mancilla",
+  "document": [
+    {
+      "href": "https://api.bsale.cl/v1/documents/3004.json",
+      "id": 3004,
+      "name": "Boleta",
+      "number": 4534349,
+      "emissionDate": 1402372800,
+      "expirationDate": 1402372800,
+      "totalAmount": 1190,
+      "totalAmountOwed": 1190
+    },
+    {
+      "href": "https://api.bsale.cl/v1/documents/3155.json",
+      "id": 3155,
+      "name": "Factura Electronica",
+      "number": 125551,
+      "emissionDate": 1406088000,
+      "expirationDate": 1406088000,
+      "totalAmount": 3791,
+      "totalAmountOwed": 3791
+    },
+    {
+      "href": "https://api.bsale.cl/v1/documents/3372.json",
+      "id": 3372,
+      "name": "Factura Electronica",
+      "number": 125582,
+      "emissionDate": 1409112000,
+      "expirationDate": 1411700400,
+      "totalAmount": 3500,
+      "totalAmountOwed": 3500
+    },
+    {
+      "href": "https://api.bsale.cl/v1/documents/3623.json",
+      "id": 3623,
+      "name": "Factura Electronica",
+      "number": 125681,
+      "emissionDate": 1413342000,
+      "expirationDate": 1415934000,
+      "totalAmount": 128996,
+      "totalAmountOwed": 128996
+    }
+  ]
+}
+```
+
 ## POST un cliente
 
 * `POST /v1/clients.json`
@@ -267,7 +337,7 @@ Se debe enviar un Json con la siguiente estructura.
   "note": "Cliente premiun",
   "phone": "66287196",
   "contacts": {
-    "href": "https://localhost:9292/v1/clients/67/contacts.json"
+    "href": "https://api.bsale.cl/v1/clients/67/contacts.json"
   },
   "prestashopClienId": 0,
   "activity": "Venta de ropa",
@@ -275,7 +345,7 @@ Se debe enviar un Json con la siguiente estructura.
   "facebook": "",
   "company": "Particular",
   "code": "2-7",
-  "href": "https://localhost:9292/v1/clients/67.json"
+  "href": "https://api.bsale.cl/v1/clients/67.json"
 }
 ```
 ## PUT un cliente
@@ -319,7 +389,7 @@ Se debe enviar un Json con la siguiente estructura.
   "note": "Cliente premiun",
   "phone": "66287196",
   "contacts": {
-    "href": "https://localhost:9292/v1/clients/67/contacts.json"
+    "href": "https://api.bsale.cl/v1/clients/67/contacts.json"
   },
   "prestashopClienId": 0,
   "activity": "Venta de ropa",
@@ -327,7 +397,7 @@ Se debe enviar un Json con la siguiente estructura.
   "facebook": "",
   "company": "Particular",
   "code": "2-7",
-  "href": "https://localhost:9292/v1/clients/67.json"
+  "href": "https://api.bsale.cl/v1/clients/67.json"
 }
 ```
 ## DELETE un cliente
