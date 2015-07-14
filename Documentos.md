@@ -51,9 +51,9 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   },
   "details": {
     "href": "https://api.bsale.cl/v1/documents/382/details.json"
-  }
+  },
  "sellers": {
-    "href": "https://api.bsale.cl/v1/documents/716/sellers.json"
+    "href": "https://api.bsale.cl/v1/documents/382/sellers.json"
  }
 }
 ```
