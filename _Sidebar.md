@@ -63,6 +63,7 @@
   * [[GET referencia única|Documentos#wiki-get-una-única-referencia-de-un-documento]]
   * [[GET impuestos|Documentos#wiki-get-impuestos-de-un-documento]]
   * [[GET impuesto único|Documentos#wiki-get-un-impuesto-de-un-documento]]
+  * [[GET vendedores|Documentos#wiki-get-vendedores-de-un-documento]]
   * [[GET cantidad de documentos|Documentos#wiki-get-cantidad-de-documentos]]
   * [[POST un documento|Documentos#wiki-post-un-documento]]
   * [[PUT estado SII|Documentos#wiki-put-estado-del-sii]]

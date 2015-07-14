@@ -11,11 +11,18 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   "totalAmount": 14280.0,
   "netAmount": 12000.0,
   "taxAmount": 2280.0,
-  "exemptAmount": 0.0,
+  "exemptAmount": 0,
+  "exportTotalAmount": 0,
+  "exportNetAmount": 0,
+  "exportTaxAmount": 0,
+  "exportExemptAmount": 0,
   "urlTimbre": null,
-  "urlPublicView": "http://app.bsale.cl/view/2/439d299fb053",
-  "urlPdf": "http://app.bsale.cl/view/2/439d299fb053.pdf",
-  "token": "439d299fb053",
+  "ted": null,
+  "urlPublicView": "http://app2.bsale.cl/view/2/a2d9b4da5128?sfd=99",
+  "urlPdf": "http://app2.bsale.cl/view/2/a2d9b4da5128.pdf?sfd=99",
+  "urlPublicViewOriginal": "http://app2.bsale.cl/view/2/a2d9b4da5128",
+  "urlPdfOriginal": "http://app2.bsale.cl/view/2/a2d9b4da5128.pdf",
+  "token": "a2d9b4da5128",
   "state": 0,
   "userId": 2,
   "urlXml": null,
@@ -23,12 +30,17 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   "municipality": null,
   "city": null,
   "informedSii": 1,
+  "responseMsgSii": null,
   "document_type": {
     "href": "https://api.bsale.cl/v1/document_types/1.json",
     "id": "1"
   },
   "office": {
     "href": "https://api.bsale.cl/v1/offices/2.json",
+    "id": "2"
+  },
+  "user": {
+    "href": "https://api.bsale.cl/v1/users/2.json",
     "id": "2"
   },
   "references": {
@@ -40,6 +52,9 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   "details": {
     "href": "https://api.bsale.cl/v1/documents/382/details.json"
   }
+ "sellers": {
+    "href": "https://api.bsale.cl/v1/documents/716/sellers.json"
+ }
 }
 ```
 - **href**, url del documento (String).
@@ -51,9 +66,16 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - **netAmount**, monto neto del documento (Float).
 - **taxAmount**, monto de impuestos del documento (Float).
 - **exemptAmount**, monto exento del documento (Float).
+- **exportTotalAmount**, monto total del documento de exportación (Float).
+- **exportNetAmount**, monto neto del documento de exportación (Float).
+- **exportTaxAmount**, monto de impuestos del documento de exportación (Float).
+- **exportExemptAmount**, monto exento del documento de exportación (Float).
+- **ted**, ted del documento en caso de ser electrónico. (String)
 - **urlTimbre**, url de la firma de un documento (String).
-- **urlPublicView**, url publica para visualizar el documento (String).
-- **urlPdf**, url del pdf del documento (String).
+- **urlPublicView**, url publica para visualizar el documento, con todas sus copias (String).
+- **urlPdf**, url del pdf del documento, con todas sus copias (String).
+- **urlPublicViewOriginal**, url publica para visualizar el documento, solo muestra el original (String).
+- **urlPdfOriginal**, url del pdf del documento, solo muestra el original (String).
 - **token**, token único del documento (String).
 - **state**, estado del documento indica si el documento esta activo(0) o inactivo (1) (Boolean).
 - **userId**, identificador único del usuario que emite el documento (Integer).
@@ -62,11 +84,14 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - **municipality**, comuna del documento (String).
 - **city**, ciudad del documento (String).
 - **informedSii**, indica si el documento fue informado al SII, 0 es correcto, 1 es enviado, 2 es rechazado (Integer).
-- **document_type**, nodo que indica el tipo del documento al cual pertenece el documento
-- **office**, nodo que indica la sucursal a la cual pertenece el documento
+- **responseMsgSii**, respuesta de la declaración del documento al SII en caso de ser electrónico (String).
+- **document_type**, nodo que indica el tipo del documento al cual pertenece el documento.
+- **office**, nodo que indica la sucursal a la cual pertenece el documento.
+- **user**, nodo que indica el usuario que emitio el documento.
 - **references**, nodo que indica las referencias de un documento.
 - **document_taxes**, nodo que indica el detalle de impuesto de un documento.
 - **details**, nodo que indica los detalles de un documento.
+- **sellers**, nodo que indica los vendedores de un documento, pueden ser mas de 1 por ejemplo al emitir un documento a partir de varias notas de venta.
 
 ## GET lista de documentos
 
@@ -105,37 +130,48 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 ```json
 {
   "href": "https://api.bsale.cl/v1/documents.json",
-  "count": 2939,
+  "count": 3947,
   "limit": 3,
   "offset": 0,
   "items": [
     {
       "href": "https://api.bsale.cl/v1/documents/382.json",
       "id": 382,
-      "emissionDate": 1350604800,
-      "expirationDate": 1350604800,
+      "emissionDate": 1350615600,
+      "expirationDate": 1350615600,
       "number": 1,
-      "totalAmount": 14280.0,
-      "netAmount": 12000.0,
-      "taxAmount": 2280.0,
-      "exemptAmount": 0.0,
+      "totalAmount": 14280,
+      "netAmount": 12000,
+      "taxAmount": 2280,
+      "exemptAmount": 0,
+      "exportTotalAmount": 0,
+      "exportNetAmount": 0,
+      "exportTaxAmount": 0,
+      "exportExemptAmount": 0,
       "urlTimbre": null,
-      "urlPublicView": "http://app.bsale.cl/view/2/439d299fb053",
-      "urlPdf": "http://app.bsale.cl/view/2/439d299fb053.pdf",
+      "ted": null,
+      "urlPublicView": "http://app2.bsale.cl/view/2/439d299fb053?sfd=99",
+      "urlPdf": "http://app2.bsale.cl/view/2/439d299fb053.pdf?sfd=99",
+      "urlPublicViewOriginal": "http://app2.bsale.cl/view/2/439d299fb053",
+      "urlPdfOriginal": "http://app2.bsale.cl/view/2/439d299fb053.pdf",
       "token": "439d299fb053",
       "state": 0,
-      "userId": 2,
       "urlXml": null,
       "address": null,
       "municipality": null,
       "city": null,
       "informedSii": 1,
+      "responseMsgSii": null,
       "document_type": {
         "href": "https://api.bsale.cl/v1/document_types/1.json",
         "id": "1"
       },
       "office": {
         "href": "https://api.bsale.cl/v1/offices/2.json",
+        "id": "2"
+      },
+      "user": {
+        "href": "https://api.bsale.cl/v1/users/2.json",
         "id": "2"
       },
       "references": {
@@ -146,29 +182,39 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
       },
       "details": {
         "href": "https://api.bsale.cl/v1/documents/382/details.json"
+      },
+      "sellers": {
+        "href": "https://api.bsale.cl/v1/documents/382/sellers.json"
       }
     },
     {
       "href": "https://api.bsale.cl/v1/documents/404.json",
       "id": 404,
-      "emissionDate": 1351036800,
-      "expirationDate": 1351036800,
+      "emissionDate": 1351047600,
+      "expirationDate": 1351047600,
       "number": 1,
-      "totalAmount": 14280.0,
-      "netAmount": 0.0,
-      "taxAmount": 0.0,
-      "exemptAmount": 0.0,
+      "totalAmount": 14280,
+      "netAmount": 0,
+      "taxAmount": 0,
+      "exemptAmount": 0,
+      "exportTotalAmount": 0,
+      "exportNetAmount": 0,
+      "exportTaxAmount": 0,
+      "exportExemptAmount": 0,
       "urlTimbre": null,
-      "urlPublicView": "http://app.bsale.cl/view/2/ad0496679450",
-      "urlPdf": "http://app.bsale.cl/view/2/ad0496679450.pdf",
+      "ted": null,
+      "urlPublicView": "http://app2.bsale.cl/view/2/ad0496679450?sfd=99",
+      "urlPdf": "http://app2.bsale.cl/view/2/ad0496679450.pdf?sfd=99",
+      "urlPublicViewOriginal": "http://app2.bsale.cl/view/2/ad0496679450",
+      "urlPdfOriginal": "http://app2.bsale.cl/view/2/ad0496679450.pdf",
       "token": "ad0496679450",
       "state": 0,
-      "userId": 20,
       "urlXml": null,
       "address": null,
       "municipality": null,
       "city": null,
       "informedSii": 1,
+      "responseMsgSii": null,
       "document_type": {
         "href": "https://api.bsale.cl/v1/document_types/3.json",
         "id": "3"
@@ -176,6 +222,10 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
       "office": {
         "href": "https://api.bsale.cl/v1/offices/2.json",
         "id": "2"
+      },
+      "user": {
+        "href": "https://api.bsale.cl/v1/users/20.json",
+        "id": "20"
       },
       "references": {
         "href": "https://api.bsale.cl/v1/documents/404/references.json"
@@ -185,29 +235,39 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
       },
       "details": {
         "href": "https://api.bsale.cl/v1/documents/404/details.json"
+      },
+      "sellers": {
+        "href": "https://api.bsale.cl/v1/documents/404/sellers.json"
       }
     },
     {
       "href": "https://api.bsale.cl/v1/documents/421.json",
       "id": 421,
-      "emissionDate": 1351641600,
-      "expirationDate": 1351641600,
+      "emissionDate": 1351652400,
+      "expirationDate": 1351652400,
       "number": 1,
-      "totalAmount": 5117000.0,
-      "netAmount": 4300000.0,
-      "taxAmount": 817000.0,
-      "exemptAmount": 0.0,
+      "totalAmount": 5117000,
+      "netAmount": 4300000,
+      "taxAmount": 817000,
+      "exemptAmount": 0,
+      "exportTotalAmount": 0,
+      "exportNetAmount": 0,
+      "exportTaxAmount": 0,
+      "exportExemptAmount": 0,
       "urlTimbre": null,
-      "urlPublicView": "http://app.bsale.cl/view/2/f806d6a6ae73",
-      "urlPdf": "http://app.bsale.cl/view/2/f806d6a6ae73.pdf",
+      "ted": null,
+      "urlPublicView": "http://app2.bsale.cl/view/2/f806d6a6ae73?sfd=99",
+      "urlPdf": "http://app2.bsale.cl/view/2/f806d6a6ae73.pdf?sfd=99",
+      "urlPublicViewOriginal": "http://app2.bsale.cl/view/2/f806d6a6ae73",
+      "urlPdfOriginal": "http://app2.bsale.cl/view/2/f806d6a6ae73.pdf",
       "token": "f806d6a6ae73",
       "state": 0,
-      "userId": 2,
       "urlXml": null,
       "address": "San Francisco 402, jj perez 7248",
       "municipality": "Santiago",
       "city": "Santiago",
       "informedSii": 2,
+      "responseMsgSii": null,
       "document_type": {
         "href": "https://api.bsale.cl/v1/document_types/4.json",
         "id": "4"
@@ -220,6 +280,10 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
         "href": "https://api.bsale.cl/v1/offices/2.json",
         "id": "2"
       },
+      "user": {
+        "href": "https://api.bsale.cl/v1/users/2.json",
+        "id": "2"
+      },
       "references": {
         "href": "https://api.bsale.cl/v1/documents/421/references.json"
       },
@@ -228,14 +292,18 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
       },
       "details": {
         "href": "https://api.bsale.cl/v1/documents/421/details.json"
+      },
+      "sellers": {
+        "href": "https://api.bsale.cl/v1/documents/421/sellers.json"
       }
     }
-  ]
+  ],
+  "next": "https://api.bsale.cl/v1/documents.json?limit=3&offset=3"
 }
 ```
 ## GET único documento
 
-* `GET /v1/documents/190.json` retorna un documento específico.
+* `GET /v1/documents/421.json` retorna un documento específico.
 
 ####Parametros
 
@@ -243,47 +311,65 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 ####Ejemplos
 
-* `GET /v1/documents/190.json?expand=[document_type,office]`
+* `GET /v1/documents/421.json?expand=[document_type,office]`
 
 ####Respuesta
 ```json
 {
-  "href": "https://api.bsale.cl/v1/documents/382.json",
-  "id": 382,
-  "emissionDate": 1350604800,
-  "expirationDate": 1350604800,
+  "href": "https://api.bsale.cl/v1/documents/421.json",
+  "id": 421,
+  "emissionDate": 1351652400,
+  "expirationDate": 1351652400,
   "number": 1,
-  "totalAmount": 14280.0,
-  "netAmount": 12000.0,
-  "taxAmount": 2280.0,
-  "exemptAmount": 0.0,
+  "totalAmount": 5117000,
+  "netAmount": 4300000,
+  "taxAmount": 817000,
+  "exemptAmount": 0,
+  "exportTotalAmount": 0,
+  "exportNetAmount": 0,
+  "exportTaxAmount": 0,
+  "exportExemptAmount": 0,
   "urlTimbre": null,
-  "urlPublicView": "http://app.bsale.cl/view/2/439d299fb053",
-  "urlPdf": "http://app.bsale.cl/view/2/439d299fb053.pdf",
-  "token": "439d299fb053",
+  "ted": null,
+  "urlPublicView": "http://app2.bsale.cl/view/2/f806d6a6ae73?sfd=99",
+  "urlPdf": "http://app2.bsale.cl/view/2/f806d6a6ae73.pdf?sfd=99",
+  "urlPublicViewOriginal": "http://app2.bsale.cl/view/2/f806d6a6ae73",
+  "urlPdfOriginal": "http://app2.bsale.cl/view/2/f806d6a6ae73.pdf",
+  "token": "f806d6a6ae73",
   "state": 0,
-  "userId": 2,
   "urlXml": null,
-  "address": null,
-  "municipality": null,
-  "city": null,
-  "informedSii": 1,
+  "address": "San Francisco 402, jj perez 7248",
+  "municipality": "Santiago",
+  "city": "Santiago",
+  "informedSii": 2,
+  "responseMsgSii": null,
   "document_type": {
-    "href": "https://api.bsale.cl/v1/document_types/1.json",
-    "id": "1"
+    "href": "https://api.bsale.cl/v1/document_types/4.json",
+    "id": "4"
+  },
+  "client": {
+    "href": "https://api.bsale.cl/v1/clients/7.json",
+    "id": "7"
   },
   "office": {
     "href": "https://api.bsale.cl/v1/offices/2.json",
     "id": "2"
   },
+  "user": {
+    "href": "https://api.bsale.cl/v1/users/2.json",
+    "id": "2"
+  },
   "references": {
-    "href": "https://api.bsale.cl/v1/documents/382/references.json"
+    "href": "https://api.bsale.cl/v1/documents/421/references.json"
   },
   "document_taxes": {
-    "href": "https://api.bsale.cl/v1/documents/382/document_taxes.json"
+    "href": "https://api.bsale.cl/v1/documents/421/document_taxes.json"
   },
   "details": {
-    "href": "https://api.bsale.cl/v1/documents/382/details.json"
+    "href": "https://api.bsale.cl/v1/documents/421/details.json"
+  },
+  "sellers": {
+    "href": "https://api.bsale.cl/v1/documents/421/sellers.json"
   }
 }
 ```
@@ -521,7 +607,25 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   }
 }
 ```
+## GET vendedores de un documento
 
+* `GET /v1/documents/421/sellers.json`
+```json
+{
+  "href": "https://api.bsale.cl/v1/documents/421/sellers.json",
+  "count": 1,
+  "limit": 25,
+  "offset": 0,
+  "items": [
+    {
+      "href": "https://api.bsale.cl/v1/users/2.json",
+      "id": 2,
+      "firstName": "Demo",
+      "lastName": "Bsale"
+    }
+  ]
+}
+```
 ## GET cantidad de documentos
 
 * `GET /v1/documents/count.json`
