@@ -228,7 +228,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 ```
 ## GET documentos pendientes de pago
 
-* `GET /v1/clients/outstanding_documents.json`
+* `GET /v1/clients/unpaid_documents.json`
 
 ####Parametros
 
@@ -237,8 +237,8 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 ####Ejemplos
 
-* `GET /v1/clients/outstanding_documents.json?code=7513098-8`
-* `GET /v1/clients/outstanding_documents.json?clientid=1`
+* `GET /v1/clients/unpaid_documents.json?code=7513098-8`
+* `GET /v1/clients/unpaid_documents.json?clientid=1`
 
 ####Respuesta
 ```json
