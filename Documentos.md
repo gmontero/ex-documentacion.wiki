@@ -35,6 +35,10 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
     "href": "https://api.bsale.cl/v1/document_types/1.json",
     "id": "1"
   },
+  "client": {
+    "href": "https://api.bsale.cl/v1/clients/7.json",
+    "id": "7"
+  },
   "office": {
     "href": "https://api.bsale.cl/v1/offices/2.json",
     "id": "2"
@@ -85,6 +89,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - **informedSii**, indica si el documento fue informado al SII, 0 es correcto, 1 es enviado, 2 es rechazado (Integer).
 - **responseMsgSii**, respuesta de la declaración del documento al SII en caso de ser electrónico (String).
 - **document_type**, nodo que indica el tipo del documento al cual pertenece el documento.
+- **client**, nodo que indica el cliente al cual se le emitio el documento.
 - **office**, nodo que indica la sucursal a la cual pertenece el documento.
 - **user**, nodo que indica el usuario que emitio el documento.
 - **references**, nodo que indica las referencias de un documento.
