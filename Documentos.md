@@ -78,7 +78,6 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - **urlPdfOriginal**, url del pdf del documento, solo muestra el original (String).
 - **token**, token único del documento (String).
 - **state**, estado del documento indica si el documento esta activo(0) o inactivo (1) (Boolean).
-- **userId**, identificador único del usuario que emite el documento (Integer).
 - **urlXml**, respaldo del documento electrónico (String).
 - **address**, direccion del documento (String).
 - **municipality**, comuna del documento (String).

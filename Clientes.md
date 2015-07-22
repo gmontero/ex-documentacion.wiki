@@ -234,67 +234,71 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 - *clientid*, Permite filtrar por id del cliente.
 - *code*, Permite filtrar por rut del cliente.
+- *comparisondate*, Permite separar los documentos vencidos de los por vencer, por defecto es la fecha del momento de la consulta.
 
 ####Ejemplos
 
 * `GET /v1/clients/unpaid_documents.json?code=7513098-8`
 * `GET /v1/clients/unpaid_documents.json?clientid=1`
+* `GET /v1/clients/unpaid_documents.json?comparisondate=1437436800`
+* `GET /v1/clients/unpaid_documents.json?code=7513098-8&comparisondate=1437436800`
 
 ####Respuesta
 ```json
 {
-  "href": "https://api.bsale.cl/v1/clients/1.json",
-  "id": 1,
-  "firstName": "Pedro",
-  "lastName": "Mancilla",
-  "code": "7513098-8",
-  "email": "pmancilla@gmail.com",
-  "phone": "232322",
-  "company": "Pedro Mancilla",
-  "document": [
+  "overdueDebt": 40000,
+  "upcomingDebt": 30000,
+  "totalDebt": 70000,
+  "client": {
+    "href": "https://api.bsale.cl/v1/clients/1.json",
+    "id": 1,
+    "firstName": "Roberto",
+    "lastName": "",
+    "code": "7513098-8",
+    "company": "Roberto Mancilla"
+  },
+  "overdue_documents": [
     {
-      "href": "https://api.bsale.cl/v1/documents/3004.json",
-      "id": 3004,
-      "name": "Boleta",
-      "number": 4534349,
-      "emissionDate": 1402372800,
-      "expirationDate": 1402372800,
-      "totalAmount": 1190,
-      "totalAmountOwed": 1190
+      "href": "https://api.bsale.cl/v1/documents/6514.json",
+      "id": 6514,
+      "name": "Factura Electronica",
+      "number": 123123123217,
+      "emissionDate": 1437436800,
+      "expirationDate": 1437436800,
+      "totalAmount": 20000,
+      "totalAmountOwed": 20000
     },
     {
-      "href": "https://api.bsale.cl/v1/documents/3155.json",
-      "id": 3155,
+      "href": "https://api.bsale.cl/v1/documents/6515.json",
+      "id": 6515,
       "name": "Factura Electronica",
-      "number": 125551,
-      "emissionDate": 1406088000,
-      "expirationDate": 1406088000,
-      "totalAmount": 3791,
-      "totalAmountOwed": 3791
-    },
+      "number": 123123123218,
+      "emissionDate": 1437436800,
+      "expirationDate": 1437436800,
+      "totalAmount": 20000,
+      "totalAmountOwed": 20000
+    }
+  ],
+  "upcoming_documents": [
     {
-      "href": "https://api.bsale.cl/v1/documents/3372.json",
-      "id": 3372,
+      "href": "https://api.bsale.cl/v1/documents/6520.json",
+      "id": 6520,
       "name": "Factura Electronica",
-      "number": 125582,
-      "emissionDate": 1409112000,
-      "expirationDate": 1411700400,
-      "totalAmount": 3500,
-      "totalAmountOwed": 3500
-    },
-    {
-      "href": "https://api.bsale.cl/v1/documents/3623.json",
-      "id": 3623,
-      "name": "Factura Electronica",
-      "number": 125681,
-      "emissionDate": 1413342000,
-      "expirationDate": 1415934000,
-      "totalAmount": 128996,
-      "totalAmountOwed": 128996
+      "number": 123123123220,
+      "emissionDate": 1437523200,
+      "expirationDate": 1440201600,
+      "totalAmount": 30000,
+      "totalAmountOwed": 30000
     }
   ]
 }
 ```
+- **overdueDebt**, deuda vencida (Float).
+- **upcomingDebt**, deuda por vencer (Float).
+- **totalDebt**, deuda total (Float).
+- **client**, nodo que indica el cliente al cual se le emitieron los documentos.
+- **overdue_documents**, nodo que indica los documentos vencidos.
+- **upcoming_documents**, nodo que indica los documentos por vencer.
 
 ## POST un cliente
 
