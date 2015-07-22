@@ -21,6 +21,8 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   "municipality": "",
   "address": "",
   "companyOrPerson": 0,
+  "points": 113000,
+  "pointsUpdated": 1437577975,
   "sendDte": 0,
   "prestashopClienId": 0,
   "contacts": {
@@ -45,6 +47,8 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - **city**, ciudad del cliente (String).
 - **municipality**, comuna del cliente (String).
 - **companyOrPerson**, indica si el cliente es persona o empresa No(0) o Si(1) (Boolean).
+- **points**, cantidad de puntos acumulados del cliente (Integer).
+- **pointsUpdated**, fecha de la última actualización de puntos (Integer).
 - **sendDte**, indica si al cliente se le envía el XML del DTE No(0) o Si(1) (Boolean).
 - **prestashopClienId**, identificador en prestashop (String).
 - **contacts**, nodo que indica la relación con los contactos del cliente.
@@ -102,6 +106,8 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
       "municipality": "",
       "address": "",
       "companyOrPerson": 0,
+      "points": 0,
+      "pointsUpdated": "",
       "sendDte": 0,
       "prestashopClienId": 0,
       "contacts": {
@@ -127,6 +133,8 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
       "municipality": "",
       "address": "",
       "companyOrPerson": 0,
+      "points": 0,
+      "pointsUpdated": "",
       "sendDte": 0,
       "prestashopClienId": 0,
       "contacts": {
@@ -138,7 +146,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 ```
 ## GET único cliente
 
-* `GET /v1/clients/55.json` retornara un cliente específico.
+* `GET /v1/clients/80.json` retornara un cliente específico.
 
 ####Parametros
 
@@ -146,7 +154,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 ####Ejemplos
 
-* `GET /v1/clients/55.json?expand=[contacts,payment_type]`
+* `GET /v1/clients/80.json?expand=[contacts,payment_type]`
 
 ####Respuesta
 ```json
@@ -169,6 +177,8 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   "municipality": "",
   "address": "",
   "companyOrPerson": 0,
+  "points": 113000,
+  "pointsUpdated": 1437577975,
   "sendDte": 0,
   "prestashopClienId": 0,
   "contacts": {
