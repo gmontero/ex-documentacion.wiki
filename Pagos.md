@@ -405,6 +405,16 @@ Se debe enviar un Json con la siguiente estructura.
   "paymentTypeId": 11
 }
 ```
+#### Atributos dinámicos (opcional)
+En el caso de necesitar agregar atributos adicionales al pago, se necesita agregar un nodo similar a:
+```json
+"dynamicAttributes": [
+  {
+    "description": "comprobante 123456",
+    "dynamicAttributeId": 1
+  }
+]
+```
 ####Respuesta
 ```json
 {
