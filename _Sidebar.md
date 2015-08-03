@@ -161,7 +161,7 @@
   * [[GET un usuario|Usuarios#wiki-get-un-usuario]]
   * [[GET resumen de ventas por usuario|Usuarios#wiki-get-resumen-de-ventas-por-usuario]]
   * [[GET ventas por usuario|Usuarios#wiki-get-ventas-por-usuario]]
-  * [[GET devoluciones por usuario|Usuario#wiki-get-devoluciones-por-usuario]]
+  * [[GET devoluciones por usuario|Usuarios#wiki-get-devoluciones-por-usuario]]
 * [[Variantes]]
   * [[Estructura JSON|Variantes#wiki-estructura-json]]
   * [[GET lista de variantes|Variantes#wiki-get-lista-de-variantes]]
