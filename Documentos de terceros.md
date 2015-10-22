@@ -3,7 +3,7 @@
 Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente estructura:
 ```json
 {
-  "href": "https://api.bsale.cl/v1/third_pary_documents/38.json",
+  "href": "https://api.bsale.cl/v1/third_party_documents/38.json",
   "id": 38,
   "codeSii": "34",
   "emissionDate": 1330657200,
@@ -74,7 +74,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 ## GET lista de documentos de terceros
 
-* `GET /v1/third_pary_documents.json` retornara todos los documentos de terceros.
+* `GET /v1/third_party_documents.json` retornara todos los documentos de terceros.
 
 ####Parametros
 
@@ -90,21 +90,21 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 ####Ejemplos
 
-* `GET /v1/third_pary_documents.json?limit=10&offset=0`
-* `GET /v1/third_pary_documents.json?fields=[emissiondate,number,totalAmount]`
-* `GET /v1/third_pary_documents.json?year=2014`
-* `GET /v1/third_pary_documents.json?codesii=31`
+* `GET /v1/third_party_documents.json?limit=10&offset=0`
+* `GET /v1/third_party_documents.json?fields=[emissiondate,number,totalAmount]`
+* `GET /v1/third_party_documents.json?year=2014`
+* `GET /v1/third_party_documents.json?codesii=31`
 
 ####Respuesta
 ```json
 {
-  "href": "https://api.bsale.cl/v1/third_pary_documents.json",
+  "href": "https://api.bsale.cl/v1/third_party_documents.json",
   "count": 269,
   "limit": 3,
   "offset": 0,
   "items": [
     {
-      "href": "https://api.bsale.cl/v1/third_pary_documents/38.json",
+      "href": "https://api.bsale.cl/v1/third_party_documents/38.json",
       "id": 38,
       "codeSii": "34",
       "emissionDate": 1330657200,
@@ -139,7 +139,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
       "docsCount": 0
     },
     {
-      "href": "https://api.bsale.cl/v1/third_pary_documents/39.json",
+      "href": "https://api.bsale.cl/v1/third_party_documents/39.json",
       "id": 39,
       "codeSii": "34",
       "emissionDate": 1330657200,
@@ -174,7 +174,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
       "docsCount": 0
     },
     {
-      "href": "https://api.bsale.cl/v1/third_pary_documents/40.json",
+      "href": "https://api.bsale.cl/v1/third_party_documents/40.json",
       "id": 40,
       "codeSii": "34",
       "emissionDate": 1330657200,
@@ -213,12 +213,12 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 ```
 ## GET un documento de tercero
 
-* `GET /v1/third_pary_documents/38.json` retornara un documento específico.
+* `GET /v1/third_party_documents/38.json` retornara un documento específico.
 
 ####Respuesta
 ```json
 {
-  "href": "https://api.bsale.cl/v1/third_pary_documents/38.json",
+  "href": "https://api.bsale.cl/v1/third_party_documents/38.json",
   "id": 38,
   "codeSii": "34",
   "emissionDate": 1330657200,
