@@ -308,10 +308,10 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 ```
 - **averageCost**, costo promedio de una variante (Float).
 - **history**, nodo que indica el costo de la variante en cada recepción que ha tenido.
--**reception_detail**, no que indica el detalle de recepción de la variante.
--**admissionDate**, fecha de recepción (Integer).
--**cost**, costo de la variante al momento de la recepción (Float).
--**availableFifo**, cantidad disponible de la variante en la recepción (Float).
+- **reception_detail**, no que indica el detalle de recepción de la variante.
+- **admissionDate**, fecha de recepción (Integer).
+- **cost**, costo de la variante al momento de la recepción (Float).
+- **availableFifo**, cantidad disponible de la variante en la recepción (Float).
 
 ## POST una variante
 
