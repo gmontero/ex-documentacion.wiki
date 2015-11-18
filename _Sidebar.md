@@ -105,6 +105,7 @@
   * [[GET lista de productos|Productos#wiki-get-lista-de-productos]]
   * [[GET único producto|Productos#wiki-get-un-producto]]
   * [[GET variantes del producto|Productos#wiki-get-variantes-de-un-producto]]
+  * [[GET impuestos del producto|Productos#wiki-get-impuestos-de-un-producto]]
   * [[GET cantidad de productos|Productos#wiki-get-cantidad-de-productos]]
   * [[POST un producto|Productos#wiki-post-un-producto]]
   * [[DELETE un producto|Productos#wiki-delete-un-producto-virtualmente]]
