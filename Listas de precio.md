@@ -236,7 +236,7 @@ Se debe enviar un Json con la siguiente esctructura.
 {
   "href": "https://api.bsale.cl/v1/price_lists/19/details/1412.json",
   "variantValue": 2000.0,
-  "variantValueWithTaxes" 2380.0:
+  "variantValueWithTaxes": 2380.0,
   "variant": {
     "href": "https://api.bsale.cl/v1/variant/351.json",
     "id": "351"
