@@ -3,14 +3,14 @@
 Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente estructura:
 ```json
 {
-  "href": "https://api.bsale.cl/v1/variants/5730.json",
-  "id": 5730,
-  "description": "360",
+  "href": "https://api.bsale.cl/v1/variants/2373.json",
+  "id": 2373,
+  "description": "240 ML",
   "unlimitedStock": 0,
   "allowNegativeStock": 0,
   "state": 0,
-  "barCode": "885370145717",
-  "code": "15",
+  "barCode": "1441310864",
+  "code": "1441310864",
   "imagestionCenterCost": 0,
   "imagestionAccount": 0,
   "imagestionConceptCod": 0,
@@ -21,11 +21,14 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   "prestashopCombinationId": 0,
   "prestashopValueId": 0,
   "product": {
-    "href": "https://api.bsale.cl/v1/products/2308.json",
-    "id": "2308"
+    "href": "https://api.bsale.cl/v1/products/656.json",
+    "id": "656"
   },
   "attribute_values": {
-    "href": "https://api.bsale.cl/v1/variants/5730/attribute_values.json"
+    "href": "https://api.bsale.cl/v1/variants/2373/attribute_values.json"
+  },
+  "costs": {
+    "href": "https://api.bsale.cl/v1/variants/2373/costs.json"
   }
 }
 ```
@@ -48,6 +51,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - **prestashopValueId**, identificador en prestashop (Integer).
 - **product**, nodo que indica la relación con el producto.
 - **attribute_values**, nodo que indica los valores de los atributos del tipo de producto.
+- **costs**, nodo que indica el costo de la variante.
 
 ## GET lista de variantes
 
@@ -78,19 +82,19 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 ```json
 {
   "href": "https://api.bsale.cl/v1/variants.json",
-  "count": 4591,
-  "limit": 25,
+  "count": 868,
+  "limit": 3,
   "offset": 0,
   "items": [
     {
-      "href": "https://api.bsale.cl/v1/variants/5730.json",
-      "id": 5730,
-      "description": "360",
+      "href": "https://api.bsale.cl/v1/variants/1548.json",
+      "id": 1548,
+      "description": "120 ML",
       "unlimitedStock": 0,
       "allowNegativeStock": 0,
       "state": 0,
-      "barCode": "885370145717",
-      "code": "15",
+      "barCode": "1401291513",
+      "code": "1401291513",
       "imagestionCenterCost": 0,
       "imagestionAccount": 0,
       "imagestionConceptCod": 0,
@@ -101,22 +105,25 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
       "prestashopCombinationId": 0,
       "prestashopValueId": 0,
       "product": {
-        "href": "https://api.bsale.cl/v1/products/2308.json",
-        "id": "2308"
+        "href": "https://api.bsale.cl/v1/products/416.json",
+        "id": "416"
       },
       "attribute_values": {
-        "href": "https://api.bsale.cl/v1/variants/5730/attribute_values.json"
+        "href": "https://api.bsale.cl/v1/variants/1548/attribute_values.json"
+      },
+      "costs": {
+        "href": "https://api.bsale.cl/v1/variants/1548/costs.json"
       }
     },
     {
-      "href": "https://api.bsale.cl/v1/variants/5731.json",
-      "id": 5731,
-      "description": "360",
+      "href": "https://api.bsale.cl/v1/variants/1555.json",
+      "id": 1555,
+      "description": "150 ML",
       "unlimitedStock": 0,
       "allowNegativeStock": 0,
       "state": 0,
-      "barCode": "885370202908",
-      "code": "16",
+      "barCode": "1400786476",
+      "code": "1400786476",
       "imagestionCenterCost": 0,
       "imagestionAccount": 0,
       "imagestionConceptCod": 0,
@@ -127,22 +134,25 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
       "prestashopCombinationId": 0,
       "prestashopValueId": 0,
       "product": {
-        "href": "https://api.bsale.cl/v1/products/2309.json",
-        "id": "2309"
+        "href": "https://api.bsale.cl/v1/products/420.json",
+        "id": "420"
       },
       "attribute_values": {
-        "href": "https://api.bsale.cl/v1/variants/5731/attribute_values.json"
+        "href": "https://api.bsale.cl/v1/variants/1555/attribute_values.json"
+      },
+      "costs": {
+        "href": "https://api.bsale.cl/v1/variants/1555/costs.json"
       }
     },
     {
-      "href": "https://api.bsale.cl/v1/variants/5732.json",
-      "id": 5732,
-      "description": "360",
+      "href": "https://api.bsale.cl/v1/variants/2101.json",
+      "id": 2101,
+      "description": "300 ML",
       "unlimitedStock": 0,
       "allowNegativeStock": 0,
       "state": 0,
-      "barCode": "885370114850",
-      "code": "17",
+      "barCode": "1423687401",
+      "code": "1423687401",
       "imagestionCenterCost": 0,
       "imagestionAccount": 0,
       "imagestionConceptCod": 0,
@@ -153,45 +163,23 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
       "prestashopCombinationId": 0,
       "prestashopValueId": 0,
       "product": {
-        "href": "https://api.bsale.cl/v1/products/2310.json",
-        "id": "2310"
+        "href": "https://api.bsale.cl/v1/products/588.json",
+        "id": "588"
       },
       "attribute_values": {
-        "href": "https://api.bsale.cl/v1/variants/5732/attribute_values.json"
-      }
-    },
-    {
-      "href": "https://api.bsale.cl/v1/variants/5733.json",
-      "id": 5733,
-      "description": "360",
-      "unlimitedStock": 0,
-      "allowNegativeStock": 0,
-      "state": 0,
-      "barCode": "885370117806",
-      "code": "32",
-      "imagestionCenterCost": 0,
-      "imagestionAccount": 0,
-      "imagestionConceptCod": 0,
-      "imagestionProyectCod": 0,
-      "imagestionCategoryCod": 0,
-      "imagestionProductId": 0,
-      "serialNumber": 0,
-      "prestashopCombinationId": 0,
-      "prestashopValueId": 0,
-      "product": {
-        "href": "https://api.bsale.cl/v1/products/2311.json",
-        "id": "2311"
+        "href": "https://api.bsale.cl/v1/variants/2101/attribute_values.json"
       },
-      "attribute_values": {
-        "href": "https://api.bsale.cl/v1/variants/5733/attribute_values.json"
+      "costs": {
+        "href": "https://api.bsale.cl/v1/variants/2101/costs.json"
       }
     }
-  ]
+  ],
+  "next": "https://api.bsale.cl/v1/variants.json?limit=3&offset=3"
 }
 ```
 ## GET una variante
 
-* `GET /v1/variants/5730.json` retornara una variante específica.
+* `GET /v1/variants/2373.json` retornara una variante específica.
 
 ####Parametros
 
@@ -204,14 +192,14 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 ####Respuesta
 ```json
 {
-  "href": "https://api.bsale.cl/v1/variants/5730.json",
-  "id": 5730,
-  "description": "360",
+  "href": "https://api.bsale.cl/v1/variants/2373.json",
+  "id": 2373,
+  "description": "240 ML",
   "unlimitedStock": 0,
   "allowNegativeStock": 0,
   "state": 0,
-  "barCode": "885370145717",
-  "code": "15",
+  "barCode": "1441310864",
+  "code": "1441310864",
   "imagestionCenterCost": 0,
   "imagestionAccount": 0,
   "imagestionConceptCod": 0,
@@ -222,11 +210,14 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   "prestashopCombinationId": 0,
   "prestashopValueId": 0,
   "product": {
-    "href": "https://api.bsale.cl/v1/products/2308.json",
-    "id": "2308"
+    "href": "https://api.bsale.cl/v1/products/656.json",
+    "id": "656"
   },
   "attribute_values": {
-    "href": "https://api.bsale.cl/v1/variants/5730/attribute_values.json"
+    "href": "https://api.bsale.cl/v1/variants/2373/attribute_values.json"
+  },
+  "costs": {
+    "href": "https://api.bsale.cl/v1/variants/2373/costs.json"
   }
 }
 ```
@@ -283,6 +274,25 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
         "href": "https://api.bsale.cl/v1/product_types/6/attributes/24.json",
         "id": "24"
       }
+    }
+  ]
+}
+```
+## GET costo de una variante
+
+* `GET /v1/variants/2375/costs.json`
+```json
+{
+  "averageCost": "15395.0",
+  "history": [
+    {
+      "reception_detail": {
+        "href": "https://api.bsale.cl/v1/stocks/receptions/2666/details/8024.json",
+        "id": 8024
+      },
+      "admissionDate": 1444089600,
+      "cost": 15395,
+      "availableFifo": 1
     }
   ]
 }
