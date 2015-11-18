@@ -283,20 +283,36 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 * `GET /v1/variants/2375/costs.json`
 ```json
 {
-  "averageCost": "15395.0",
+  "averageCost": "4140.0",
   "history": [
     {
       "reception_detail": {
-        "href": "https://api.bsale.cl/v1/stocks/receptions/2666/details/8024.json",
-        "id": 8024
+        "href": "https://api.bsale.cl/v1/stocks/receptions/2539/details/7734.json",
+        "id": 7734
       },
-      "admissionDate": 1444089600,
-      "cost": 15395,
+      "admissionDate": 1441238400,
+      "cost": 4140,
+      "availableFifo": 1
+    },
+    {
+      "reception_detail": {
+        "href": "https://api.bsale.cl/v1/stocks/receptions/2542/details/7744.json",
+        "id": 7744
+      },
+      "admissionDate": 1441324800,
+      "cost": 4140,
       "availableFifo": 1
     }
   ]
 }
 ```
+- **averageCost**, costo promedio de una variante (Float).
+- **history**, nodo que indica el costo de la variante en cada recepción que ha tenido.
+-**reception_detail**, no que indica el detalle de recepción de la variante.
+-**admissionDate**, fecha de recepción (Integer).
+-**cost**, costo de la variante al momento de la recepción (Float).
+-**availableFifo**, cantidad disponible de la variante en la recepción (Float).
+
 ## POST una variante
 
 * `POST /v1/variants.json`
