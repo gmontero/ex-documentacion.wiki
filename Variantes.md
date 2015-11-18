@@ -311,7 +311,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - **reception_detail**, no que indica el detalle de recepción de la variante.
 - **admissionDate**, fecha de recepción (Integer).
 - **cost**, costo de la variante al momento de la recepción (Float).
-- **availableFifo**, cantidad disponible de la variante de una recepción especifica (Integer).
+- **availableFifo**, cantidad disponible de la variante de una recepción específica (Integer).
 
 ## POST una variante
 
