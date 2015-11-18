@@ -3,22 +3,25 @@
 Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente estructura:
 ```json
 {
-  "href": "https://api.bsale.cl/v1/products/62.json",
-  "id": 62,
-  "name": "Activox Desarrollo Controles de Cambio",
-  "description": "",
-  "classification": 1,
-  "ledgerAccount": "",
-  "costCenter": "",
-  "allowDecimal": 1,
-  "stockControl": 0,
+  "href": "https://api.bsale.cl/v1/products/92.json",
+  "id": 92,
+  "name": null,
+  "description": null,
+  "classification": 0,
+  "ledgerAccount": null,
+  "costCenter": null,
+  "allowDecimal": 0,
+  "stockControl": 1,
   "printDetailPack": 0,
-  "state": 0,
+  "state": 99,
   "prestashopProductId": 0,
   "presashopAttributeId": 0,
   "product_type": {
-    "href": "https://api.bsale.cl/v1/product_types/4.json",
-    "id": "4"
+    "href": "https://api.bsale.cl/v1/product_types/1.json",
+    "id": "1"
+  },
+  "product_taxes": {
+    "href": "https://api.bsale.cl/v1/products/92/product_taxes.json"
   }
 }
 ```
@@ -36,6 +39,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - **prestashopProductId**, identificador del producto en prestashop en el caso de existir la integración.
 - **presashopAttributeId**, identificador del producto en prestashop en el caso de existir la integración.
 - **product_type**, nodo que indica la relación con el tipo de producto.
+- **product_taxes**, nodo que indica los impuestos asociados al producto.
 
 ## GET lista de productos
 
@@ -64,68 +68,78 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 ```json
 {
   "href": "https://api.bsale.cl/v1/products.json",
-  "count": 53,
-  "limit": 25,
+  "count": 693,
+  "limit": 3,
   "offset": 0,
   "items": [
     {
-      "href": "https://api.bsale.cl/v1/products/62.json",
-      "id": 62,
-      "name": "Activox Desarrollo Controles de Cambio",
-      "description": "",
+      "href": "https://api.bsale.cl/v1/products/731.json",
+      "id": 731,
+      "name": "11% Avalúo Fiscal Depto 515,",
+      "description": null,
       "classification": 1,
       "ledgerAccount": "",
       "costCenter": "",
-      "allowDecimal": 1,
+      "allowDecimal": 0,
       "stockControl": 0,
       "printDetailPack": 0,
       "state": 0,
       "prestashopProductId": 0,
       "presashopAttributeId": 0,
       "product_type": {
-        "href": "https://api.bsale.cl/v1/product_types/4.json",
-        "id": "4"
+        "href": "https://api.bsale.cl/v1/product_types/1.json",
+        "id": "1"
+      },
+      "product_taxes": {
+        "href": "https://api.bsale.cl/v1/products/731/product_taxes.json"
       }
     },
     {
-      "href": "https://api.bsale.cl/v1/products/30.json",
-      "id": 30,
-      "name": "Activox Hosting",
-      "description": "",
-      "classification": 1,
+      "href": "https://api.bsale.cl/v1/products/474.json",
+      "id": 474,
+      "name": "24 clases 3 veces a la semana",
+      "description": null,
+      "classification": 3,
       "ledgerAccount": "",
       "costCenter": "",
-      "allowDecimal": 1,
+      "allowDecimal": 0,
       "stockControl": 0,
       "printDetailPack": 0,
       "state": 0,
       "prestashopProductId": 0,
       "presashopAttributeId": 0,
       "product_type": {
-        "href": "https://api.bsale.cl/v1/product_types/5.json",
-        "id": "5"
+        "href": "https://api.bsale.cl/v1/product_types/1.json",
+        "id": "1"
+      },
+      "product_taxes": {
+        "href": "https://api.bsale.cl/v1/products/474/product_taxes.json"
       }
     },
     {
-      "href": "https://api.bsale.cl/v1/products/29.json",
-      "id": 29,
-      "name": "Activox Soporte",
-      "description": "",
-      "classification": 1,
-      "ledgerAccount": "",
-      "costCenter": "",
-      "allowDecimal": 1,
+      "href": "https://api.bsale.cl/v1/products/703.json",
+      "id": 703,
+      "name": "2x1",
+      "description": null,
+      "classification": 3,
+      "ledgerAccount": null,
+      "costCenter": null,
+      "allowDecimal": 0,
       "stockControl": 0,
       "printDetailPack": 0,
       "state": 0,
       "prestashopProductId": 0,
       "presashopAttributeId": 0,
       "product_type": {
-        "href": "https://api.bsale.cl/v1/product_types/7.json",
-        "id": "7"
+        "href": "https://api.bsale.cl/v1/product_types/1.json",
+        "id": "1"
+      },
+      "product_taxes": {
+        "href": "https://api.bsale.cl/v1/products/703/product_taxes.json"
       }
     }
-  ]
+  ],
+  "next": "https://api.bsale.cl/v1/products.json?limit=3&offset=3"
 }
 ```
 ## GET un producto
@@ -138,27 +152,30 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 ####Ejemplos
 
-* `GET /v1/products/62.json?expand=[product_type]`
+* `GET /v1/products/150.json?expand=[product_type]`
 
 ####Respuesta
 ```json
 {
-  "href": "https://api.bsale.cl/v1/products/62.json",
-  "id": 62,
-  "name": "Activox Desarrollo Controles de Cambio",
+  "href": "https://api.bsale.cl/v1/products/150.json",
+  "id": 150,
+  "name": "polera",
   "description": "",
-  "classification": 1,
+  "classification": 0,
   "ledgerAccount": "",
   "costCenter": "",
-  "allowDecimal": 1,
-  "stockControl": 0,
+  "allowDecimal": 0,
+  "stockControl": 1,
   "printDetailPack": 0,
   "state": 0,
   "prestashopProductId": 0,
   "presashopAttributeId": 0,
   "product_type": {
-    "href": "https://api.bsale.cl/v1/product_types/4.json",
-    "id": "4"
+    "href": "https://api.bsale.cl/v1/product_types/1.json",
+    "id": "1"
+  },
+  "product_taxes": {
+    "href": "https://api.bsale.cl/v1/products/150/product_taxes.json"
   }
 }
 ```
@@ -168,31 +185,95 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 ```json
 {
   "href": "https://api.bsale.cl/v1/variants.json",
-  "count": 1,
+  "count": 3,
   "limit": 25,
   "offset": 0,
   "items": [
     {
-      "href": "https://api.bsale.cl/v1/variants/149.json",
-      "id": 149,
-      "description": "Base",
-      "unlimitedStock": 1,
+      "href": "https://api.bsale.cl/v1/variants/500.json",
+      "id": 500,
+      "description": "gap",
+      "unlimitedStock": 0,
       "allowNegativeStock": 0,
       "state": 0,
-      "barCode": "abx-01",
-      "code": "abx-01",
-      "imagestionCenterCost": null,
-      "imagestionAccount": null,
-      "imagestionConceptCod": null,
-      "imagestionProyectCod": null,
+      "barCode": "1351176376",
+      "code": "1351176376",
+      "imagestionCenterCost": 0,
+      "imagestionAccount": 0,
+      "imagestionConceptCod": 0,
+      "imagestionProyectCod": 0,
       "imagestionCategoryCod": 0,
       "imagestionProductId": 0,
       "serialNumber": 0,
       "prestashopCombinationId": 0,
       "prestashopValueId": 0,
       "product": {
-        "href": "https://api.bsale.cl/v1/products/62.json",
-        "id": "62"
+        "href": "https://api.bsale.cl/v1/products/150.json",
+        "id": "150"
+      },
+      "attribute_values": {
+        "href": "https://api.bsale.cl/v1/variants/500/attribute_values.json"
+      },
+      "costs": {
+        "href": "https://api.bsale.cl/v1/variants/500/costs.json"
+      }
+    },
+    {
+      "href": "https://api.bsale.cl/v1/variants/499.json",
+      "id": 499,
+      "description": "L",
+      "unlimitedStock": 0,
+      "allowNegativeStock": 0,
+      "state": 0,
+      "barCode": "1351176361",
+      "code": "1351176361",
+      "imagestionCenterCost": 0,
+      "imagestionAccount": 0,
+      "imagestionConceptCod": 0,
+      "imagestionProyectCod": 0,
+      "imagestionCategoryCod": 0,
+      "imagestionProductId": 0,
+      "serialNumber": 0,
+      "prestashopCombinationId": 0,
+      "prestashopValueId": 0,
+      "product": {
+        "href": "https://api.bsale.cl/v1/products/150.json",
+        "id": "150"
+      },
+      "attribute_values": {
+        "href": "https://api.bsale.cl/v1/variants/499/attribute_values.json"
+      },
+      "costs": {
+        "href": "https://api.bsale.cl/v1/variants/499/costs.json"
+      }
+    },
+    {
+      "href": "https://api.bsale.cl/v1/variants/498.json",
+      "id": 498,
+      "description": "verde",
+      "unlimitedStock": 0,
+      "allowNegativeStock": 0,
+      "state": 0,
+      "barCode": "1351176256",
+      "code": "1351176256",
+      "imagestionCenterCost": 0,
+      "imagestionAccount": 0,
+      "imagestionConceptCod": 0,
+      "imagestionProyectCod": 0,
+      "imagestionCategoryCod": 0,
+      "imagestionProductId": 0,
+      "serialNumber": 0,
+      "prestashopCombinationId": 0,
+      "prestashopValueId": 0,
+      "product": {
+        "href": "https://api.bsale.cl/v1/products/150.json",
+        "id": "150"
+      },
+      "attribute_values": {
+        "href": "https://api.bsale.cl/v1/variants/498/attribute_values.json"
+      },
+      "costs": {
+        "href": "https://api.bsale.cl/v1/variants/498/costs.json"
       }
     }
   ]
