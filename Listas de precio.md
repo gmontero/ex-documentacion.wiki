@@ -197,6 +197,12 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   "next": "https://api.bsale.cl/v1/price_lists/1/details.json?limit=4&offset=4"
 }
 ```
+- **href**, url del detalle de la lista de precio (String).
+- **id**, identificador único del detalle (Integer).
+- **variantValue**, Valor neto de la variante (Float).
+- **variantValueWithTaxes**, Valor con impuestos de la variante (Float).
+- **variant**, nodo que indica la variante relacionada con el detalle de la lista de precio.
+
 ## GET un detalle de una lista de precio
 
 * `GET /v1/price_lists/3/details/663.json`
