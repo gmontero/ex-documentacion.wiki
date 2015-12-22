@@ -309,7 +309,7 @@ en el nodo **details** solo los detalles que van a cambiar de cantidad del docum
   "type": 1,
   "client": {
     "code": "1-9",
-    "city": "Puerto Varas",S
+    "city": "Puerto Varas",
     "municipality": "comuna",
     "activity": "giro",
     "address": "direccion"
