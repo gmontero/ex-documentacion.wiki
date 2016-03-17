@@ -114,6 +114,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - *token*, filtra documentos por el token.
 - *documenttypeid*, filtra documentos por el tipo de documento.
 - *clientid*, filtra documentos por el cliente.
+- *clientcode*, filtra rut del cliente.
 - *officeid*, filtra documentos por la sucursal.
 - *saleconditionid*, filtra documentos por la condición de venta.
 - *informedsii*, filtra documentos si fue declarado en el SII, 0 es correcto, 1 es enviado, 2 es rechazado (Integer).
