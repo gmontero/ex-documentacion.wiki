@@ -668,6 +668,18 @@ se debe enviar un JSON con la siguiente estructura:
 [sucursal]:https://github.com/gmontero/API-Bsale/wiki/Sucursales
 [lista de precio]:https://github.com/gmontero/API-Bsale/wiki/Listas-de-precio
 
+Opcionalmente puedes utilizar el parámetro **codeSii** en vez de **documentTypeId** si conoces el codigo tributario del documento.
+```json
+{
+  "codeSii": 39,
+  "officeId": 1,
+  "priceListId": 18,
+  "emissionDate": 1407715200,
+  "expirationDate": 1407715200,
+  "declareSii": 1
+}
+```
+
 #### Cliente del documento (opcional)
 En algunos documentos no es necesario agregar el cliente como en el caso de la boleta, sin embargo, para la factura es obligatorio.
 ```json
