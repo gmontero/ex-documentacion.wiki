@@ -5,8 +5,9 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 {
   "href": "https://api.bsale.cl/v1/documents/382.json",
   "id": 382,
-  "emissionDate": 1350604800,
-  "expirationDate": 1350604800,
+  "emissionDate": 1463540400,
+  "expirationDate": 1464663600,
+  "generationDate": 1463593575,  
   "number": 1,
   "totalAmount": 14280.0,
   "netAmount": 12000.0,
@@ -16,6 +17,10 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   "exportNetAmount": 0,
   "exportTaxAmount": 0,
   "exportExemptAmount": 0,
+  "commissionRate": 0,
+  "commissionNetAmount": 0,
+  "commissionTaxAmount": 0,
+  "commissionTotalAmount": 0,
   "urlTimbre": null,
   "ted": null,
   "urlPublicView": "http://app2.bsale.cl/view/2/a2d9b4da5128?sfd=99",
@@ -65,6 +70,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - **id**, identificador único del documento (Integer).
 - **emissionDate**, fecha de emisión del documento (Integer).
 - **expirationDate**, fecha de vencimiento del documento (Integer).
+- **generationDate**, fecha y hora en que se genero el documento (Integer).
 - **number**, folio del documento (Integer).
 - **totalAmount**, monto total del documento (Float).
 - **netAmount**, monto neto del documento (Float).
@@ -74,6 +80,10 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - **exportNetAmount**, monto neto del documento de exportación (Float).
 - **exportTaxAmount**, monto de impuestos del documento de exportación (Float).
 - **exportExemptAmount**, monto exento del documento de exportación (Float).
+- **commissionRate**, porcentaje de la comisión en la liquidación del documento (Float).
+- **commissionNetAmount**, monto neto de la comisión en la liquidación del documento (Float).
+- **commissionTaxAmount**, monto de impuesto de la comisión en la liquidación del documento (Float).
+- **commissionTotalAmount**, monto total de la comisión en la liquidación del documento (Float).
 - **ted**, ted del documento en caso de ser electrónico. (String)
 - **urlTimbre**, url de la firma de un documento (String).
 - **urlPublicView**, url publica para visualizar el documento, con todas sus copias (String).
@@ -677,6 +687,19 @@ Opcionalmente puedes utilizar el parámetro **codeSii** en vez de **documentType
   "emissionDate": 1407715200,
   "expirationDate": 1407715200,
   "declareSii": 1
+}
+```
+Si se necesita generar una liquidación de factura, se debe enviar el porcentaje de la comisión (commissionRate) junto al tipo de documento que se desea liquidar (commissionCodeSii).
+```json
+{
+  "codeSii": 39,
+  "officeId": 1,
+  "priceListId": 18,
+  "emissionDate": 1407715200,
+  "expirationDate": 1407715200,
+  "declareSii": 1
+  "commissionRate": 20,
+  "commissionCodeSii": 33,
 }
 ```
 
