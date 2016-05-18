@@ -697,9 +697,9 @@ Si se necesita generar una liquidación de factura, se debe enviar el porcentaje
   "priceListId": 18,
   "emissionDate": 1407715200,
   "expirationDate": 1407715200,
-  "declareSii": 1
+  "declareSii": 1,
   "commissionRate": 20,
-  "commissionCodeSii": 33,
+  "commissionCodeSii": 33
 }
 ```
 
