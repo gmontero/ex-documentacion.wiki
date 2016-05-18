@@ -93,15 +93,15 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - **token**, token único del documento (String).
 - **state**, estado del documento indica si el documento esta activo(0) o inactivo (1) (Boolean).
 - **urlXml**, respaldo del documento electrónico (String).
-- **address**, direccion del documento (String).
+- **address**, dirección del documento (String).
 - **municipality**, comuna del documento (String).
 - **city**, ciudad del documento (String).
 - **informedSii**, indica si el documento fue informado al SII, 0 es correcto, 1 es enviado, 2 es rechazado (Integer).
 - **responseMsgSii**, respuesta de la declaración del documento al SII en caso de ser electrónico (String).
 - **document_type**, nodo que indica el tipo del documento al cual pertenece el documento.
-- **client**, nodo que indica el cliente al cual se le emitio el documento.
+- **client**, nodo que indica el cliente al cual se le emitió el documento.
 - **office**, nodo que indica la sucursal a la cual pertenece el documento.
-- **user**, nodo que indica el usuario que emitio el documento.
+- **user**, nodo que indica el usuario que emitió el documento.
 - **references**, nodo que indica las referencias de un documento.
 - **document_taxes**, nodo que indica el detalle de impuesto de un documento.
 - **details**, nodo que indica los detalles de un documento.
@@ -678,7 +678,7 @@ se debe enviar un JSON con la siguiente estructura:
 [sucursal]:https://github.com/gmontero/API-Bsale/wiki/Sucursales
 [lista de precio]:https://github.com/gmontero/API-Bsale/wiki/Listas-de-precio
 
-Opcionalmente puedes utilizar el parámetro **codeSii** en vez de **documentTypeId** si conoces el codigo tributario del documento.
+Opcionalmente puedes utilizar el parámetro **codeSii** en vez de **documentTypeId** si conoces el código tributario del documento.
 ```json
 {
   "codeSii": 39,
