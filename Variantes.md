@@ -64,11 +64,11 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - *fields*, solo devolver atributos específicos de un recurso
 - *expand*, permite expandir instancias y colecciones.
 - *description*, Permite filtrar por nombre de la variante.
-- *barcode*, filtra por código de barra del producto.
-- *code*, filtra por código del producto.
-- *serialnumber*, filtra los clientes por email.
-- *productid*, recupera los clientes con forma de pago.
-- *state*, boolean (0 o 1) indica si los clientes están activos(0) inactivos (1).
+- *barcode*, filtra por código de barra de la variante.
+- *code*, filtra por código (SKU) de la variante.
+- *serialnumber*, filtra por numero de serie de la variante.
+- *productid*, filtra variantes por el id del producto.
+- *state*, boolean (0 o 1) indica si las variantes están activas(0) o inactivas (1).
 
 ####Ejemplos
 
