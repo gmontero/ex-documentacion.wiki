@@ -18,6 +18,7 @@
   * [[GET único cliente|Clientes#wiki-get-único-cliente]]
   * [[GET contactos|Clientes#wiki-get-lista-de-contactos-de-un-cliente]]
   * [[GET contacto único|Clientes#wiki-get-un-único-contacto-de-un-cliente]]
+  * [[GET atributos|Clientes#wiki-get-atributos-de-un-cliente]]  
   * [[GET cantidad de clientes|Clientes#wiki-get-cantidad-de-clientes]]
   * [[GET documentos pendientes de pago|Clientes#wiki-get-documentos-pendientes-de-pago]]
   * [[POST un cliente|Clientes#wiki-post-un-cliente]]

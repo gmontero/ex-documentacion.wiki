@@ -27,7 +27,10 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   "prestashopClienId": 0,
   "contacts": {
     "href": "https://api.bsale.cl/v1/clients/80/contacts.json"
-  }
+  },
+  "attributes": {
+    "href": "https://api.bsale.cl/v1/clients/80/attributes.json"
+  }  
 }
 ```
 - **href**, url del cliente (String).
@@ -52,6 +55,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - **sendDte**, indica si al cliente se le envía el XML del DTE No(0) o Si(1) (Boolean).
 - **prestashopClienId**, identificador en prestashop (String).
 - **contacts**, nodo que indica la relación con los contactos del cliente.
+- **attributes**, nodo que indica la relación con los atributos adicionales de un cliente.
 
 ## GET lista de clientes
 
@@ -77,7 +81,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 * `GET /v1/clients.json?fields=[firstname,lastname]`
 * `GET /v1/clients.json?code=1-9`
 * `GET /v1/clients.json?paymenttypeid=1`
-* `GET /v1/clients.json?expand=[contacts,payment_type]`
+* `GET /v1/clients.json?expand=[contacts,attributes,payment_type]`
 
 ####Respuesta
 ```json
@@ -226,6 +230,45 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   "lastName": "Villanueva",
   "phone": "2220936",
   "email": "a.villanueva@gmail.cl"
+}
+```
+## GET atributos de un cliente
+
+* `GET /v1/clients/796/attributes.json`
+
+####Respuesta
+```json
+{
+  "href": "https://api.bsale.cl/v1/clients/796/attributes.json",
+  "count": 4,
+  "limit": 25,
+  "offset": 0,
+  "items": [
+    {
+      "href": "https://api.bsale.cl/v1/dynamic_attributes/44.json",
+      "id": 44,
+      "name": "Rubro",
+      "value": ""
+    },
+    {
+      "href": "https://api.bsale.cl/v1/dynamic_attributes/72.json",
+      "id": 72,
+      "name": "NOMBRE FANTASIA",
+      "value": ""
+    },
+    {
+      "href": "https://api.bsale.cl/v1/dynamic_attributes/73.json",
+      "id": 73,
+      "name": "wefcqwrevgrqebvqerbv",
+      "value": ""
+    },
+    {
+      "href": "https://api.bsale.cl/v1/dynamic_attributes/76.json",
+      "id": 76,
+      "name": "Número Cliente",
+      "value": ""
+    }
+  ]
 }
 ```
 ## GET cantidad de clientes
