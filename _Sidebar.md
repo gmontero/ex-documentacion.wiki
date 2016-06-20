@@ -68,6 +68,7 @@
   * [[GET cantidad de documentos|Documentos#wiki-get-cantidad-de-documentos]]
   * [[POST un documento|Documentos#wiki-post-un-documento]]
   * [[PUT estado SII|Documentos#wiki-put-estado-del-sii]]
+  * [[DELETE un documento|Documentos#wiki-delete-un-documento]]
 * [[Documentos de terceros]]
   * [[Estructura JSON|Documentos-de-terceros#wiki-estructura-json]]
   * [[GET lista de documentos|Documentos-de-terceros#wiki-get-lista-de-documentos-de-terceros]]
