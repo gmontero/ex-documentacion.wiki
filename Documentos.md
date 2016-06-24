@@ -128,6 +128,8 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - *officeid*, filtra documentos por la sucursal.
 - *saleconditionid*, filtra documentos por la condición de venta.
 - *informedsii*, filtra documentos si fue declarado en el SII, 0 es correcto, 1 es enviado, 2 es rechazado (Integer).
+- *codesii*, filtra documentos por el código tributario.
+- *totalamount*, filtra documentos por el monto total.
 - *state*, boolean (0 o 1) indica si los documentos están activos(0) inactivos (1).
 
 ####Ejemplos
@@ -140,6 +142,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 * `GET /v1/documents.json?expand=[document_types,client,office]`
 * `GET /v1/documents.json?emissiondate=1309478400&expirationdate=1309478400&state=0`
 * `GET /v1/documents.json?emissiondaterange=[1414800000,1417391990]`
+* `GET /v1/documents.json?codesii=33&totalamount=14280`
 
 ####Respuesta
 ```json
