@@ -49,7 +49,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - **activity**, giro del cliente (String).
 - **city**, ciudad del cliente (String).
 - **municipality**, comuna del cliente (String).
-- **companyOrPerson**, indica si el cliente es persona o empresa No(0) o Si(1) (Boolean).
+- **companyOrPerson**, indica si el cliente es persona natural o empresa (0)Persona o (1)Empresa (Boolean).
 - **points**, cantidad de puntos acumulados del cliente (Integer).
 - **pointsUpdated**, fecha de la última actualización de puntos (Integer).
 - **sendDte**, indica si al cliente se le envía el XML del DTE No(0) o Si(1) (Boolean).
