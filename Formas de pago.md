@@ -198,6 +198,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 ## POST una forma de pago
 
 * `POST /v1/payment_types.json`
+
 Para crear una forma de pago se debe considerar el tipo que tiene, por ejemplo si es efectivo se debe enviar el atributo "isCash":1,
 si es cheque "isCheck":1, en el caso de no requerir alguno de los tipos soportados solo se debe enviar el nombre, ejemplos:
 
