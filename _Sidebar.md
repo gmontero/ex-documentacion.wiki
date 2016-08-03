@@ -78,6 +78,7 @@
   * [[GET lista de formas de pago|Formas-de-pago#wiki-get-lista-de-formas-de-pago]]
   * [[GET única forma de pago|Formas-de-pago#wiki-get-una-forma-de-pago]]
   * [[GET cantidad de formas de pago|Formas-de-pago#wiki-get-cantidad-de-formas-de-pago]]
+  * [[POST una forma de pago|Documentos#Formas-de-pago#wiki-post-una-forma-de-pago]]
 * [[Impuestos]]
   * [[Estructura JSON|Impuestos#wiki-estructura-json]]
   * [[GET lista de impuestos|Impuestos#wiki-get-lista-de-impuestos]]
