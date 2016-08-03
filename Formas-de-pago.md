@@ -35,7 +35,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - **maxClientCuota**, indica el máximo de cuotas disponibles para un cliente (Integer).
 - **ledgerAccount**, indica la cuenta contable de la forma de pago (String).
 - **ledgerCode**, indica el código contable de la forma de pago (String).
-- **isAgreementBank**, indica si la for forma de pago es un enlace bancario ejemplo caja vecina, No(0) o Si (1)(Boolean).
+- **isAgreementBank**, indica si la forma de pago es un enlace bancario ejemplo caja vecina, No(0) o Si (1)(Boolean).
 - **agreementCode**, indica el código del enlace bancario (String).
 
 ## GET lista de formas de pago
@@ -208,7 +208,7 @@ Sin especificar un tipo.
   "name":"Tarjeta de Debito"  
 }
 ```
-En el caso del cheque se debe enviar el maximo de cheques permitidos.
+En el caso del cheque se debe enviar el máximo de cheques permitidos.
 ```json
 {
   "name":"Cheque",
