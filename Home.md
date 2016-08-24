@@ -23,6 +23,9 @@ Esta API permite llamadas del tipo [REST] y utiliza [JSON] para el envío y rece
 * Permitir devolver solo los atributos requeridos a través de la variable fields.
 * Las fechas se trabaja como enteros, por ejemplo 1388545200 corresponde a la fecha 2014-01-01, la conversión es realizada utilizando el [Tiempo Unix].
 
+Si necesitas aprender como funciona Bsale puedes revisar nuestros videos de capacitación en youtube
+https://www.youtube.com/playlist?list=PLPUKtN2zmQABmyQKwpWLPU0DFIQv3FMih
+
 [REST]:http://es.wikipedia.org/wiki/Representational_State_Transfer
 [JSON]:http://www.json.org/
 [Tiempo Unix]:http://es.wikipedia.org/wiki/Tiempo_Unix
