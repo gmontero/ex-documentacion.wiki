@@ -1,4 +1,4 @@
-![Bsale](http://www.bsale.cl/images/logo_bsale.png)
+![Bsale](http://s3.amazonaws.com/bsalemarket/4/1/bsalebyimx2.jpg)
 
 ## Bsale API
 
