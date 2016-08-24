@@ -28,4 +28,4 @@ Si necesitas aprender como funciona Bsale puedes revisar nuestros videos de [cap
 [REST]:http://es.wikipedia.org/wiki/Representational_State_Transfer
 [JSON]:http://www.json.org/
 [Tiempo Unix]:http://es.wikipedia.org/wiki/Tiempo_Unix
-[capacitación en youtube]:https://www.youtube.com/playlist?list=PLPUKtN2zmQABmyQKwpWLPU0DFIQv3FMih
+[capacitación]:https://www.youtube.com/playlist?list=PLPUKtN2zmQABmyQKwpWLPU0DFIQv3FMih
