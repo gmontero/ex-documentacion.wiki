@@ -21,6 +21,9 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   "commissionNetAmount": 0,
   "commissionTaxAmount": 0,
   "commissionTotalAmount": 0,
+  "percentageTaxWithheld": 0,
+  "purchaseTaxAmount": 0,
+  "purchaseTotalAmount": 0,
   "urlTimbre": null,
   "ted": null,
   "urlPublicView": "http://app2.bsale.cl/view/2/a2d9b4da5128?sfd=99",
@@ -84,6 +87,9 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - **commissionNetAmount**, monto neto de la comisión en la liquidación del documento (Float).
 - **commissionTaxAmount**, monto de impuesto de la comisión en la liquidación del documento (Float).
 - **commissionTotalAmount**, monto total de la comisión en la liquidación del documento (Float).
+- **percentageTaxWithheld**, porcentaje de impuesto retenido para los documentos de compra (Float).
+- **purchaseTaxAmount**, monto de impuesto retenido para los documentos de compra (Float).
+- **purchaseTotalAmount**, monto total del documento de compra (Float).
 - **ted**, ted del documento en caso de ser electrónico. (String)
 - **urlTimbre**, url de la firma de un documento (String).
 - **urlPublicView**, url publica para visualizar el documento, con todas sus copias (String).
@@ -166,6 +172,13 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
       "exportNetAmount": 0,
       "exportTaxAmount": 0,
       "exportExemptAmount": 0,
+      "commissionRate": 0,
+      "commissionNetAmount": 0,
+      "commissionTaxAmount": 0,
+      "commissionTotalAmount": 0,
+      "percentageTaxWithheld": 0,
+      "purchaseTaxAmount": 0,
+      "purchaseTotalAmount": 0,      
       "urlTimbre": null,
       "ted": null,
       "urlPublicView": "http://app2.bsale.cl/view/2/439d299fb053?sfd=99",
@@ -219,6 +232,13 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
       "exportNetAmount": 0,
       "exportTaxAmount": 0,
       "exportExemptAmount": 0,
+      "commissionRate": 0,
+      "commissionNetAmount": 0,
+      "commissionTaxAmount": 0,
+      "commissionTotalAmount": 0,
+      "percentageTaxWithheld": 0,
+      "purchaseTaxAmount": 0,
+      "purchaseTotalAmount": 0,      
       "urlTimbre": null,
       "ted": null,
       "urlPublicView": "http://app2.bsale.cl/view/2/ad0496679450?sfd=99",
@@ -272,6 +292,13 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
       "exportNetAmount": 0,
       "exportTaxAmount": 0,
       "exportExemptAmount": 0,
+      "commissionRate": 0,
+      "commissionNetAmount": 0,
+      "commissionTaxAmount": 0,
+      "commissionTotalAmount": 0,
+      "percentageTaxWithheld": 0,
+      "purchaseTaxAmount": 0,
+      "purchaseTotalAmount": 0,      
       "urlTimbre": null,
       "ted": null,
       "urlPublicView": "http://app2.bsale.cl/view/2/f806d6a6ae73?sfd=99",
@@ -347,6 +374,13 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   "exportNetAmount": 0,
   "exportTaxAmount": 0,
   "exportExemptAmount": 0,
+  "commissionRate": 0,
+  "commissionNetAmount": 0,
+  "commissionTaxAmount": 0,
+  "commissionTotalAmount": 0,
+  "percentageTaxWithheld": 0,
+  "purchaseTaxAmount": 0,
+  "purchaseTotalAmount": 0,  
   "urlTimbre": null,
   "ted": null,
   "urlPublicView": "http://app2.bsale.cl/view/2/f806d6a6ae73?sfd=99",
@@ -703,6 +737,18 @@ Si se necesita generar una liquidación de factura, se debe enviar el porcentaje
   "declareSii": 1,
   "commissionRate": 20,
   "commissionCodeSii": 33
+}
+```
+Si se necesita generar una factura de compra, puedes enviar el porcentaje de impuesto que deseas retener (percentageTaxWithheld) en este caso es 35%.
+```json
+{
+  "codeSii": 46,
+  "officeId": 1,
+  "priceListId": 18,
+  "emissionDate": 1407715200,
+  "expirationDate": 1407715200,
+  "declareSii": 1,
+  "percentageTaxWithheld": 35
 }
 ```
 
