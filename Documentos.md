@@ -773,6 +773,19 @@ En algunos documentos no es necesario agregar el cliente como en el caso de la b
 - **activity**, Giro del cliente (String).
 - **address**, Dirección del cliente (String).
 
+Opcionalmente puedes utilizar el parámetro **clientId** si el cliente ya esta creado en Bsale y conoces su identificador.
+```json
+{
+  "clientId": 24
+}
+```
+Si tienes una dirección ya ingresada en Bsale para ese cliente, puedes enviar el id de esa dirección en el parámetro **addressId**.
+```json
+{
+  "clientId": 24,
+  "addressId: 8
+}
+```
 #### Detalles del documento
 En el caso de manejar tu stock con Bsale, el detalle tendría una estructura similar a:
 ```json
@@ -842,11 +855,13 @@ es decir no se envía el id de la [variante] y el atributo "comment" contiene el
 - **variantId**, Id de la [variante] que indicara cual variante es la que se esta vendiendo de la variante (Integer).
 - **code**, De forma alternativa al Id, se puede utilizar el SKU de la [variante] (String).
 - **barCode**, De forma alternativa al Id, se puede utilizar el codigo de barras de la [variante] (String).
-- **netUnitValue**, Valor unitario neto de la variante (Float).
+- **netUnitValue**, Valor unitario neto de la variante, este valor es sin impuestos (Float).
 - **quantity**, Cantidad de la variante que se esta vendiendo (Integer).
 - **taxId**,  Arreglo de identificadores de los [impuestos] a utilizar, estos tienen que ir dentro de "[]" (String).
 - **comment**,  Descripción breve de la variante (String).
 - **discount**, Porcentaje del descuento si se desea aplicar uno. (Float).
+
+Es **muy importante** que se envíen los **impuestos** por cada detalle, de lo contrario el documento saldrá exento.
 
 [variante]:https://github.com/gmontero/API-Bsale/wiki/Variantes
 [impuestos]:https://github.com/gmontero/API-Bsale/wiki/Impuestos
