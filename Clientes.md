@@ -30,7 +30,10 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   },
   "attributes": {
     "href": "https://api.bsale.cl/v1/clients/80/attributes.json"
-  }  
+  },
+  "addresses": {
+    "href": "https//api.bsale.cl/v1/clients/80/addresses.json"
+  }    
 }
 ```
 - **href**, url del cliente (String).
@@ -56,6 +59,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - **prestashopClienId**, identificador en prestashop (String).
 - **contacts**, nodo que indica la relación con los contactos del cliente.
 - **attributes**, nodo que indica la relación con los atributos adicionales de un cliente.
+- **addresses**, nodo que indica la relación con las direcciones adicionales de un cliente.
 
 ## GET lista de clientes
 
@@ -116,7 +120,13 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
       "prestashopClienId": 0,
       "contacts": {
         "href": "https://api.bsale.cl/v1/clients/65/contacts.json"
-      }
+      },
+      "attributes": {
+        "href": "https://api.bsale.cl/v1/clients/65/attributes.json"
+      },
+      "addresses": {
+        "href": "https//api.bsale.cl/v1/clients/65/addresses.json"
+      }     
     },
     {
       "href": "https://api.bsale.cl/v1/clients/102.json",
@@ -143,7 +153,13 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
       "prestashopClienId": 0,
       "contacts": {
         "href": "https://api.bsale.cl/v1/clients/102/contacts.json"
-      }
+      },
+      "attributes": {
+        "href": "https://api.bsale.cl/v1/clients/102/attributes.json"
+      },
+      "addresses": {
+        "href": "https//api.bsale.cl/v1/clients/102/addresses.json"
+      }     
     }
   ]
 }
@@ -187,7 +203,13 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   "prestashopClienId": 0,
   "contacts": {
     "href": "https://api.bsale.cl/v1/clients/80/contacts.json"
-  }
+  },
+  "attributes": {
+    "href": "https://api.bsale.cl/v1/clients/80/attributes.json"
+  },
+  "addresses": {
+    "href": "https//api.bsale.cl/v1/clients/80/addresses.json"
+  }     
 }
 ```
 ## GET lista de contactos de un cliente
@@ -230,6 +252,51 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   "lastName": "Villanueva",
   "phone": "2220936",
   "email": "a.villanueva@gmail.cl"
+}
+```
+## GET lista de direcciones de un cliente
+
+* `GET /v1/clientes/55/addresses.json`
+```json
+{
+  "href": "https://api.bsale.cl/v1/clients/55/addresses.json",
+  "count": 2,
+  "limit": 25,
+  "offset": 0,
+  "items": [
+    {
+      "href": "https://api.bsale.cl/v1/clients/55/addresses/8.json",
+      "id": 8,
+      "addressName": "SUC 1",
+      "address": "SOTERO SANZ 100",
+      "city": "STGO",
+      "municipality": "PROVIDENCIA",
+      "state": 0
+    },
+    {
+      "href": "https://api.bsale.cl/v1/clients/55/addresses/9.json",
+      "id": 9,
+      "addressName": "SUC 2",
+      "address": "PEDRO DE VALDIVIA 200",
+      "city": "STGO",
+      "municipality": "PROVIDENCIA",
+      "state": 0
+    }
+  ]
+}
+```
+## GET una única dirección de un cliente
+
+* `GET /v1/clientes/55/addresses/8.json`
+```json
+{
+  "href": "https//api.bsale.cl/v1/clients/55/addresses/8.json",
+  "id": 8,
+  "addressName": "SUC 1",
+  "address": "SOTERO SANZ 100",
+  "city": "STGO",
+  "municipality": "PROVIDENCIA",
+  "state": 0
 }
 ```
 ## GET atributos de un cliente
