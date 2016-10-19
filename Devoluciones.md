@@ -49,8 +49,8 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 ####Parametros
 
-- *limit*, limita la cantidad de items de una respuesta JSON, si no se envía el limit es 25.
-- *offset*, permite paginar los items de una respuesta JSON, si no se envía el offset es 0.
+- *limit*, limita la cantidad de items de una respuesta JSON, por defecto el limit es 25, el máximo permitido es 50.
+- *offset*, permite paginar los items de una respuesta JSON, por defecto el offset es 0.
 - *fields*, solo devolver atributos específicos de un recurso
 - *expand*, permite expandir instancias y colecciones.
 - *returndate*, Permite filtrar por fecha de devolución.
