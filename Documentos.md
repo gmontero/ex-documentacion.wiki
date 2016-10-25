@@ -786,6 +786,20 @@ Si tienes una dirección ya ingresada en Bsale para ese cliente, puedes enviar e
   "addressId: 8
 }
 ```
+Si el cliente es extranjero se debe enviar el atributo **isForeigner** en 1, por defecto este valor e 0.
+```json
+{
+  "client": {
+    "code": "1-9",
+    "city": "Puerto Varas",
+    "company": "Imaginex",
+    "municipality": "comuna",
+    "activity": "giro",
+    "address": "direccion",
+    "isForeigner": 1
+  },
+}
+```
 #### Detalles del documento
 En el caso de manejar tu stock con Bsale, el detalle tendría una estructura similar a:
 ```json
