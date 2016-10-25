@@ -786,7 +786,7 @@ Si tienes una dirección ya ingresada en Bsale para ese cliente, puedes enviar e
   "addressId: 8
 }
 ```
-Si el cliente es extranjero se debe enviar el atributo **isForeigner** en 1, por defecto este valor e 0.
+Si el cliente es extranjero se debe enviar el atributo **isForeigner** en 1, por defecto este valor e 0, esto es necesario para los documentos de exportación.
 ```json
 {
   "client": {
