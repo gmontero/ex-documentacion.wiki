@@ -63,6 +63,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - *ledgeraccount*, filtra por la cuenta contable del tipo de documento.
 - *booktypeid*, filtra por el tipo de libro que pertenece (Integer).
 - *iselectronicdocument*, permite filtrar si el tipo de documento es electrónico No(0) o Si(1) (Boolean).
+- *issalesnote*, permite filtrar si el tipo de documento es una nota de venta No(0) o Si(1) (Boolean).
 - *state*, boolean (0 o 1) indica si los tipos de documento están activos(0) inactivos(1).
 
 ####Ejemplos
