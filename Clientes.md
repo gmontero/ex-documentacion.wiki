@@ -23,7 +23,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   "companyOrPerson": 0,
   "points": 113000,
   "pointsUpdated": 1437577975,
-  "accumulatePoints":1
+  "accumulatePoints":1,
   "sendDte": 0,
   "prestashopClienId": 0,
   "contacts": {
@@ -118,6 +118,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
       "companyOrPerson": 0,
       "points": 0,
       "pointsUpdated": "",
+      "accumulatePoints":0,
       "sendDte": 0,
       "prestashopClienId": 0,
       "contacts": {
@@ -151,6 +152,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
       "companyOrPerson": 0,
       "points": 0,
       "pointsUpdated": "",
+      "accumulatePoints":0,
       "sendDte": 0,
       "prestashopClienId": 0,
       "contacts": {
@@ -201,6 +203,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   "companyOrPerson": 0,
   "points": 113000,
   "pointsUpdated": 1437577975,
+  "accumulatePoints":1,
   "sendDte": 0,
   "prestashopClienId": 0,
   "contacts": {
@@ -436,6 +439,7 @@ Se debe enviar un Json con la siguiente estructura.
   "city": "Santiago",
   "maxCredit": 100000,
   "hasCredit": 1,
+  "accumulatePoints":1,
   "lastName": "Muñoz",
   "note": "Cliente premiun",
   "firstName": "Marcela",
@@ -460,6 +464,7 @@ Se debe enviar un Json con la siguiente estructura.
   "id": 67,
   "municipality": "Las Condes",
   "maxCredit": 100000.0,
+  "accumulatePoints":1,
   "note": "Cliente premiun",
   "phone": "66287196",
   "contacts": {
@@ -496,6 +501,7 @@ Se debe enviar un Json con la siguiente estructura.
   "address": "Los trigales 372",
   "email": "mmunoz@.email.cl",
   "twitter": ""
+  "accumulatePoints":1,
 }
 ```
 ####Respuesta
@@ -512,6 +518,7 @@ Se debe enviar un Json con la siguiente estructura.
   "id": 67,
   "municipality": "Puerto Montt",
   "maxCredit": 100000.0,
+  "accumulatePoints":1,
   "note": "Cliente premiun",
   "phone": "66287196",
   "contacts": {
