@@ -281,7 +281,7 @@ Para las notas de crédito es obligatorio especificar el cliente.
 ```
 - **documentDetailId**, Id del [detalle del documento] original que se va a devolver (Integer).
 - **quantity**, Cantidad a devolver (Float).
-- **unitValue**, Valor unitario del detalle (String).
+- **unitValue**, Valor unitario neto del detalle (String).
 [detalle del documento]:https://github.com/gmontero/API-Bsale/wiki/Documentos#get-un-detalle-de-un-documento
 
 #### Tres clases de la devolución
