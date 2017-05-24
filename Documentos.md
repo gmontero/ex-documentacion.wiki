@@ -136,8 +136,8 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - *informedsii*, filtra documentos si fue declarado en el SII, 0 es correcto, 1 es enviado, 2 es rechazado (Integer).
 - *codesii*, filtra documentos por el código tributario.
 - *totalamount*, filtra documentos por el monto total.
-- *referencecode*, filtra documentos por el código tributario de una referencia (ej. el codigo de una orden de compra).
-- *referencenumber*, filtra documentos por el folio de una referencia (ej. el numero de una orden de compra).
+- *referencecode*, filtra documentos por el código tributario de una referencia (ej. el código de una orden de compra).
+- *referencenumber*, filtra documentos por el folio de una referencia (ej. el folio de una orden de compra).
 - *state*, boolean (0 o 1) indica si los documentos están activos(0) inactivos (1).
 
 ####Ejemplos
