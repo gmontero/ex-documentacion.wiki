@@ -151,6 +151,9 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 * `GET /v1/documents.json?emissiondate=1309478400&expirationdate=1309478400&state=0`
 * `GET /v1/documents.json?emissiondaterange=[1414800000,1417391990]`
 * `GET /v1/documents.json?codesii=33&totalamount=14280`
+* `GET /v1/documents.json?referencecode=801`
+* `GET /v1/documents.json?referencenumber=123`
+* `GET /v1/documents.json?referencecode=801&referencenumber=123`
 
 ####Respuesta
 ```json
