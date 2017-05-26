@@ -225,6 +225,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 ####Respuesta
 ```json
 {
-  "numbers_available": 430
+  "numbers_available": 2574,
+  "last": 32119
 }
 ```
