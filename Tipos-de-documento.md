@@ -229,3 +229,5 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   "last": 32119
 }
 ```
+- **numbers_available**, folios disponibles para el tipo de documento (Integer).
+- **last**, ultimo folio utilizado para el tipo de documento (integer).
