@@ -219,7 +219,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 ```
 ## GET lista de contactos de un cliente
 
-* `GET /v1/clientes/55/contacts.json`
+* `GET /v1/clients/55/contacts.json`
 ```json
 {
   "href": "https://api.bsale.cl/v1/clients/4/contacts.json",
@@ -248,7 +248,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 ```
 ## GET un único contacto de un cliente
 
-* `GET /v1/clientes/4/contacts/31.json`
+* `GET /v1/clients/4/contacts/31.json`
 ```json
 {
   "href": "https://api.bsale.cl/v1/clients/4/contacts/31.json",
@@ -261,7 +261,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 ```
 ## GET lista de direcciones de un cliente
 
-* `GET /v1/clientes/55/addresses.json`
+* `GET /v1/clients/55/addresses.json`
 ```json
 {
   "href": "https://api.bsale.cl/v1/clients/55/addresses.json",
@@ -292,7 +292,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 ```
 ## GET una única dirección de un cliente
 
-* `GET /v1/clientes/55/addresses/8.json`
+* `GET /v1/clients/55/addresses/8.json`
 ```json
 {
   "href": "https//api.bsale.cl/v1/clients/55/addresses/8.json",
