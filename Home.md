@@ -1,4 +1,4 @@
-![Bsale](http://s3.amazonaws.com/bsalemarket/4/1/bsalebyimx2.jpg)
+![Bsale](https://s3.amazonaws.com/bsalemarket/4/1/logogithub.jpg)
 
 ## Bsale API
 
