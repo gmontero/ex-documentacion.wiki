@@ -262,6 +262,21 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 ## GET lista de direcciones de un cliente
 
 * `GET /v1/clients/55/addresses.json`
+
+####Parámetros
+
+- *address*, permite filtrar por dirección (String).
+- *city*, permite filtrar por ciudad (String).
+- *municipality*, permite filtrar por comuna (String).
+- *state*, permite filtrar por estado (Boolean).
+
+####Ejemplos
+
+* `GET /v1/clients/55/addresses.json?address=la quebrada 1189`
+* `GET /v1/clients/55/addresses.json?city=santiago`
+* `GET /v1/clients/55/addresses.json?city=santiago&municipality=providencia`
+* `GET /v1/clients/55/addresses.json?state=0`
+
 ```json
 {
   "href": "https://api.bsale.cl/v1/clients/55/addresses.json",
