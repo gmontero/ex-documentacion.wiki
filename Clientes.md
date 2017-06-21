@@ -319,6 +319,34 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   "state": 0
 }
 ```
+
+## POST una dirección de un cliente
+
+* `POST /v1/clients/55/addresses.json`
+
+Se debe enviar un Json con la siguiente estructura.
+```json
+{
+  "addressName": "SUC 3",
+  "address": "NUNCIO MONSEÑOR SOTERO SANZ 100, OF. 401",
+  "city": "STGO",
+  "municipality": "PROVIDENCIA"
+}
+```
+####Respuesta
+
+```json
+{
+    "href": "https://api.bsale.cl/v1/clients/55/addresses/6.json",
+    "id": 6,
+    "addressName": "SUC 3",
+    "address": "NUNCIO MONSEÑOR SOTERO SANZ 100, OF. 401",
+    "city": "STGO",
+    "municipality": "PROVIDENCIA"
+    "state": 0
+}
+```
+
 ## GET atributos de un cliente
 
 * `GET /v1/clients/796/attributes.json`
