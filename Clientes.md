@@ -342,7 +342,7 @@ Se debe enviar un Json con la siguiente estructura.
     "addressName": "SUC 3",
     "address": "NUNCIO MONSEÑOR SOTERO SANZ 100, OF. 401",
     "city": "STGO",
-    "municipality": "PROVIDENCIA"
+    "municipality": "PROVIDENCIA",
     "state": 0
 }
 ```
