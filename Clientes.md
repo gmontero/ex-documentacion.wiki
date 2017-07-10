@@ -347,6 +347,47 @@ Se debe enviar un Json con la siguiente estructura.
 }
 ```
 
+## PUT una dirección de un cliente
+
+* `PUT /v1/clients/55/addresses/6.json`
+
+Se debe enviar un Json con la siguiente estructura.
+```json
+{
+  "addressName": "SUC 4",
+  "address": "OF. 401",
+  "city": "STGO",
+  "municipality": "PROVIDENCIA"
+}
+```
+####Respuesta
+
+```json
+{
+    "href": "https://api.bsale.cl/v1/clients/55/addresses/6.json",
+    "id": 6,
+    "addressName": "SUC 3",
+    "address": "OF. 401",
+    "city": "STGO",
+    "municipality": "PROVIDENCIA",
+    "state": 0
+}
+```
+## DELETE una dirección de un cliente
+
+* `DELETE /v1/clients/55/addresses/6.json`
+```json
+{
+    "href": "https://api.bsale.cl/v1/clients/55/addresses/6.json",
+    "id": 6,
+    "addressName": "SUC 3",
+    "address": "OF. 401",
+    "city": "STGO",
+    "municipality": "PROVIDENCIA",
+    "state": 1
+}
+```
+
 ## GET atributos de un cliente
 
 * `GET /v1/clients/796/attributes.json`
