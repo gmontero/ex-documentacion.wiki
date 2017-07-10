@@ -366,7 +366,7 @@ Se debe enviar un Json con la siguiente estructura.
 {
     "href": "https://api.bsale.cl/v1/clients/55/addresses/6.json",
     "id": 6,
-    "addressName": "SUC 3",
+    "addressName": "SUC 4",
     "address": "OF. 401",
     "city": "STGO",
     "municipality": "PROVIDENCIA",
@@ -380,7 +380,7 @@ Se debe enviar un Json con la siguiente estructura.
 {
     "href": "https://api.bsale.cl/v1/clients/55/addresses/6.json",
     "id": 6,
-    "addressName": "SUC 3",
+    "addressName": "SUC 4",
     "address": "OF. 401",
     "city": "STGO",
     "municipality": "PROVIDENCIA",
