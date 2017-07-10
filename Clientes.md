@@ -375,7 +375,9 @@ Se debe enviar un Json con la siguiente estructura.
 ```
 ## DELETE una dirección de un cliente
 
-* `DELETE /v1/clients/55/addresses/6.json`
+* `DELETE /v1/clients/55/addresses/6.json` cambia el estado de una dirección.
+
+####Respuesta
 ```json
 {
     "href": "https://api.bsale.cl/v1/clients/55/addresses/6.json",
