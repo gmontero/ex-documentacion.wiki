@@ -259,6 +259,35 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   "email": "a.villanueva@gmail.cl"
 }
 ```
+## POST un contacto de un cliente
+
+* `POST /v1/clients/55/contacts.json`
+
+Se debe enviar un Json con la siguiente estructura.
+```json
+{
+  "firstName": "Juan",
+  "lastName": "Matamala",
+  "phone": "966542311",
+  "email": "jmatamala@gmail.com"
+}
+```
+####Respuesta
+
+```json
+{
+    "href": "https://api.bsale.cl/v1/clients/55/contacts/1.json",
+    "id": 1,
+    "firstName": "Juan",
+    "lastName": "Matamala",
+    "phone": "966542311",
+    "email": "jmatamala@gmail.com"
+}
+```
+## DELETE un conacto de un cliente
+
+* `DELETE /v1/clients/55/contacts/1.json` elimina el contacto respondiendo un estado HTTP 204
+
 ## GET lista de direcciones de un cliente
 
 * `GET /v1/clients/55/addresses.json`
