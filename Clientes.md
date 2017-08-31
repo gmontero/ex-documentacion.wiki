@@ -577,7 +577,7 @@ También se pueden enviar atributos dinámicos al momento de crear el cliente
   "maxCredit": 100000,
   "hasCredit": 1,
   "accumulatePoints":1,
-  "lastName": "Muñoz,
+  "lastName": "Muñoz",
   "note": "Cliente premiun",
   "firstName": "Marcela",
   "company": "Particular",
