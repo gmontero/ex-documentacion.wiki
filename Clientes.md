@@ -565,6 +565,34 @@ Se debe enviar un Json con la siguiente estructura.
   "code": "2-7"
 }
 ```
+
+También se pueden enviar atributos dinámicos al momento de crear el cliente
+```json
+{
+  "facebook": "",
+  "municipality": "Las Condes",
+  "phone": "66287196",
+  "activity": "Venta de ropa",
+  "city": "Santiago",
+  "maxCredit": 100000,
+  "hasCredit": 1,
+  "accumulatePoints":1,
+  "lastName": "Muñoz
+  "note": "Cliente premiun",
+  "firstName": "Marcela",
+  "company": "Particular",
+  "address": "Los trigales 372",
+  "email": "mmunoz@.email.cl",
+  "twitter": "",
+  "code": "2-7",
+  "dynamicAttributes": [
+    {
+      "description": "21/03/1983",
+      "dynamicAttributeId": 24
+    }
+  ]
+}
+```
 ####Respuesta
 ```json
 {
