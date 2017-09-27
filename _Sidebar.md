@@ -79,6 +79,7 @@
   * [[Estructura JSON|Documentos-de-terceros#wiki-estructura-json]]
   * [[GET lista de documentos|Documentos-de-terceros#wiki-get-lista-de-documentos-de-terceros]]
   * [[GET único documento|Documentos-de-terceros#wiki-get-un-documento-de-tercero]]
+  * [[GET cantidad de documentos de terceros|Documentos-de-terceros#wiki-get-cantidad-de-documentos-de-terceros]]
 * [[Formas de pago]]
   * [[Estructura JSON|Formas-de-pago#wiki-estructura-json]]
   * [[GET lista de formas de pago|Formas-de-pago#wiki-get-lista-de-formas-de-pago]]

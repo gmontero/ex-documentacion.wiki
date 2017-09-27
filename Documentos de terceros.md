@@ -253,3 +253,14 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   "docsCount": 0
 }
 ```
+
+## GET cantidad de documentos de terceros
+
+* `GET /v1/third_party_documents/count.json` retornara la cantidad de documentos de terceros
+
+####Respuesta
+```json
+{
+  "count": 135
+}
+```
