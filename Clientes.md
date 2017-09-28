@@ -284,7 +284,7 @@ Se debe enviar un Json con la siguiente estructura.
     "email": "jmatamala@gmail.com"
 }
 ```
-## DELETE un conacto de un cliente
+## DELETE un contacto de un cliente
 
 * `DELETE /v1/clients/55/contacts/1.json` elimina el contacto respondiendo un estado HTTP 204
 
