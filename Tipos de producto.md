@@ -214,6 +214,22 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   ]
 }
 ```
+
+## GET atributos de un tipo de producto específico
+
+* `GET /v1/product_types/156/attributes/93.json`
+```json
+{
+    "href": "https://api.bsale.cl/v1/product_types/156/attributes/93.json",
+    "id": 93,
+    "name": "atributito",
+    "isMandatory": 0,
+    "generateVariantName": 0,
+    "hasOptions": 0,
+    "options": "",
+    "state": 0
+}
+```
 ## POST un tipo de producto
 
 * `POST /v1/product_types.json`

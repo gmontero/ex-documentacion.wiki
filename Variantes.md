@@ -278,6 +278,21 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   ]
 }
 ```
+## GET valores de atributos especifico de una variante
+
+* `GET /v1/variants/576/attribute_values/2.json`
+```json
+{
+  "href": "https://api.bsale.cl/v1/variants/531/attribute_values/2.json",
+  "id": 2,
+  "description": "SI",
+  "attribute": {
+      "href": "https://localhost:9292/v1/product_types/8/attributes/12.json",
+      "id": "12"
+  }
+}
+```
+
 ## GET costo de una variante
 
 * `GET /v1/variants/2375/costs.json`

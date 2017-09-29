@@ -211,6 +211,8 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   "variantCost": 3200.0
 }
 ```
+
+
 ## POST una devolución
 
 * `POST /v1/returns.json`

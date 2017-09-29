@@ -195,6 +195,124 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   "count": 4
 }
 ```
+## GET atributos dinamicos de la forma de pago
+
+* `GET /v1/payment_types/5/dynamic_attributes.json` retornara los atributos dinamicos de la forma de pago y los detalles de esta si tiene
+```json
+{
+    "href": "https://api.bsale.cl/v1/dynamic_attributes.json",
+    "count": 6,
+    "limit": 25,
+    "offset": 0,
+    "items": [
+        {
+            "href": "https://api.bsale.cl/v1/dynamic_attributes/2.json",
+            "id": 2,
+            "name": "Banco",
+            "tip": "",
+            "type": 4,
+            "isMandatory": 1,
+            "state": 0,
+            "payment_type": {
+                "href": "https://api.bsale.cl/v1/payment_types/5.json",
+                "id": "5"
+            }
+        },
+        {
+            "href": "https://api.bsale.cl/v1/dynamic_attributes/3.json",
+            "id": 3,
+            "name": "Número",
+            "tip": "",
+            "type": 4,
+            "isMandatory": 1,
+            "state": 0,
+            "payment_type": {
+                "href": "https://api.bsale.cl/v1/payment_types/5.json",
+                "id": "5"
+            }
+        },
+        {
+            "href": "https://api.bsale.cl/v1/dynamic_attributes/19.json",
+            "id": 19,
+            "name": "Nº Autoriza DICOM",
+            "tip": "",
+            "type": 3,
+            "isMandatory": 1,
+            "state": 1,
+            "payment_type": {
+                "href": "https://api.bsale.cl/v1/payment_types/5.json",
+                "id": "5"
+            }
+        },
+        {
+            "href": "https://api.bsale.cl/v1/dynamic_attributes/94.json",
+            "id": 94,
+            "name": "Opcion",
+            "tip": "",
+            "type": 7,
+            "isMandatory": 0,
+            "state": 0,
+            "payment_type": {
+                "href": "https://api.bsale.cl/v1/payment_types/5.json",
+                "id": "5"
+            },
+            "details": {
+                "href": "https://api.bsale.cl/v1/dynamic_attributes/94/details.json",
+                "count": 3,
+                "limit": 25,
+                "offset": 0,
+                "items": [
+                    {
+                        "href": "https://api.bsale.cl/v1/dynamic_attributes/94/details/60.json",
+                        "id": 60,
+                        "name": "A",
+                        "state": 0
+                    },
+                    {
+                        "href": "https://api.bsale.cl/v1/dynamic_attributes/94/details/61.json",
+                        "id": 61,
+                        "name": "B",
+                        "state": 0
+                    },
+                    {
+                        "href": "https://api.bsale.cl/v1/dynamic_attributes/94/details/62.json",
+                        "id": 62,
+                        "name": "C",
+                        "state": 0
+                    }
+                ]
+            }
+        },
+        {
+            "href": "https://api.bsale.cl/v1/dynamic_attributes/18.json",
+            "id": 18,
+            "name": "Titular",
+            "tip": "",
+            "type": 4,
+            "isMandatory": 1,
+            "state": 0,
+            "payment_type": {
+                "href": "https://api.bsale.cl/v1/payment_types/5.json",
+                "id": "5"
+            }
+        },
+        {
+            "href": "https://api.bsale.cl/v1/dynamic_attributes/17.json",
+            "id": 17,
+            "name": "Vencimiento",
+            "tip": "",
+            "type": 1,
+            "isMandatory": 1,
+            "state": 1,
+            "payment_type": {
+                "href": "https://api.bsale.cl/v1/payment_types/5.json",
+                "id": "5"
+            }
+        }
+    ]
+}
+```
+
 ## POST una forma de pago
 
 * `POST /v1/payment_types.json`

@@ -140,7 +140,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 ```
 ## Obtener detalles de un atributo dinámico
 
-* `GET /v1/price_lists/3/details.json`
+* `GET /v1/dynamic_attributes/8/details.json`
 ```json
 {
   "href": "https://api.bsale.cl/v1/dynamic_attributes/8/details.json",

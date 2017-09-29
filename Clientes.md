@@ -339,7 +339,7 @@ Se debe enviar un Json con la siguiente estructura.
 * `GET /v1/clients/55/addresses/8.json`
 ```json
 {
-  "href": "https//api.bsale.cl/v1/clients/55/addresses/8.json",
+  "href": "https://api.bsale.cl/v1/clients/55/addresses/8.json",
   "id": 8,
   "addressName": "SUC 1",
   "address": "SOTERO SANZ 100",
@@ -643,7 +643,7 @@ Se debe enviar un Json con la siguiente estructura.
   "company": "Particular",
   "address": "Los trigales 372",
   "email": "mmunoz@.email.cl",
-  "twitter": ""
+  "twitter": "",
   "accumulatePoints":1,
 }
 ```

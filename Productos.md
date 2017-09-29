@@ -300,6 +300,20 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   ]
 }
 ```
+## GET impuesto específico de un producto
+
+* `GET /v1/products/150/product_taxes/159.json`
+```json
+{
+  "href": "https://api.bsale.cl/v1/products/150/product_taxes/159.json",
+    "id": "159",
+    "tax": {
+        "href": "https://api.bsale.cl/v1/taxes/1.json",
+        "id": "1"
+    }
+}
+```
+
 
 ## GET cantidad de productos
 
@@ -354,7 +368,7 @@ Se debe enviar un Json con la siguiente esctructura.
 ```json
 {
   "id":"97",
-  "name": "Calcetines de Mujer", 
+  "name": "Calcetines de Mujer",
 }
 ```
 ####Respuesta

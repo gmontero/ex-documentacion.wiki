@@ -38,7 +38,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 ####Respuesta
 ```json
 {
-  "href": "https://ap.bsale.cl/v1/dte_codes.json",
+  "href": "https://api.bsale.cl/v1/dte_codes.json",
   "count": 38,
   "limit": 25,
   "offset": 0,
