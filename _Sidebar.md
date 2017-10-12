@@ -73,7 +73,7 @@
   * [[GET impuesto único|Documentos#wiki-get-un-impuesto-de-un-documento]]
   * [[GET vendedores|Documentos#wiki-get-vendedores-de-un-documento]]
   * [[GET cantidad de documentos|Documentos#wiki-get-cantidad-de-documentos]]
-  * [[GET atributos dinamicos de un documento|Documentos#wiki-get-atributos-dinamicos-de-un-documento]]
+  * [[GET atributos dinámicos de un documento|Documentos#wiki-get-atributos-dinamicos-de-un-documento]]
   * [[POST un documento|Documentos#wiki-post-un-documento]]
   * [[PUT estado SII|Documentos#wiki-put-estado-del-sii]]
   * [[DELETE un documento|Documentos#wiki-delete-un-documento]]
