@@ -683,7 +683,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   ]
 }
 ```
-## GET atributos dinámicos de un documento
+## GET atributos dinamicos de un documento
 
 * `GET /v1/documents/9682/attributes.json`
 
