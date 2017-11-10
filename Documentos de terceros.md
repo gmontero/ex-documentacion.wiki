@@ -30,6 +30,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   "ivaAmountWithheld": 0.0,
   "addBook": 1,
   "urlPdf": null,
+  "urlXml": null,
   "fixedAssetAmount": 0.0,
   "liquidationCode": null,
   "commissionTotalNetAmount": 0,
@@ -64,7 +65,8 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - **canceled**, indica si el documento esta anulado No(0) Si(1) (Boolean).
 - **ivaAmountWithheld**, monto de iva retenido (Float).
 - **addBook**, indica si el documento fue agregado al libro No(0) Si(1) (Boolean).
-- **urlPdf**, url pdf del documento (String).
+- **urlPdf**, url Pdf del documento (String).
+- **urlXml**, url Xml del Documento (String).
 - **fixedAssetAmount**, monto del activo fijo (Float).
 - **liquidationCode**, rut de liquidación (String).
 - **commissionTotalNetAmount**, monto total neto de la comisión (Float).
@@ -131,6 +133,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
       "ivaAmountWithheld": 0.0,
       "addBook": 1,
       "urlPdf": null,
+      "urlXml": null,
       "fixedAssetAmount": 0.0,
       "liquidationCode": null,
       "commissionTotalNetAmount": 0,
@@ -166,6 +169,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
       "ivaAmountWithheld": 0.0,
       "addBook": 1,
       "urlPdf": null,
+      "urlXml": null,
       "fixedAssetAmount": 0.0,
       "liquidationCode": null,
       "commissionTotalNetAmount": 0,
@@ -201,6 +205,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
       "ivaAmountWithheld": 0.0,
       "addBook": 1,
       "urlPdf": null,
+      "urlXml": null,
       "fixedAssetAmount": 0.0,
       "liquidationCode": null,
       "commissionTotalNetAmount": 0,
@@ -245,6 +250,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   "ivaAmountWithheld": 0.0,
   "addBook": 1,
   "urlPdf": null,
+  "urlXml": null,
   "fixedAssetAmount": 0.0,
   "liquidationCode": null,
   "commissionTotalNetAmount": 0,
