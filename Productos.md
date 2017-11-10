@@ -335,7 +335,8 @@ Se debe enviar un Json con la siguiente estructura.
   "allowDecimal": 0,
   "ledgerAccount": "Calcetas",
   "costCenter": "23",
-  "stockControl": 1  
+  "stockControl": 1,
+  "productTypeId": 1
 }
 ```
 ####Respuesta
@@ -393,6 +394,7 @@ Se debe enviar un Json con la siguiente esctructura.
   "allowDecimal": 0
 }
 ```
+
 ## DELETE un producto virtualmente
 
 * `DELETE /v1/products/97.json` cambia el estado del producto.

@@ -683,6 +683,39 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   ]
 }
 ```
+## GET atributos dinamicos de un documento
+
+* `GET /v1/documents/9682/attributes.json`
+
+#### Respuesta
+```json
+{
+    "href": "https://api.bsale.cl/v1/documents/9682/attributes.json",
+    "count": 3,
+    "limit": 25,
+    "offset": 0,
+    "items": [
+        {
+            "href": "https://api.bsale.cl/v1/dynamic_attributes/70.json",
+            "id": 70,
+            "name": "DETALLE DE PAGO",
+            "value": ""
+        },
+        {
+            "href": "https://api.bsale.cl/v1/dynamic_attributes/90.json",
+            "id": 90,
+            "name": "Tipo Descuento",
+            "value": ""
+        },
+        {
+            "href": "https://api.bsale.cl/v1/dynamic_attributes/92.json",
+            "id": 92,
+            "name": "SubTotal Venta",
+            "value": ""
+        }
+    ]
+}
+```
 ## GET cantidad de documentos
 
 * `GET /v1/documents/count.json`
