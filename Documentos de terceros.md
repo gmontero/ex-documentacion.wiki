@@ -66,7 +66,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - **ivaAmountWithheld**, monto de iva retenido (Float).
 - **addBook**, indica si el documento fue agregado al libro No(0) Si(1) (Boolean).
 - **urlPdf**, url pdf del documento (String).
-- **urlXml**, url Xml del documento (String).
+- **urlXml**, url XML del documento (String).
 - **fixedAssetAmount**, monto del activo fijo (Float).
 - **liquidationCode**, rut de liquidación (String).
 - **commissionTotalNetAmount**, monto total neto de la comisión (Float).
