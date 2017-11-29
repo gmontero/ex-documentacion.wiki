@@ -204,7 +204,11 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
       "id": 31,
       "quantity": 1.0,
       "variantStock": 28.0,
-      "variantCost": 0.0
+      "variantCost": 0.0,
+      "variant": {
+        "href": "https://api.bsale.cl/v1/variants/8.json",
+        "id": "8"
+      }
     }
   ]
 }
@@ -218,7 +222,11 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   "id": 31,
   "quantity": 1.0,
   "variantStock": 28.0,
-  "variantCost": 0.0
+  "variantCost": 0.0,
+  "variant": {
+    "href": "https://api.bsale.cl/v1/variants/8.json",
+    "id": "8"
+  }
 }
 ```
 ## POST un despacho

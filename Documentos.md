@@ -789,7 +789,12 @@ Si se necesita generar una factura de compra, puedes enviar el porcentaje de imp
   "percentageTaxWithheld": 35
 }
 ```
-
+Es posible que puedas asociar un vendedor diferente asociado al documento, para eso debes enviar el atributo sellerId, con el id vendedor en Bsale.
+```json
+{
+  "sellerId": 5
+}
+```
 #### Cliente del documento (opcional)
 En algunos documentos no es necesario agregar el cliente como en el caso de la boleta, sin embargo, para la factura es obligatorio.
 ```json
