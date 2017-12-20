@@ -795,6 +795,11 @@ Es posible que puedas asociar un vendedor diferente al que hace la petición par
   "sellerId": 5
 }
 ```
+Si vas a entregar inmediatamente tus productos puedes enviar el atributos dispatch en 1 el cual despacha y rebaja el stock de los productos, esto funcionara siempre y cuando el producto tenga stock en la sucursal indicada.
+```json
+{
+  "dispatch": 1
+}
 #### Cliente del documento (opcional)
 En algunos documentos no es necesario agregar el cliente como en el caso de la boleta, sin embargo, para la factura es obligatorio.
 ```json
