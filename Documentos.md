@@ -800,6 +800,7 @@ Si vas a entregar inmediatamente tus productos puedes enviar el atributos dispat
 {
   "dispatch": 1
 }
+```
 #### Cliente del documento (opcional)
 En algunos documentos no es necesario agregar el cliente como en el caso de la boleta, sin embargo, para la factura es obligatorio.
 ```json
