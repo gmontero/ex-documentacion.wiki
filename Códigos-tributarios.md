@@ -18,7 +18,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 ## GET lista de códigos tributarios
 
-* `GET /v1/coins.json` retornara todas los codigos tributarios.
+* `GET /v1/dte_codes.json` retornara todas los codigos tributarios.
 
 ####Parametros
 
