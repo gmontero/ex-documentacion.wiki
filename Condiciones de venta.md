@@ -12,7 +12,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 }
 ```
 - **href**, url del cliente (String).
-- **id**, identificador único del código tributario (Integer).
+- **id**, identificador único (Integer).
 - **name**, nombre de la condición (String).
 - **timeCondition**, tiempo de la condición (Integer).
 - **timeUnity**, unidad de tiempo de la condicion (Integer).

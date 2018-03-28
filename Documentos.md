@@ -937,7 +937,8 @@ Se pueden especificar los pagos asociados al documento, se requiere un nodo simi
     {
       "paymentTypeId": 1,
       "amount": 70000,
-      "recordDate": 1407715200
+      "recordDate": 1407715200,
+      "salesConditionId": 2
     }
   ],
 }
@@ -947,6 +948,7 @@ de lo contrario Bsale detectara la [forma de pago] por defecto y asignara el mon
 - **paymentTypeId**, Id de la [forma de pago] utilizada en el pago del documento (Integer).
 - **amount**, monto del pago del documento (Integer).
 - **recordDate**, Fecha en la cual se realizo el pago del documento, se envía en formato GMT (Integer).
+- **salesConditionId**, Id de la condición de pago que se asocia con la forma de pago.
 
 [forma de pago]:https://github.com/gmontero/API-Bsale/wiki/Formas-de-pago
 
