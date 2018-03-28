@@ -208,6 +208,38 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 }
 ```
 
+## GET caf actual de un tipo de documento
+
+* `GET /v1/document_types/caf.json`
+
+####Parametros
+
+- *codesii*, filtra por el código tributario del tipo de documento (String).
+- *documenttypeid*, filtra por el identificador del tipo de documento (Integer).
+
+####Ejemplos
+
+* `GET /v1/document_types/caf.json?codesii=33`
+* `GET /v1/document_types/caf.json?documenttypeid=1`
+
+####Respuesta
+```json
+{
+    "startDate": 1498694400,
+    "expirationDate": 1546041600,
+    "startNumber": 1,
+    "lastNumber": 5000,
+    "lastNumberUsed": 4409,
+    "numbersAvailable": 591
+}
+```
+- **startDate**, fecha en que inicia el caf (integer).
+- **expirationDate**, fecha en que vence el caf (integer).
+- **startNumber**, folio inicial del caf (integer).
+- **lastNumber**, folio final del caf (integer).
+- **lastNumberUsed**, ultimo folio utilizado para el tipo de documento (integer).
+- **numbersAvailable**, folios disponibles para el tipo de documento (Integer).
+
 ## GET folios disponibles de un tipo de documento
 
 * `GET /v1/document_types/number_availables.json`
