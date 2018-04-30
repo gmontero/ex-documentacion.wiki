@@ -1,6 +1,6 @@
 ## Seguridad
 
-Para autenticar una petición se utiliza un **token de acceso**, el cual deberá acompañar cada llamada en la cabecera de la petición. Dado que que la API se encuentra en estado "Beta", el token deberá ser solicitado al equipo de Bsale (support@imaginex.cl).
+Para autenticar una petición se utiliza un **token de acceso**, el cual deberá acompañar cada llamada en la cabecera de la petición. Dado que la API se encuentra en estado "Beta", el token deberá ser solicitado al equipo de Bsale (support@imaginex.cl).
 
 Es importante notar que este **token** es único para cada empresa/usuario.
 
