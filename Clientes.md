@@ -460,7 +460,13 @@ Se debe enviar un Json con la siguiente estructura.
 ```
 ## GET cantidad de clientes
 
-* `GET /v1/clients/count.json`
+* `GET /v1/clients/count.json` 
+
+####Parametros
+
+- *state*, permite filtrar por estado, activos (0) inactivos (1).
+
+####Respuesta
 ```json
 {
   "count": 66

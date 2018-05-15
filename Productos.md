@@ -32,7 +32,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - **classification**, indica la clase del producto 0 es producto, 1 es servicio y 3 si es un pack o promocion(Integer).
 - **ledgerAccount**, cuenta contable del producto (String).
 - **costCenter**, centro de costo del producto (String).
-- *allowDecimal*, indica si el producto permite trabajar con decimales No(0) o Si (1) (Boolean).
+- **allowDecimal**, indica si el producto permite trabajar con decimales No(0) o Si (1) (Boolean).
 - **stockControl**, indica si el producto controlara stock No(0) o Si (1) (Boolean).
 - **printDetailPack**, indica si se muestra el detalle del pack No(0) o Si (1) (Boolean).
 - **state**, estado del producto activo(0) o inactivo (1) (Boolean).
@@ -318,6 +318,12 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 ## GET cantidad de productos
 
 * `GET /v1/products/count.json`
+
+####Parametros
+
+- *state*, permite filtrar por estado, activos (0) inactivos (1).
+
+####Respuesta
 ```json
 {
   "count": 53

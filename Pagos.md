@@ -36,7 +36,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - **checkDate**, fecha del cheque (Integer).
 - **checkNumber**, numero del cheque (Integer).
 - **checkAmount**, monto del cheque (Float).
-- *state*, boolean (0 o 1) indica si el pago esta activos(0) inactivos(1).
+- **state**, boolean (0 o 1) indica si el pago esta activos(0) inactivos(1).
 - **payment_type**, nodo que indica la forma de pago en la cual se realizo el pago.
 - **document**, nodo que indica a que documento se le realizo el pago.
 - **office**, nodo que indica la sucursal donde se realizo el pago.
@@ -387,6 +387,12 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 ## GET cantidad de pagos
 
 * `GET /v1/payments/count.json`
+
+####Parametros
+
+- *state*, permite filtrar por estado, activos (0) inactivos (1).
+
+####Respuesta
 ```json
 {
   "count": 1926

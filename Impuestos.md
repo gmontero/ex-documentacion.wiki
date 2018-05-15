@@ -94,6 +94,12 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 ## GET cantidad de impuestos
 
 * `GET /v1/taxes/count.json`
+
+####Parametros
+
+- *state*, permite filtrar por estado, activos (0) inactivos (1).
+
+####Respuesta
 ```json
 {
   "count": 3
