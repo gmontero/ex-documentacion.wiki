@@ -855,6 +855,12 @@ Si el cliente es extranjero se debe enviar el atributo **isForeigner** en 1, por
   },
 }
 ```
+Si necesitas que Bsale envie el documento al correo del cliente puedes agregar a la raiz de tu JSON:
+```json
+{
+  "sendEmail": 1
+}
+```
 #### Detalles del documento
 En el caso de manejar tu stock con Bsale, el detalle tendría una estructura similar a:
 ```json
