@@ -343,6 +343,46 @@ Se debe enviar un Json con la siguiente estructura.
   "internalDispatchId": 0
 }
 ```
+## PUT una recepción de stock
+
+* `PUT /v1/stocks/receptions/831.json`
+
+Se debe enviar un Json con la siguiente estructura.
+```json
+{
+  "document": "Guía",
+  "officeId": 2,
+  "documentNumber": "123",
+  "note": "Prueba api",
+  "details": [
+    {
+      "quantity": 27,
+      "variantId": 629,
+      "cost": 2970
+    }
+  ]
+```
+####Respuesta
+```json
+{
+  "admissionDate": 1407297600,
+  "imagestionCcDescription": null,
+  "href": "https://api.bsale.cl/v1/stocks/receptions/831.json",
+  "id": 831,
+  "details": {
+    "href": "https://api.bsale.cl/v1/stocks/receptions/831/details.json"
+  },
+  "document": "Guía",
+  "documentNumber": 123,
+  "office": {
+    "href": "https://api.bsale.cl/v1/offices/1.json",
+    "id": "1"
+  },
+  "imagestionCctId": 0,
+  "note": "prueba api",
+  "internalDispatchId": 0
+}
+```
 ## GET consumos de stock
 
 * `GET /v1/stocks/consumptions.json` retornara todos las recepciones.
