@@ -817,7 +817,8 @@ En algunos documentos no es necesario agregar el cliente como en el caso de la b
     "company": "Imaginex",
     "municipality": "comuna",
     "activity": "giro",
-    "address": "direccion"
+    "address": "direccion",
+    "email": "someemail@imaginex.cl"
   },
 }
 ```
@@ -827,6 +828,7 @@ En algunos documentos no es necesario agregar el cliente como en el caso de la b
 - **municipality**, Comuna del cliente (String).
 - **activity**, Giro del cliente (String).
 - **address**, Dirección del cliente (String).
+- **email**, indica el correo electronico del cliente (String).
 
 Opcionalmente puedes utilizar el parámetro **clientId** si el cliente ya esta creado en Bsale y conoces su identificador.
 ```json
@@ -851,6 +853,7 @@ Si el cliente es extranjero se debe enviar el atributo **isForeigner** en 1, por
     "municipality": "comuna",
     "activity": "giro",
     "address": "direccion",
+    "email": "someemail@imaginex.cl",
     "isForeigner": 1
   },
 }
