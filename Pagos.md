@@ -53,12 +53,14 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - *fields*, solo devolver atributos específicos de un recurso
 - *expand*, permite expandir instancias y colecciones.
 - *recorddate*, Permite filtrar por fecha del pago.
+- *documentid*, Permite filtrar por el id del documento.
 - *state*, boolean (0 o 1) indica si los pagos están activos(0) inactivos(1).
 
 ####Ejemplos
 
 * `GET /v1/payments.json?limit=10&offset=0`
 * `GET /v1/payments.json?recorddate=1393642800,`
+* `GET /v1/payments.json?documentid=856,`
 * `GET /v1/payments.json?expand=[office,payment_type]`
 
 ####Respuesta
