@@ -858,7 +858,7 @@ Si el cliente es extranjero se debe enviar el atributo **isForeigner** en 1, por
   },
 }
 ```
-Si necesitas que Bsale envie el documento al correo del cliente puedes agregar a la raiz de tu JSON:
+Si necesitas que Bsale envie el documento al correo del cliente puedes agregar a la raiz de tu JSON, es decir, fuera del nodo client:
 ```json
 {
   "sendEmail": 1
