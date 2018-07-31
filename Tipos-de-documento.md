@@ -222,6 +222,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 - *codesii*, filtra por el código tributario del tipo de documento (String).
 - *documenttypeid*, filtra por el identificador del tipo de documento (Integer).
+- *nextnumber*, filtra por el próximo folio que se desea utilizar (integer).
 
 ####Ejemplos
 
@@ -231,20 +232,22 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 ####Respuesta
 ```json
 {
-    "startDate": 1498694400,
-    "expirationDate": 1546041600,
-    "startNumber": 1,
-    "lastNumber": 5000,
-    "lastNumberUsed": 4409,
-    "numbersAvailable": 591
+  "startDate": 1522292400,
+  "expirationDate": 1546225200,
+  "startNumber": 5,
+  "endNumber": 5,
+  "lastNumberUsed": 0,
+  "numbersAvailable": 2,
+  "expired": false
 }
 ```
 - **startDate**, fecha en que inicia el caf (integer).
 - **expirationDate**, fecha en que vence el caf (integer).
 - **startNumber**, folio inicial del caf (integer).
-- **lastNumber**, folio final del caf (integer).
+- **endNumber**, folio final del caf (integer).
 - **lastNumberUsed**, ultimo folio utilizado para el tipo de documento (integer).
 - **numbersAvailable**, folios disponibles para el tipo de documento (Integer).
+- **expired**, indica si el caf esta expirado (Boolean)
 
 ## GET folios disponibles de un tipo de documento
 
