@@ -228,6 +228,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `GET /v1/document_types/caf.json?codesii=33`
 * `GET /v1/document_types/caf.json?documenttypeid=1`
+* `GET /v1/document_types/caf.json?codesii=33&nextnumber=51`
 
 ####Respuesta
 ```json
