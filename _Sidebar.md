@@ -72,6 +72,7 @@
   * [[GET impuestos|Documentos#wiki-get-impuestos-de-un-documento]]
   * [[GET impuesto único|Documentos#wiki-get-un-impuesto-de-un-documento]]
   * [[GET vendedores|Documentos#wiki-get-vendedores-de-un-documento]]
+  * [[GET costos de una venta|Documentos#wiki-get-costos-de-una-venta]]
   * [[GET atributos dinámicos de un documento|Documentos#wiki-get-atributos-dinamicos-de-un-documento]]
   * [[GET cantidad de documentos|Documentos#wiki-get-cantidad-de-documentos]]
   * [[POST un documento|Documentos#wiki-post-un-documento]]

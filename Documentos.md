@@ -683,6 +683,89 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   ]
 }
 ```
+## GET costos de una venta
+
+* `GET /v1/documents/costs.json`
+
+Entrega los costos asociados a una venta solo si los productos fueron despachados (entregados).
+
+####Parametros
+
+- *documentid*, filtra por el id del documento.
+- *number*, filtra documentos por el folio.
+- *codesii*, filtra documentos por el código tributario.
+
+####Ejemplos
+
+* `GET /v1/documents/costs.json?documentid=145071`
+* `GET /v1/documents/costs.json?codesii=33&number=320`
+
+```json
+{
+  "href": "https://api.bsale.cl/v1/documents/145071.json",
+  "id": 145071,
+  "name": "FACTURA ELECTRONICA",
+  "number": 320,
+  "totalCost": 37949.0,
+  "cost_detail": [
+    {
+      "variant": {
+        "href": "https://api.bsale.cl/v1/variants/6884.json",
+        "id": 6884,
+        "description": "Morado",
+        "code": "DD1009M"
+      },
+      "shipping_detail": {
+        "href": "https://api.bsale.cl/v1/shippings/121576/details/290425.json",
+        "id": 290425,
+        "quantity": 1.0,
+        "variantStock": 0.0,
+        "variantCost": 25611.0,
+        "variantTotalCost": 25611.0
+      }
+    },
+    {
+      "variant": {
+        "href": "https://api.bsale.cl/v1/variants/11272.json",
+        "id": 11272,
+        "description": "Morado",
+        "code": "CE3703"
+      },
+      "shipping_detail": {
+        "href": "https://api.bsale.cl/v1/shippings/121576/details/290426.json",
+        "id": 290426,
+        "quantity": 1.0,
+        "variantStock": 0.0,
+        "variantCost": 4948.0,
+        "variantTotalCost": 4948.0
+      }
+    },
+    {
+      "variant": {
+        "href": "https://api.bsale.cl/v1/variants/6949.json",
+        "id": 6949,
+        "description": "Rojo",
+        "code": "HB1026"
+      },
+      "shipping_detail": {
+        "href": "https://api.bsale.cl/v1/shippings/121576/details/290427.json",
+        "id": 290427,
+        "quantity": 2.0,
+        "variantStock": 15.0,
+        "variantCost": 3695.0,
+        "variantTotalCost": 7390.0
+      }
+    }
+  ]
+}
+```
+- **href**, url del documento (String).
+- **id**, identificador único del documento (Integer).
+- **name**, Nombre del documento (String.)
+- **number**, folio del documento (Integer).
+- **totalCost**, costo total del documento (Float).
+- **cost_detail**, nodo que indica el costo de cada variante (variant) y salida de stock (shipping_detail).
+
 ## GET atributos dinamicos de un documento
 
 * `GET /v1/documents/9682/attributes.json`
