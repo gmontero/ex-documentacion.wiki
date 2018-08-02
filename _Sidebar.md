@@ -106,6 +106,7 @@
   * [[Estructura JSON|Monedas#wiki-estructura-json]]
   * [[GET lista de monedas|Monedas#wiki-get-lista-de-monedas]]
   * [[GET única moneda|Monedas#wiki-get-una-moneda]]
+  * [[GET tipo cambio moneda|Monedas#wiki-get-tipo-cambio-moneda]]
   * [[GET cantidad de monedas|Monedas#wiki-get-cantidad-de-monedas]]
 * [[Pagos]]
   * [[Estructura JSON|Pagos#wiki-estructura-json]]

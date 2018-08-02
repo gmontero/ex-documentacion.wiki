@@ -87,6 +87,18 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   "totalRound": 0
 }
 ```
+## GET tipo cambio moneda
+
+* `GET /v1/coins/2/exchange_rate/1533223010.json` retornara el tipo de cambio de una moneda para una específica.
+
+Donde 2 es el id de la moneda y 1533223010 es la fecha en unix time (02/08/2018).
+
+####Respuesta
+```json
+{
+  "exchangeRate": 27204.23
+}
+```
 ## GET cantidad de monedas
 
 * `GET /v1/coins/count.json`
