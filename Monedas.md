@@ -30,12 +30,14 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - *expand*, permite expandir instancias y colecciones.
 - *name*, Permite filtrar por nombre de la moneda.
 - *symbol*, filtra por símbolo de la moneda.
-- *state*, boolean (0 o 1) indica si las monedas están activas(0) inactivas(1).
+- *state*, (0 o 1) indica si las monedas están activas(0) inactivas(1).
+- *default*, permite filtrar la moneda por defecto del sistema.
 
 ####Ejemplos
 
 * `GET /v1/coins.json?limit=10&offset=0`
 * `GET /v1/coins.json?fields=[name,symbol,state]`
+* `GET /v1/coins.json?default=true`
 
 ####Respuesta
 ```json
