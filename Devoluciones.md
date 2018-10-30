@@ -286,6 +286,21 @@ Para las notas de crédito es obligatorio especificar el cliente.
 - **unitValue**, Valor unitario neto del detalle (String).
 [detalle del documento]:https://github.com/gmontero/API-Bsale/wiki/Documentos#get-un-detalle-de-un-documento
 
+Opcionalmente si generas una nota de crédito que ajusta el precio del documento original, puedes cambiar la descripcion del del item con el atributo **commet**:
+
+```json
+{
+  "details": [
+    {
+      "documentDetailId": 21493,
+      "comment": "Nueva descripción del item",
+      "quantity": 1,
+      "unitValue": 0
+    }
+  ]
+}
+```
+
 #### Tres clases de la devolución
 - Si se desea crear una devolución para corregir información, se debe enviar el **editTexts** en 1 y el **priceAdjustment** en 0, ademas de enviar
 en el nodo **details** todos los detalles originales del documento (**quantity** = 0, **unitValue** = 0).
