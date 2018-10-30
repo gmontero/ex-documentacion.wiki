@@ -286,7 +286,7 @@ Para las notas de crédito es obligatorio especificar el cliente.
 - **unitValue**, Valor unitario neto del detalle (String).
 [detalle del documento]:https://github.com/gmontero/API-Bsale/wiki/Documentos#get-un-detalle-de-un-documento
 
-Opcionalmente si generas una nota de crédito que ajusta el precio del documento original, puedes cambiar la descripcion del del item con el atributo **commet**:
+Opcionalmente si generas una nota de crédito que ajusta el precio del documento original, puedes cambiar la descripcion del del item con el atributo **comment**:
 
 ```json
 {
