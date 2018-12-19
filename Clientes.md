@@ -472,6 +472,249 @@ Se debe enviar un Json con la siguiente estructura.
   "count": 66
 }
 ```
+## GET documentos de venta
+
+* `GET /v1/clients/purchases.json`
+
+####Parametros
+
+- *clientid*, Permite filtrar por id del cliente.
+- *code*, Permite filtrar por rut del cliente.
+
+####Ejemplos
+
+* `GET /v1/clients/unpaid_documents.json?code=7513098-8`
+* `GET /v1/clients/unpaid_documents.json?clientid=7`
+
+####Respuesta
+```json
+{
+    "href": "https://api.bsale.cl/v1/documents.json",
+    "count": 43,
+    "limit": 3,
+    "offset": 0,
+    "items": [
+        {
+            "href": "https://api.bsale.cl/v1/documents/1.json",
+            "id": 1,
+            "emissionDate": 1519084800,
+            "expirationDate": 1519084800,
+            "generationDate": 1519147082,
+            "number": 1,
+            "totalAmount": 12979,
+            "netAmount": 10907,
+            "taxAmount": 2072,
+            "exemptAmount": 0,
+            "exportTotalAmount": 0,
+            "exportNetAmount": 0,
+            "exportTaxAmount": 0,
+            "exportExemptAmount": 0,
+            "commissionRate": 0,
+            "commissionNetAmount": 0,
+            "commissionTaxAmount": 0,
+            "commissionTotalAmount": 0,
+            "percentageTaxWithheld": 0,
+            "purchaseTaxAmount": 0,
+            "purchaseTotalAmount": 0,
+            "address": "Cerro El Plomo 5855, Las Condes, Chile",
+            "municipality": "Las Condes",
+            "city": "Chile",
+            "urlTimbre": null,
+            "ted": null,
+            "urlPublicView": "http://app2.bsale.cl/view/18790/d132cb4d5f82?sfd=99",
+            "urlPdf": "http://app2.bsale.cl/view/18790/d132cb4d5f82.pdf?sfd=99",
+            "urlPublicViewOriginal": "http://app2.bsale.cl/view/18790/d132cb4d5f82",
+            "urlPdfOriginal": "http://app2.bsale.cl/view/18790/d132cb4d5f82.pdf",
+            "token": "d132cb4d5f82",
+            "state": 0,
+            "urlXml": "https://api.bsale.cl/v1/18790/files/d132cb4d5f82.xml",
+            "informedSii": 2,
+            "responseMsgSii": null,
+            "document_type": {
+                "href": "https://api.bsale.cl/v1/document_types/5.json",
+                "id": "5"
+            },
+            "client": {
+                "href": "https://api.bsale.cl/v1/clients/412.json",
+                "id": "412"
+            },
+            "office": {
+                "href": "https://api.bsale.cl/v1/offices/1.json",
+                "id": "1"
+            },
+            "user": {
+                "href": "https://api.bsale.cl/v1/users/5.json",
+                "id": "5"
+            },
+            "coin": {
+                "href": "https://api.bsale.cl/v1/coins/1.json",
+                "id": "1"
+            },
+            "references": {
+                "href": "https://api.bsale.cl/v1/documents/1/references.json"
+            },
+            "document_taxes": {
+                "href": "https://api.bsale.cl/v1/documents/1/document_taxes.json"
+            },
+            "details": {
+                "href": "https://api.bsale.cl/v1/documents/1/details.json"
+            },
+            "sellers": {
+                "href": "https://api.bsale.cl/v1/documents/1/sellers.json"
+            },
+            "attributes": {
+                "href": "https://api.bsale.cl/v1/documents/1/attributes.json"
+            }
+        },
+        {
+            "href": "https://api.bsale.cl/v1/documents/25.json",
+            "id": 25,
+            "emissionDate": 1519257600,
+            "expirationDate": 1519257600,
+            "generationDate": 1519309484,
+            "number": 1,
+            "totalAmount": 123456789,
+            "netAmount": 103745201,
+            "taxAmount": 19711588,
+            "exemptAmount": 0,
+            "exportTotalAmount": 0,
+            "exportNetAmount": 0,
+            "exportTaxAmount": 0,
+            "exportExemptAmount": 0,
+            "commissionRate": 0,
+            "commissionNetAmount": 0,
+            "commissionTaxAmount": 0,
+            "commissionTotalAmount": 0,
+            "percentageTaxWithheld": 0,
+            "purchaseTaxAmount": 0,
+            "purchaseTotalAmount": 0,
+            "address": "Cerro El Plomo 5855, Las Condes, Chile",
+            "municipality": "Las Condes",
+            "city": "Chile",
+            "urlTimbre": null,
+            "ted": null,
+            "urlPublicView": "http://app2.bsale.cl/view/18790/8a350bb0a82d?sfd=99",
+            "urlPdf": "http://app2.bsale.cl/view/18790/8a350bb0a82d.pdf?sfd=99",
+            "urlPublicViewOriginal": "http://app2.bsale.cl/view/18790/8a350bb0a82d",
+            "urlPdfOriginal": "http://app2.bsale.cl/view/18790/8a350bb0a82d.pdf",
+            "token": "8a350bb0a82d",
+            "state": 0,
+            "urlXml": "https://api.bsale.cl/v1/18790/files/8a350bb0a82d.xml",
+            "informedSii": 2,
+            "responseMsgSii": null,
+            "document_type": {
+                "href": "https://api.bsale.cl/v1/document_types/3.json",
+                "id": "3"
+            },
+            "client": {
+                "href": "https://api.bsale.cl/v1/clients/412.json",
+                "id": "412"
+            },
+            "office": {
+                "href": "https://api.bsale.cl/v1/offices/1.json",
+                "id": "1"
+            },
+            "user": {
+                "href": "https://api.bsale.cl/v1/users/3.json",
+                "id": "3"
+            },
+            "coin": {
+                "href": "https://api.bsale.cl/v1/coins/1.json",
+                "id": "1"
+            },
+            "references": {
+                "href": "https://api.bsale.cl/v1/documents/25/references.json"
+            },
+            "document_taxes": {
+                "href": "https://api.bsale.cl/v1/documents/25/document_taxes.json"
+            },
+            "details": {
+                "href": "https://api.bsale.cl/v1/documents/25/details.json"
+            },
+            "sellers": {
+                "href": "https://api.bsale.cl/v1/documents/25/sellers.json"
+            },
+            "attributes": {
+                "href": "https://api.bsale.cl/v1/documents/25/attributes.json"
+            }
+        },
+        {
+            "href": "https://api.bsale.cl/v1/documents/2.json",
+            "id": 2,
+            "emissionDate": 1519084800,
+            "expirationDate": 1519084800,
+            "generationDate": 1519147134,
+            "number": 2,
+            "totalAmount": 3570,
+            "netAmount": 3000,
+            "taxAmount": 570,
+            "exemptAmount": 0,
+            "exportTotalAmount": 0,
+            "exportNetAmount": 0,
+            "exportTaxAmount": 0,
+            "exportExemptAmount": 0,
+            "commissionRate": 0,
+            "commissionNetAmount": 0,
+            "commissionTaxAmount": 0,
+            "commissionTotalAmount": 0,
+            "percentageTaxWithheld": 0,
+            "purchaseTaxAmount": 0,
+            "purchaseTotalAmount": 0,
+            "address": "Cerro El Plomo 5855, Las Condes, Chile",
+            "municipality": "Las Condes",
+            "city": "Chile",
+            "urlTimbre": null,
+            "ted": null,
+            "urlPublicView": "http://app2.bsale.cl/view/18790/960ca7eb7519?sfd=99",
+            "urlPdf": "http://app2.bsale.cl/view/18790/960ca7eb7519.pdf?sfd=99",
+            "urlPublicViewOriginal": "http://app2.bsale.cl/view/18790/960ca7eb7519",
+            "urlPdfOriginal": "http://app2.bsale.cl/view/18790/960ca7eb7519.pdf",
+            "token": "960ca7eb7519",
+            "state": 0,
+            "urlXml": "https://api.bsale.cl/v1/18790/files/960ca7eb7519.xml",
+            "informedSii": 2,
+            "responseMsgSii": null,
+            "document_type": {
+                "href": "https://api.bsale.cl/v1/document_types/5.json",
+                "id": "5"
+            },
+            "client": {
+                "href": "https://api.bsale.cl/v1/clients/412.json",
+                "id": "412"
+            },
+            "office": {
+                "href": "https://api.bsale.cl/v1/offices/1.json",
+                "id": "1"
+            },
+            "user": {
+                "href": "https://api.bsale.cl/v1/users/5.json",
+                "id": "5"
+            },
+            "coin": {
+                "href": "https://api.bsale.cl/v1/coins/1.json",
+                "id": "1"
+            },
+            "references": {
+                "href": "https://api.bsale.cl/v1/documents/2/references.json"
+            },
+            "document_taxes": {
+                "href": "https://api.bsale.cl/v1/documents/2/document_taxes.json"
+            },
+            "details": {
+                "href": "https://api.bsale.cl/v1/documents/2/details.json"
+            },
+            "sellers": {
+                "href": "https://api.bsale.cl/v1/documents/2/sellers.json"
+            },
+            "attributes": {
+                "href": "https://api.bsale.cl/v1/documents/2/attributes.json"
+            }
+        }
+    ],
+    "next": "https://api.bsale.cl/v1/documents.json?limit=3&offset=3"
+}
+```
+
 ## GET documentos pendientes de pago
 
 * `GET /v1/clients/unpaid_documents.json`

@@ -27,6 +27,7 @@
   * [[DELETE una dirección|Clientes#wiki-delete-una-dirección-de-un-cliente]]
   * [[GET atributos|Clientes#wiki-get-atributos-de-un-cliente]]
   * [[GET cantidad de clientes|Clientes#wiki-get-cantidad-de-clientes]]
+  * [[GET documentos de venta|Clientes#wiki-get-documentos-de-venta]]
   * [[GET documentos pendientes de pago|Clientes#wiki-get-documentos-pendientes-de-pago]]
   * [[POST un cliente|Clientes#wiki-post-un-cliente]]
   * [[PUT un cliente|Clientes#wiki-put-un-cliente]]
