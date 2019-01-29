@@ -56,7 +56,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `GET /v1/payments.json` retornara todos los pagos realizados.
 
-####Parametros
+#### Parametros
 
 - *limit*, limita la cantidad de items de una respuesta JSON, por defecto el limit es 25, el máximo permitido es 50.
 - *offset*, permite paginar los items de una respuesta JSON, por defecto el offset es 0.
@@ -68,7 +68,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - *codesii*, filtra documentos por el código tributario.
 - *state*, boolean (0 o 1) indica si los pagos están activos(0) inactivos(1).
 
-####Ejemplos
+#### Ejemplos
 
 * `GET /v1/payments.json?limit=10&offset=0`
 * `GET /v1/payments.json?recorddate=1393642800,`
@@ -76,7 +76,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 * `GET /v1/payments.json?codesii=33&number=10,`
 * `GET /v1/payments.json?expand=[office,payment_type]`
 
-####Respuesta
+#### Respuesta
 ```json
 {
   "href": "https://api.bsale.cl/v1/payments.json",
@@ -167,7 +167,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `GET /v1/payments/950.json` retornara un pago específico.
 
-####Respuesta
+#### Respuesta
 ```json
 {
   "href": "https://api.bsale.cl/v1/payments/950.json",
@@ -200,7 +200,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `GET /v1/payments/group_payment_types.json` retornara todos los pagos realizados.
 
-####Parametros
+#### Parametros
 
 - *limit*, limita la cantidad de items de una respuesta JSON, si no se envía el limit es 25.
 - *offset*, permite paginar los items de una respuesta JSON, si no se envía el offset es 0.
@@ -212,12 +212,12 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - *officeid*, filtra por sucursal.
 - *paymenttypeid*, filtra por forma de pago.
 
-####Ejemplos
+#### Ejemplos
 
 * `GET /v1/payments/group_payment_types.json?limit=10&offset=0`
 * `GET /v1/payments/group_payment_types.json?recorddate=1393642800,`
 
-####Respuesta
+#### Respuesta
 ```json
 [
   {
@@ -375,11 +375,11 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `GET /v1/payments/count.json`
 
-####Parametros
+#### Parametros
 
 - *state*, permite filtrar por estado, activos (0) inactivos (1).
 
-####Respuesta
+#### Respuesta
 ```json
 {
   "count": 1926
@@ -408,7 +408,7 @@ En el caso de necesitar agregar atributos adicionales al pago, se necesita agreg
   }
 ]
 ```
-####Respuesta
+#### Respuesta
 ```json
 {
   "href": "https://api.bsale.cl/v1/payments/4873.json",
