@@ -13,6 +13,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   "checkNumber": null,
   "checkAmount": null,
   "checkTaken": 0,
+  "isCreditPayment":0,
   "createdAt": 1503948833,
   "state": 0,
   "payment_type": {
@@ -26,6 +27,10 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   "user": {
     "href": "https://api.bsale.cl/v1/users/34.json",
     "id": "34"
+  },
+  "document": {
+    "href": "https://18.144.27.40:3030/v1/documents/195.json",
+    "id": "195"
   }
 }
 
@@ -38,10 +43,12 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - **checkNumber**, numero del cheque (Integer).
 - **checkAmount**, monto del cheque (Float).
 - **checkTaken**, indica si el cheque con que se realizo el pago fue cobrado (Boolean).
+- **isCreditPayment**, indica si el pago es realizado a un crédito adeudado (0 o 1).
 - **createdAt**, fecha de cuando fue creado el pago (Integer).
 - **state**, boolean (0 o 1) indica si el pago esta activos(0) inactivos(1).
 - **payment_type**, nodo que indica la forma de pago en la cual se realizo el pago.
 - **document**, nodo que indica a que documento se le realizo el pago.
+- **documents**, arreglo que indica a que documentos se realizó el pago de un crédito adeudado (solo cuando isCreditPayment = 1).
 - **office**, nodo que indica la sucursal donde se realizo el pago.
 - **user**, nodo que indica el usuario que realizo el pago.
 
@@ -77,86 +84,79 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   "limit": 3,
   "offset": 0,
   "items": [
-    {
-      "href": "https://api.bsale.cl/v1/payments/81920.json",
-      "id": 81920,
-      "recordDate": "",
-      "amount": 63027.0,
+      {
+      "href": "https://18.144.27.40:3030/v1/payments/79.json",
+      "id": 79,
+      "recordDate": 1548720000,
+      "amount": 6000,
       "operationNumber": null,
       "accountingDate": "",
       "checkDate": null,
       "checkNumber": null,
       "checkAmount": null,
       "checkTaken": 0,
-      "createdAt": 1503948833,
+      "isCreditPayment": 0,
+      "createdAt": 1548768524,
       "state": 0,
       "payment_type": {
-        "href": "https://api.bsale.cl/v1/payment_types/1.json",
-        "id": "1"
-      },
-      "office": {
-        "href": "https://api.bsale.cl/v1/offices/2.json",
-        "id": "2"
-      },
-      "user": {
-        "href": "https://api.bsale.cl/v1/users/34.json",
-        "id": "34"
-      }
-    },
-    {
-      "href": "https://api.bsale.cl/v1/payments/769.json",
-      "id": 769,
-      "recordDate": "",
-      "amount": 245417.0,
-      "operationNumber": null,
-      "accountingDate": "",
-      "checkDate": null,
-      "checkNumber": null,
-      "checkAmount": "0",
-      "checkTaken": 0,
-      "createdAt": "",
-      "state": 0,
-      "payment_type": {
-        "href": "https://api.bsale.cl/v1/payment_types/1.json",
-        "id": "1"
+          "href": "https://18.144.27.40:3030/v1/payment_types/4.json",
+          "id": "4"
       },
       "document": {
-        "href": "https://api.bsale.cl/v1/documents/4641.json",
-        "id": "4641"
+          "href": "https://18.144.27.40:3030/v1/documents/195.json",
+          "id": "195"
       },
       "office": {
-        "href": "https://api.bsale.cl/v1/offices/2.json",
-        "id": "2"
+          "href": "https://18.144.27.40:3030/v1/offices/1.json",
+          "id": "1"
       },
       "user": {
-        "href": "https://api.bsale.cl/v1/users/9.json",
-        "id": "9"
+          "href": "https://18.144.27.40:3030/v1/users/1.json",
+          "id": "1"
       }
     },
     {
-      "href": "https://api.bsale.cl/v1/payments/89345.json",
-      "id": 89345,
-      "recordDate": "",
-      "amount": 47270.0,
+      "href": "https://18.144.27.40:3030/v1/payments/78.json",
+      "id": 78,
+      "recordDate": 1548720000,
+      "amount": 29142,
       "operationNumber": null,
       "accountingDate": "",
       "checkDate": null,
       "checkNumber": null,
       "checkAmount": null,
       "checkTaken": 0,
-      "createdAt": 1508416051,
+      "isCreditPayment": 1,
+      "createdAt": 1548768418,
       "state": 0,
       "payment_type": {
-        "href": "https://api.bsale.cl/v1/payment_types/1.json",
-        "id": "1"
+          "href": "https://18.144.27.40:3030/v1/payment_types/4.json",
+          "id": "4"
       },
+      "documents": [
+          {
+              "href": "https://18.144.27.40:3030/v1/documents/194.json",
+              "id": "194",
+              "amount": 2002
+          },
+          {
+              "href": "https://18.144.27.40:3030/v1/documents/195.json",
+              "id": "195",
+              "amount": 6000
+          },
+          {
+              "href": "https://18.144.27.40:3030/v1/documents/196.json",
+              "id": "196",
+              "amount": 21140
+          }
+      ],
       "office": {
-        "href": "https://api.bsale.cl/v1/offices/2.json",
-        "id": "2"
+          "href": "https://18.144.27.40:3030/v1/offices/1.json",
+          "id": "1"
       },
       "user": {
-        "href": "https://api.bsale.cl/v1/users/34.json",
-        "id": "34"
+          "href": "https://18.144.27.40:3030/v1/users/1.json",
+          "id": "1"
       }
     }
   ],
