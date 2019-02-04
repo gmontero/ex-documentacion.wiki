@@ -36,7 +36,14 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   "commissionTotalNetAmount": 0,
   "commissionTotalExemptAmount": 0,
   "commissionTotalIvaAmount": 0,
-  "docsCount": 0
+  "docsCount": 0,
+  "include": 1,
+  "siiReceptionDate": 1546634391,
+  "siiInProgress": false,
+  "siiStatus": [
+      "PAG",
+      "ERM"
+  ]
 }
 ```
 - **href**, url del documento (String).
@@ -73,6 +80,10 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - **commissionTotalExemptAmount**, monto total exento de la comisión (Float).
 - **commissionTotalIvaAmount**, monto total iva de la comisión (Float).
 - **docsCount**, cantidad de documentos (Integer).
+- **include**, indica si el documento está marcado como "no considerar" en Bsale. Considerar(1) no considerar(0).
+- **siiReceptionDate**, Fecha de recepción del documento en el SII (Integer)
+- **siiInProgress**, indicador de aceptación/reclamo en proceso (boolean)
+- **siiStatus**, Lista de estados del documento en el SII (Array)
 
 ## GET lista de documentos de terceros
 
