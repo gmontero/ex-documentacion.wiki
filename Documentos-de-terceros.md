@@ -84,12 +84,19 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - **siiReceptionDate**, Fecha de recepción del documento en el SII (Integer)
 - **siiInProgress**, indicador de aceptación/reclamo en proceso (boolean)
 - **siiStatus**, Lista de estados del documento en el SII (Array)
+   * **ACD**: Acepta Contenido del Documento
+   * **RCD**: Reclamo al Contenido del Documento
+   * **ERM**: Otorga Recibo de Mercaderías o Servicios
+   * **RFP**: Reclamo por Falta Parcial de Mercaderías
+   * **RFT**: Reclamo por Falta Total de Mercaderías
+   * **RFX**: Reclamo por Falta total y parcial de Mercaderías
+   * **PAG**: Aceptación por pago al contado
 
 ## GET lista de documentos de terceros
 
 * `GET /v1/third_party_documents.json` retornara todos los documentos de terceros.
 
-####Parametros
+#### Parametros
 
 - *limit*, limita la cantidad de items de una respuesta JSON, por defecto el limit es 25, el máximo permitido es 50.
 - *offset*, permite paginar los items de una respuesta JSON, por defecto el offset es 0.
@@ -101,14 +108,14 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - *year*, permite filtrar por año del documento.
 - *month*, permite filtrar por mes del documento.
 
-####Ejemplos
+#### Ejemplos
 
 * `GET /v1/third_party_documents.json?limit=10&offset=0`
 * `GET /v1/third_party_documents.json?fields=[emissiondate,number,totalAmount]`
 * `GET /v1/third_party_documents.json?year=2014`
 * `GET /v1/third_party_documents.json?codesii=31`
 
-####Respuesta
+#### Respuesta
 ```json
 {
   "href": "https://api.bsale.cl/v1/third_party_documents.json",
@@ -150,7 +157,14 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
       "commissionTotalNetAmount": 0,
       "commissionTotalExemptAmount": 0,
       "commissionTotalIvaAmount": 0,
-      "docsCount": 0
+      "docsCount": 0,
+      "include": 1,
+      "siiReceptionDate": 1546634391,
+      "siiInProgress": false,
+      "siiStatus": [
+          "PAG",
+          "ERM"
+      ]
     },
     {
       "href": "https://api.bsale.cl/v1/third_party_documents/39.json",
@@ -186,7 +200,14 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
       "commissionTotalNetAmount": 0,
       "commissionTotalExemptAmount": 0,
       "commissionTotalIvaAmount": 0,
-      "docsCount": 0
+      "docsCount": 0,
+      "include": 1,
+      "siiReceptionDate": 1546634391,
+      "siiInProgress": false,
+      "siiStatus": [
+          "PAG",
+          "ERM"
+      ]
     },
     {
       "href": "https://api.bsale.cl/v1/third_party_documents/40.json",
@@ -222,7 +243,14 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
       "commissionTotalNetAmount": 0,
       "commissionTotalExemptAmount": 0,
       "commissionTotalIvaAmount": 0,
-      "docsCount": 0
+      "docsCount": 0,
+      "include": 1,
+      "siiReceptionDate": 1546634391,
+      "siiInProgress": false,
+      "siiStatus": [
+          "PAG",
+          "ERM"
+      ]
     }
   ]
 }
@@ -231,7 +259,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `GET /v1/third_party_documents/38.json` retornara un documento específico.
 
-####Respuesta
+#### Respuesta
 ```json
 {
   "href": "https://api.bsale.cl/v1/third_party_documents/38.json",
@@ -267,7 +295,14 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   "commissionTotalNetAmount": 0,
   "commissionTotalExemptAmount": 0,
   "commissionTotalIvaAmount": 0,
-  "docsCount": 0
+  "docsCount": 0,
+  "include": 1,
+  "siiReceptionDate": 1546634391,
+  "siiInProgress": false,
+  "siiStatus": [
+      "PAG",
+      "ERM"
+  ]
 }
 ```
 
@@ -275,7 +310,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `GET /v1/third_party_documents/count.json` retornara la cantidad de documentos de terceros
 
-####Respuesta
+#### Respuesta
 ```json
 {
   "count": 135
