@@ -107,6 +107,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - *clientcode*, permite filtrar por rut del cliente.
 - *year*, permite filtrar por año del documento.
 - *month*, permite filtrar por mes del documento.
+- *receptiondate*, permite filtrar por fecha de recepción del documento en el SII.
 
 #### Ejemplos
 
