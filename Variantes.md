@@ -46,7 +46,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - **imagestionProyectCod**, proyecto imagestion (String).
 - **imagestionCategoryCod**, categoría imagestion (Integer).
 - **imagestionProductId**, producto imagestion (Integer).
-- **serialNumber**, numero de serie del producto (Integer).
+- **serialNumber**, indica si la variante posee numero de serie No(0) Si(1) (Integer).
 - **prestashopCombinationId**, identificador en prestashop (Integer).
 - **prestashopValueId**, identificador en prestashop (Integer).
 - **product**, nodo que indica la relación con el producto.
@@ -57,7 +57,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `GET /v1/variants.json` retornara todas las variantes.
 
-####Parametros
+#### Parametros
 
 - *limit*, limita la cantidad de items de una respuesta JSON, por defecto el limit es 25, el máximo permitido es 50.
 - *offset*, permite paginar los items de una respuesta JSON, por defecto el offset es 0.
@@ -70,7 +70,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - *productid*, filtra variantes por el id del producto.
 - *state*, boolean (0 o 1) indica si las variantes están activas(0) o inactivas (1).
 
-####Ejemplos
+#### Ejemplos
 
 * `GET /v1/variants.json?limit=10&offset=0`
 * `GET /v1/variants.json?fields=[description,barCode,code]`
@@ -78,7 +78,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 * `GET /v1/variants.json?productid=26`
 * `GET /v1/variants.json?expand=[product]`
 
-####Respuesta
+#### Respuesta
 ```json
 {
   "href": "https://api.bsale.cl/v1/variants.json",
@@ -181,15 +181,15 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `GET /v1/variants/2373.json` retornara una variante específica.
 
-####Parametros
+#### Parametros
 
 - *expand*, permite expandir instancias y colecciones.
 
-####Ejemplos
+#### Ejemplos
 
 * `GET /v1/variants/5730.json?expand=[product]`
 
-####Respuesta
+#### Respuesta
 ```json
 {
   "href": "https://api.bsale.cl/v1/variants/2373.json",
@@ -225,11 +225,11 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `GET /v1/variants/count.json`
 
-####Parametros
+#### Parametros
 
 - *state*, permite filtrar por estado, activos (0) inactivos (1).
 
-####Respuesta
+#### Respuesta
 ```json
 {
   "count": 165
@@ -381,7 +381,7 @@ el "id" del atributo.
   ]
 }
 ```
-####Respuesta
+#### Respuesta
 ```json
 {
   "href": "https://api.bsale.cl/v1/variants/2110.json",
@@ -433,7 +433,7 @@ Se debe enviar un Json con la siguiente estructura.
 }
 ```
 
-####Respuesta
+#### Respuesta
 ```json
 {
   "href": "https://api.bsale.cl/v1/variants/2110.json",
