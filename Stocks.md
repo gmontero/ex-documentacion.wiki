@@ -30,7 +30,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `GET /v1/stocks.json` retornara todos los stocks.
 
-####Parametros
+#### Parámetros
 
 - *limit*, limita la cantidad de items de una respuesta JSON, por defecto el limit es 25, el máximo permitido es 50.
 - *offset*, permite paginar los items de una respuesta JSON, por defecto el offset es 0.
@@ -41,13 +41,13 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - *code*, filtra por el SKU de la variante (String).
 - *barcode*, filtra por el codigo de barras de la variante (String).
 
-####Ejemplos
+#### Ejemplos
 
 * `GET /v1/stocks.json?limit=10&offset=0`
 * `GET /v1/stocks.json?fields=[quantity]`
 * `GET /v1/stocks.json?expand=[office,variant]`
 
-####Respuesta
+#### Respuesta
 ```json
 {
   "href": "https://api.bsale.cl/v1/stocks.json",
@@ -92,15 +92,15 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `GET /v1/stocks/629.json` retornara un stock específico.
 
-####Parametros
+#### Parametros
 
 - *expand*, permite expandir instancias y colecciones.
 
-####Ejemplos
+#### Ejemplos
 
 * `GET /v1/stocks/629.json?expand=[variant,office]`
 
-####Respuesta
+#### Respuesta
 ```json
 {
   "href": "https://api.bsale.cl/v1/stocks/629.json",
@@ -122,7 +122,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `GET /v1/stocks/receptions.json` retornara todos las recepciones.
 
-####Parametros
+#### Parámetros
 
 - *limit*, limita la cantidad de items de una respuesta JSON, por defecto el limit es 25, el máximo permitido es 50.
 - *offset*, permite paginar los items de una respuesta JSON, por defecto el offset es 0.
@@ -132,13 +132,13 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - *documentnumber*, filtra por el numero del documento de la recepción.
 - *officeid*, Permite filtrar por sucursal.
 
-####Ejemplos
+#### Ejemplos
 
 * `GET /v1/stocks/receptions.json?limit=10&offset=0`
 * `GET /v1/stocks/receptions.json?fields=[admissiondate,document,documentnumber]`
 * `GET /v1/stocks/receptions.json?expand=[office,details]`
 
-####Respuesta
+#### Respuesta
 ```json
 {
   "href": "https://api.bsale.cl/v1/stocks/receptions.json",
@@ -207,15 +207,15 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `GET /v1/stocks/receptions/12.json` retorna una recepción específica.
 
-####Parametros
+#### Parámetros
 
 - *expand*, permite expandir instancias y colecciones.
 
-####Ejemplos
+#### Ejemplos
 
 * `GET /v1/stocks/receptions/12.json?expand=[office,details]`
 
-####Respuesta
+#### Respuesta
 ```json
 {
   "href": "https://api.bsale.cl/v1/stocks/receptions/12.json",
@@ -322,7 +322,7 @@ Se debe enviar un Json con la siguiente estructura.
   ],
 }
 ```
-####Respuesta
+#### Respuesta
 ```json
 {
   "admissionDate": 1407297600,
@@ -362,7 +362,7 @@ Se debe enviar un Json con la siguiente estructura.
     }
   ]
 ```
-####Respuesta
+#### Respuesta
 ```json
 {
   "admissionDate": 1407297600,
@@ -387,7 +387,7 @@ Se debe enviar un Json con la siguiente estructura.
 
 * `GET /v1/stocks/consumptions.json` retornara todos las recepciones.
 
-####Parametros
+#### Parámetros
 
 - *limit*, limita la cantidad de items de una respuesta JSON, por defecto el limit es 25, el máximo permitido es 50.
 - *offset*, permite paginar los items de una respuesta JSON, por defecto el offset es 0.
@@ -396,13 +396,13 @@ Se debe enviar un Json con la siguiente estructura.
 - *consumptiondate*, Permite filtrar por la fecha del consumo.
 - *officeid*, Permite filtrar por sucursal.
 
-####Ejemplos
+#### Ejemplos
 
 * `GET /v1/stocks/consumptions.json?limit=10&offset=0`
 * `GET /v1/stocks/consumptions.json?fields=[consumptiondate,note]`
 * `GET /v1/stocks/consumptions.json?expand=[office,details]`
 
-####Respuesta
+#### Respuesta
 ```json
 {
   "href": "https://api.bsale.cl/v1/stocks/consumptions.json",
@@ -462,15 +462,15 @@ Se debe enviar un Json con la siguiente estructura.
 
 * `GET /v1/stocks/consumptions/1.json` retorna un consumo específico.
 
-####Parametros
+#### Parámetros
 
 - *expand*, permite expandir instancias y colecciones.
 
-####Ejemplos
+#### Ejemplos
 
 * `GET /v1/stocks/consumptions/1.json?expand=[office,details]`
 
-####Respuesta
+#### Respuesta
 ```json
 {
   "href": "https://api.bsale.cl/v1/stocks/consumptions/1.json",
@@ -556,7 +556,7 @@ Se debe enviar un Json con la siguiente estructura.
   ]
 }
 ```
-####Respuesta
+#### Respuesta
 ```json
 {
   "office": {
