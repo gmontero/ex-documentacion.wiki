@@ -67,7 +67,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `GET /v1/clients.json` retornara todos los clientes.
 
-####Parametros
+#### Parámetros
 
 - *limit*, limita la cantidad de items de una respuesta JSON, por defecto el limit es 25, el máximo permitido es 50.
 - *offset*, permite paginar los items de una respuesta JSON, por defecto el offset es 0.
@@ -81,7 +81,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - *salesconditionid*, recupera los clientes por la condición de venta.
 - *state*, boolean (0 o 1) indica si los clientes están activos(0) inactivos (1).
 
-####Ejemplos
+#### Ejemplos
 
 * `GET /v1/clients.json?limit=10&offset=0`
 * `GET /v1/clients.json?fields=[firstname,lastname]`
@@ -89,7 +89,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 * `GET /v1/clients.json?paymenttypeid=1`
 * `GET /v1/clients.json?expand=[contacts,attributes,payment_type]`
 
-####Respuesta
+#### Respuesta
 ```json
 {
   "href": "https://api.bsale.cl/v1/clients.json",
@@ -172,15 +172,15 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `GET /v1/clients/80.json` retornara un cliente específico.
 
-####Parametros
+#### Parámetros
 
 - *expand*, permite expandir instancias y colecciones.
 
-####Ejemplos
+#### Ejemplos
 
 * `GET /v1/clients/80.json?expand=[contacts,payment_type]`
 
-####Respuesta
+#### Respuesta
 ```json
 {
   "href": "https://api.bsale.cl/v1/clients/80.json",
@@ -272,7 +272,7 @@ Se debe enviar un Json con la siguiente estructura.
   "email": "jmatamala@gmail.com"
 }
 ```
-####Respuesta
+#### Respuesta
 
 ```json
 {
@@ -292,14 +292,14 @@ Se debe enviar un Json con la siguiente estructura.
 
 * `GET /v1/clients/55/addresses.json`
 
-####Parámetros
+#### Parámetros
 
 - *address*, permite filtrar por dirección (String).
 - *city*, permite filtrar por ciudad (String).
 - *municipality*, permite filtrar por comuna (String).
 - *state*, permite filtrar por estado (Boolean).
 
-####Ejemplos
+#### Ejemplos
 
 * `GET /v1/clients/55/addresses.json?address=la quebrada 1189`
 * `GET /v1/clients/55/addresses.json?city=santiago`
@@ -362,7 +362,7 @@ Se debe enviar un Json con la siguiente estructura.
   "municipality": "PROVIDENCIA"
 }
 ```
-####Respuesta
+#### Respuesta
 
 ```json
 {
@@ -389,7 +389,7 @@ Se debe enviar un Json con la siguiente estructura.
   "municipality": "PROVIDENCIA"
 }
 ```
-####Respuesta
+#### Respuesta
 
 ```json
 {
@@ -406,7 +406,7 @@ Se debe enviar un Json con la siguiente estructura.
 
 * `DELETE /v1/clients/55/addresses/6.json` cambia el estado de una dirección.
 
-####Respuesta
+#### Respuesta
 ```json
 {
     "href": "https://api.bsale.cl/v1/clients/55/addresses/6.json",
@@ -423,7 +423,7 @@ Se debe enviar un Json con la siguiente estructura.
 
 * `GET /v1/clients/796/attributes.json`
 
-####Respuesta
+#### Respuesta
 ```json
 {
   "href": "https://api.bsale.cl/v1/clients/796/attributes.json",
@@ -462,11 +462,11 @@ Se debe enviar un Json con la siguiente estructura.
 
 * `GET /v1/clients/count.json` 
 
-####Parametros
+#### Parámetros
 
 - *state*, permite filtrar por estado, activos (0) inactivos (1).
 
-####Respuesta
+#### Respuesta
 ```json
 {
   "count": 66
@@ -476,17 +476,17 @@ Se debe enviar un Json con la siguiente estructura.
 
 * `GET /v1/clients/purchases.json`
 
-####Parametros
+#### Parámetros
 
 - *clientid*, Permite filtrar por id del cliente.
 - *code*, Permite filtrar por rut del cliente.
 
-####Ejemplos
+#### Ejemplos
 
 * `GET /v1/clients/unpaid_documents.json?code=7513098-8`
 * `GET /v1/clients/unpaid_documents.json?clientid=7`
 
-####Respuesta
+#### Respuesta
 ```json
 {
     "href": "https://api.bsale.cl/v1/documents.json",
@@ -719,20 +719,20 @@ Se debe enviar un Json con la siguiente estructura.
 
 * `GET /v1/clients/unpaid_documents.json`
 
-####Parametros
+#### Parámetros
 
 - *clientid*, Permite filtrar por id del cliente.
 - *code*, Permite filtrar por rut del cliente.
 - *comparisondate*, Permite separar los documentos vencidos de los por vencer, por defecto es la fecha del momento de la consulta.
 
-####Ejemplos
+#### Ejemplos
 
 * `GET /v1/clients/unpaid_documents.json?code=7513098-8`
 * `GET /v1/clients/unpaid_documents.json?clientid=1`
 * `GET /v1/clients/unpaid_documents.json?comparisondate=1437436800`
 * `GET /v1/clients/unpaid_documents.json?code=7513098-8&comparisondate=1437436800`
 
-####Respuesta
+#### Respuesta
 ```json
 {
   "overdueDebt": 40000,
@@ -842,7 +842,7 @@ También se pueden enviar atributos dinámicos al momento de crear el cliente
   ]
 }
 ```
-####Respuesta
+#### Respuesta
 ```json
 {
   "companyOrPerson": 0,
@@ -896,7 +896,7 @@ Se debe enviar un Json con la siguiente estructura.
   "accumulatePoints":1,
 }
 ```
-####Respuesta
+#### Respuesta
 ```json
 {
   "companyOrPerson": 0,
