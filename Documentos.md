@@ -71,8 +71,8 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 ```
 - **href**, url del documento (String).
 - **id**, identificador único del documento (Integer).
-- **emissionDate**, fecha de emisión del documento (Integer).
-- **expirationDate**, fecha de vencimiento del documento (Integer).
+- **emissionDate**, fecha de emisión del documento (Integer) (no se debe aplicar zona horaria, solo considerar la fecha).
+- **expirationDate**, fecha de vencimiento del documento (Integer) (no se debe aplicar zona horaria, solo considerar la fecha).
 - **generationDate**, fecha y hora en que se genero el documento (Integer).
 - **number**, folio del documento (Integer).
 - **totalAmount**, monto total del documento (Float).
