@@ -104,6 +104,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - *expand*, permite expandir instancias y colecciones.
 - *emissiondate*, filtra documentos por la fecha de emisión.
 - *codesii*, filtra por el código tributario del documento.
+- *number*, filtra por el número de folio del documento.
 - *clientcode*, permite filtrar por rut del cliente.
 - *year*, permite filtrar por año del documento.
 - *month*, permite filtrar por mes del documento.
