@@ -42,7 +42,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `GET /v1/payment_types.json` retornara todos los tipos de producto.
 
-####Parametros
+#### Parámetros
 
 - *limit*, limita la cantidad de items de una respuesta JSON, por defecto el limit es 25, el máximo permitido es 50.
 - *offset*, permite paginar los items de una respuesta JSON, por defecto el offset es 0.
@@ -52,13 +52,13 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - *ledgeraccount*, cuenta contable de la forma de pago
 - *state*, boolean (0 o 1) indica si las formas de pago están activas(0) inactivas(1).
 
-####Ejemplos
+#### Ejemplos
 
 * `GET /v1/payment_types.json?limit=10&offset=0`
 * `GET /v1/payment_types.json?fields=[name,ledgeraccount]`
 * `GET /v1/payment_types.json?state=0`
 
-####Respuesta
+#### Respuesta
 ```json
 {
   "href": "https://api.bsale.cl/v1/payment_types.json",
@@ -166,7 +166,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `GET /v1/payment_types/7.json` retornara una forma de pago específica.
 
-####Respuesta
+#### Respuesta
 ```json
 {
   "href": "https://api.bsale.cl/v1/payment_types/7.json",
@@ -191,7 +191,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `GET /v1/payment_types/count.json`
 
-####Parametros
+#### Parámetros
 
 - *state*, permite filtrar por estado, activos (0) inactivos (1).
 
@@ -355,7 +355,7 @@ En caso de tener un enlace contable se puede enviar la cuenta contable y código
   "ledgerCode": "1234"
 }
 ```
-####Respuesta
+#### Respuesta
 ```json
 {
   "href": "https://api.bsale.cl/v1/payment_types/10.json",
