@@ -3,8 +3,6 @@
 Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente estructura:
 ```json
 {
-  "href": "https://api.bsale.cl/v1/stocks/629.json",
-  "id": 629,
   "quantity": 60.36,
   "quantityReserved": 0.0,
   "quantityAvailable": 60.36,
@@ -18,8 +16,6 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   }
 }
 ```
-- **href**, url del stock (String).
-- **id**, identificador único del stock (Integer).
 - **quantity**, cantidad real de la variante (Float).
 - **quantityReserved**, cantidad reservada de la variante en borradores o en documento pendientes de despachar (Float).
 - **quantityAvailable**, cantidad disponible de la variante (Float).
@@ -86,36 +82,6 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
       }
     }
   ]
-}
-```
-## GET un stock
-
-* `GET /v1/stocks/629.json` retornara un stock específico.
-
-#### Parametros
-
-- *expand*, permite expandir instancias y colecciones.
-
-#### Ejemplos
-
-* `GET /v1/stocks/629.json?expand=[variant,office]`
-
-#### Respuesta
-```json
-{
-  "href": "https://api.bsale.cl/v1/stocks/629.json",
-  "id": 629,
-  "quantity": 60.36,
-  "quantityReserved": 0.0,
-  "quantityAvailable": 60.36,
-  "variant": {
-    "href": "https://api.bsale.cl/v1/variants/351.json",
-    "id": "351"
-  },
-  "office": {
-    "href": "https://api.bsale.cl/v1/offices/2.json",
-    "id": "2"
-  }
 }
 ```
 ## GET recepciones de stock
