@@ -147,7 +147,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 * `GET /v1/documents.json?number=53`
 * `GET /v1/documents.json?documenttypeid=1`
 * `GET /v1/documents.json?informedsii=0`
-* `GET /v1/documents.json?expand=[document_types,client,office]`
+* `GET /v1/documents.json?expand=[document_types,client,office,payments]`
 * `GET /v1/documents.json?emissiondate=1309478400&expirationdate=1309478400&state=0`
 * `GET /v1/documents.json?emissiondaterange=[1414800000,1417391990]`
 * `GET /v1/documents.json?codesii=33&totalamount=14280`
