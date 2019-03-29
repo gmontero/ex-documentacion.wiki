@@ -52,7 +52,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `GET /v1/document_types.json` retornara todos los tipos de documento.
 
-####Parametros
+#### Parámetros
 
 - *limit*, limita la cantidad de items de una respuesta JSON, por defecto el limit es 25, el máximo permitido es 50.
 - *offset*, permite paginar los items de una respuesta JSON, por defecto el offset es 0.
@@ -66,14 +66,14 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - *issalesnote*, permite filtrar si el tipo de documento es una nota de venta No(0) o Si(1) (Boolean).
 - *state*, boolean (0 o 1) indica si los tipos de documento están activos(0) inactivos(1).
 
-####Ejemplos
+#### Ejemplos
 
 * `GET /v1/document_types.json?limit=10&offset=0`
 * `GET /v1/document_types.json?fields=[codesii,ledgeraccount,state]`
 * `GET /v1/document_types.json?expand=[book_type]`
 * `GET /v1/document_types.json?codesii=33`
 
-####Respuesta
+#### Respuesta
 ```json
 {
   "href": "https://api.bsale.cl/v1/document_types.json",
@@ -165,15 +165,15 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `GET /v1/document_types/1.json` retornara un tipo de documento específico.
 
-####Parametros
+#### Parámetros
 
 - *expand*, permite expandir instancias y colecciones.
 
-####Ejemplos
+#### Ejemplos
 
 * `GET /v1/document_types/1.json?expand=[book_type]`
 
-####Respuesta
+#### Respuesta
 ```json
 {
   "href": "https://api.bsale.cl/v1/document_types/1.json",
@@ -203,11 +203,11 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `GET /v1/document_types/count.json`
 
-####Parametros
+#### Parámetros
 
 - *state*, permite filtrar por estado, activos (0) inactivos (1).
 
-####Respuesta
+#### Respuesta
 ```json
 {
   "count": 3
@@ -218,19 +218,19 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `GET /v1/document_types/caf.json`
 
-####Parametros
+#### Parámetros
 
 - *codesii*, filtra por el código tributario del tipo de documento (String).
 - *documenttypeid*, filtra por el identificador del tipo de documento (Integer).
 - *nextnumber*, filtra por el próximo folio que se desea utilizar (integer).
 
-####Ejemplos
+#### Ejemplos
 
 * `GET /v1/document_types/caf.json?codesii=33`
 * `GET /v1/document_types/caf.json?documenttypeid=1`
 * `GET /v1/document_types/caf.json?codesii=33&nextnumber=51`
 
-####Respuesta
+#### Respuesta
 ```json
 {
   "startDate": 1522292400,
@@ -254,17 +254,17 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `GET /v1/document_types/number_availables.json`
 
-####Parametros
+#### Parámetros
 
 - *codesii*, filtra por el código tributario del tipo de documento (String).
 - *documenttypeid*, filtra por el identificador del tipo de documento (Integer).
 
-####Ejemplos
+#### Ejemplos
 
 * `GET /v1/document_types/number_availables.json?codesii=33`
 * `GET /v1/document_types/number_availables.json?documenttypeid=1`
 
-####Respuesta
+#### Respuesta
 ```json
 {
   "numbers_available": 2574,
