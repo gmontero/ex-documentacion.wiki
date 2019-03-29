@@ -47,7 +47,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `GET /v1/returns.json` retornara todos las devoluciones.
 
-####Parametros
+#### Parámetros
 
 - *limit*, limita la cantidad de items de una respuesta JSON, por defecto el limit es 25, el máximo permitido es 50.
 - *offset*, permite paginar los items de una respuesta JSON, por defecto el offset es 0.
@@ -59,13 +59,13 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - *officeid*, Permite filtrar por sucursal.
 - *referencedocumentid*, filtra por documento de referencia.
 
-####Ejemplos
+#### Ejemplos
 
 * `GET /v1/returns.json?limit=10&offset=0`
 * `GET /v1/returns.json?fields=[returndate,motive]`
 * `GET /v1/returns.json?expand=[reference_document,credit_note,details]`
 
-####Respuesta
+#### Respuesta
 ```json
 {
   "href": "https://api.bsale.cl/v1/returns.json",
@@ -132,15 +132,15 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `GET /v1/returns/1.json` retornara una devolución específica.
 
-####Parametros
+#### Parámetros
 
 - *expand*, permite expandir instancias y colecciones.
 
-####Ejemplos
+#### Ejemplos
 
 * `GET /v1/returns/1.json?expand=[credit_note]`
 
-####Respuesta
+#### Respuesta
 ```json
 {
   "href": "https://api.bsale.cl/v1/returns/1.json",
@@ -340,7 +340,7 @@ en el nodo **details** solo los detalles que van a cambiar de cantidad del docum
   ]
 }
 ```
-####Respuesta
+#### Respuesta
 ```json
 {
   "credit_note": {
@@ -395,7 +395,7 @@ Para anular una devolución y generar la nota de débito correspondiente se debe
 
 [tipo de documento]:https://github.com/gmontero/API-Bsale/wiki/Tipos-de-documento
 
-####Respuesta
+#### Respuesta
 ```json
 {
   "href": "https://api.bsale.cl/v1/returns/146/annulments/16.json",
