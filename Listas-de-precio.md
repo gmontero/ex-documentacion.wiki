@@ -28,7 +28,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `GET /v1/price_lists.json` retornara todas las listas de precio.
 
-####Parametros
+#### Parámetros
 
 - *limit*, limita la cantidad de items de una respuesta JSON, por defecto el limit es 25, el máximo permitido es 50.
 - *offset*, permite paginar los items de una respuesta JSON, por defecto el offset es 0.
@@ -38,14 +38,14 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - *coinid*, filtra por la moneda.
 - *state*, boolean (0 o 1) indica si las listas de precio están activas(0) inactivas (1).
 
-####Ejemplos
+#### Ejemplos
 
 * `GET /v1/price_lists.json?limit=10&offset=0`
 * `GET /v1/price_lists.json?fields=[name,description,state]`
 * `GET /v1/price_lists.json?coinid=1`
 * `GET /v1/price_lists.json?expand=[coin,details]`
 
-####Respuesta
+#### Respuesta
 ```json
 {
   "href": "https://api.bsale.cl/v1/price_lists.json",
@@ -102,7 +102,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `GET /v1/price_lists/3.json` retornara un cliente específico.
 
-####Parametros
+#### Parámetros
 
 - *expand*, permite expandir instancias y colecciones.
 
@@ -110,7 +110,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `GET /v1/price_lists/3.json?expand=[details, coin]`
 
-####Respuesta
+#### Respuesta
 ```json
 {
   "href": "https://api.bsale.cl/v1/price_lists/3.json",
@@ -131,21 +131,21 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `GET /v1/price_lists/1/details.json`
 
-####Parametros
+#### Parámetros
 
 - *expand*, permite expandir instancias y colecciones.
 - *variantid*, filtra por el identificador de la variante (Integer)
 - *code*, filtra por el SKU de la variante (String).
 - *barcode*, filtra por el código de barras de la variante (String).
 
-####Ejemplos
+#### Ejemplos
 
 * `GET /v1/price_lists/1/details.json?expand=[variant]`
 * `GET /v1/price_lists/1/details.json?variantid=149`
 * `GET /v1/price_lists/1/details.json?code=12345`
 * `GET /v1/price_lists/1/details.json?barcode=45412431`
 
-####Respuesta
+#### Respuesta
 ```json
 {
   "href": "https://api.bsale.cl/v1/price_lists/1/details.json",
@@ -226,7 +226,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 - *state*, permite filtrar por estado, activos (0) inactivos (1).
 
-####Respuesta
+#### Respuesta
 ```json
 {
   "count": 3
@@ -243,7 +243,7 @@ Se debe enviar un Json con la siguiente esctructura.
   "id": 1412
 }
 ```
-####Respuesta
+#### Respuesta
 ```json
 {
   "href": "https://api.bsale.cl/v1/price_lists/19/details/1412.json",
