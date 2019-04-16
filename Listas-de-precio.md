@@ -106,7 +106,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 - *expand*, permite expandir instancias y colecciones.
 
-####Ejemplos
+#### Ejemplos
 
 * `GET /v1/price_lists/3.json?expand=[details, coin]`
 
@@ -222,7 +222,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `GET /v1/price_lists/count.json`
 
-####Parametros
+#### Parámetros
 
 - *state*, permite filtrar por estado, activos (0) inactivos (1).
 
