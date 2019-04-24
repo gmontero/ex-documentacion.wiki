@@ -52,8 +52,6 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   "offset": 0,
   "items": [
     {
-      "href": "https://api.bsale.cl/v1/stocks/629.json",
-      "id": 629,
       "quantity": 60.36,
       "quantityReserved": 0.0,
       "quantityAvailable": 60.36,
@@ -67,8 +65,6 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
       }
     },
     {
-      "href": "https://api.bsale.cl/v1/stocks/630.json",
-      "id": 630,
       "quantity": 0.0,
       "quantityReserved": 0.0,
       "quantityAvailable": 0.0,
