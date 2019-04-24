@@ -130,7 +130,6 @@
 * [[Stocks]]
   * [[Estructura JSON|Stocks#wiki-estructura-json]]
   * [[GET lista de stocks|Stocks#wiki-get-lista-de-stocks]]
-  * [[GET único stock|Stocks#wiki-get-un-stock]]
   * [[GET recepciones|Stocks#wiki-get-recepciones-de-stock]]
   * [[GET única recepción|Stocks#wiki-get-una-recepción]]
   * [[GET detalles recepción|Stocks#wiki-get-detalles-de-una-recepción]]
