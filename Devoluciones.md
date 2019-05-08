@@ -58,6 +58,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - *type*, filtra por tipo de devolución.
 - *officeid*, Permite filtrar por sucursal.
 - *referencedocumentid*, filtra por documento de referencia.
+- *creditnoteid*, filtra por el id de la nota de crédito.
 
 #### Ejemplos
 
