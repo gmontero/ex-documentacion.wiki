@@ -30,7 +30,6 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 - *limit*, limita la cantidad de items de una respuesta JSON, por defecto el limit es 25, el máximo permitido es 50.
 - *offset*, permite paginar los items de una respuesta JSON, por defecto el offset es 0.
-- *fields*, solo devolver atributos específicos de un recurso
 - *expand*, permite expandir instancias y colecciones.
 - *officeid*, Permite filtrar por sucursal.
 - *variantid*, filtra por el identificador de la variante (Integer)
@@ -40,7 +39,6 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 #### Ejemplos
 
 * `GET /v1/stocks.json?limit=10&offset=0`
-* `GET /v1/stocks.json?fields=[quantity]`
 * `GET /v1/stocks.json?expand=[office,variant]`
 
 #### Respuesta
