@@ -26,7 +26,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `GET /v1/taxes.json` retornara todos los impuestos.
 
-####Parametros
+#### Parámetros
 
 - *limit*, limita la cantidad de items de una respuesta JSON, por defecto el limit es 25, el máximo permitido es 50.
 - *offset*, permite paginar los items de una respuesta JSON, por defecto el offset es 0.
@@ -38,12 +38,12 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - *ledgeraccount*, filtra por cuenta contable.
 - *state*, boolean (0 o 1) indica si los impuestos están activos(0) inactivos(1).
 
-####Ejemplos
+#### Ejemplos
 
 * `GET /v1/taxes.json?limit=10&offset=0`
 * `GET /v1/taxes.json?fields=[name,percentage,state]`
 
-####Respuesta
+#### Respuesta
 ```json
 {
   "href": "https://api.bsale.cl/v1/taxes.json",
@@ -78,7 +78,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `GET /v1/taxes/1.json` retornara un impuesto específico.
 
-####Respuesta
+#### Respuesta
 ```json
 {
   "href": "https://api.bsale.cl/v1/taxes/1.json",
@@ -95,11 +95,11 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `GET /v1/taxes/count.json`
 
-####Parametros
+#### Parámetros
 
 - *state*, permite filtrar por estado, activos (0) inactivos (1).
 
-####Respuesta
+#### Respuesta
 ```json
 {
   "count": 3
