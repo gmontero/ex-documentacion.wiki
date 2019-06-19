@@ -39,7 +39,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `GET /v1/offices.json` retornara todas las sucursales.
 
-####Parametros
+#### Parámetros
 
 - *limit*, limita la cantidad de items de una respuesta JSON, por defecto el limit es 25, el máximo permitido es 50.
 - *offset*, permite paginar los items de una respuesta JSON, por defecto el offset es 0.
@@ -53,13 +53,13 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - *costcenter*, filtra centro de costo de las sucursales.
 - *state*, boolean (0 o 1) indica si las sucursales están activas(0) inactivas (1).
 
-####Ejemplos
+#### Ejemplos
 
 * `GET /v1/offices.json?limit=10&offset=0`
 * `GET /v1/offices.json?fields=[name,address,costcenter]`
 * `GET /v1/offices.json?state=0`
 
-####Respuesta
+#### Respuesta
 ```json
 {
   "href": "https://api.bsale.cl/v1/offices.json",
@@ -142,7 +142,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `GET /v1/offices/1.json` retornara una sucursal específica.
 
-####Respuesta
+#### Respuesta
 ```json
 {
   "href": "https://api.bsale.cl/v1/offices/1.json",
@@ -166,11 +166,11 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `GET /v1/offices/count.json`
 
-####Parametros
+#### Parámetros
 
 - *state*, permite filtrar por estado, activos (0) inactivos (1).
 
-####Respuesta
+#### Respuesta
 ```json
 {
   "count": 4
@@ -196,7 +196,7 @@ Se debe enviar un Json con la siguiente estructura.
   "description": "Oficina"
 }
 ```
-####Respuesta
+#### Respuesta
 ```json
 {
   "zipCode": "000000",
@@ -228,7 +228,7 @@ Se debe enviar un Json con la siguiente estructura.
   "address": "Santa Rosa 402 oficina B" 
 }
 ```
-####Respuesta
+#### Respuesta
 ```json
 {
   "zipCode": "000000",
