@@ -28,7 +28,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `GET /v1/dynamic_attributes.json` retornara todos los Atributos dinámicos.
 
-####Parametros
+#### Parámetros
 
 - *limit*, limita la cantidad de items de una respuesta JSON, por defecto el limit es 25, el máximo permitido es 50.
 - *offset*, permite paginar los items de una respuesta JSON, por defecto el offset es 0.
@@ -40,14 +40,14 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - *paymenttypeid*, filtra por la forma de pago.
 - *documenttypeid*, filtra por el tipo de documento.
 
-####Ejemplos
+#### Ejemplos
 
 * `GET /v1/dynamic_attributes.json?limit=10&offset=0`
 * `GET /v1/dynamic_attributes.json?fields=[name,type,state]`
 * `GET /v1/dynamic_attributes.json?paymenttypeid=1`
 * `GET /v1/dynamic_attributes.json?expand=[coin,details]`
 
-####Respuesta
+#### Respuesta
 ```json
 {
   "href": "https://api.bsale.cl/v1/dynamic_attributes.json",
@@ -114,15 +114,15 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `GET /v1/dynamic_attributes/3.json`
 
-####Parametros
+#### Parámetros
 
 - *expand*, permite expandir instancias y colecciones.
 
-####Ejemplos
+#### Ejemplos
 
 * `GET /v1/dynamic_attributes/3.json?expand=[payment_type]`
 
-####Respuesta
+#### Respuesta
 ```json
 {
   "href": "https://api.bsale.cl/v1/dynamic_attributes/3.json",
