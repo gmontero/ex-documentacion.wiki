@@ -45,7 +45,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `GET /v1/shippings.json` retornara todos los despachos.
 
-####Parametros
+#### Parámetros
 
 - *limit*, limita la cantidad de items de una respuesta JSON, por defecto el limit es 25, el máximo permitido es 50.
 - *offset*, permite paginar los items de una respuesta JSON, por defecto el offset es 0.
@@ -57,13 +57,13 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - *state*, boolean (0 o 1) indica si los documentos están activos(0) inactivos (1).
 
 
-####Ejemplos
+#### Ejemplos
 
 * `GET /v1/shippings.json?limit=10&offset=0`
 * `GET /v1/shippings.json?fields=[shippingdate,recipient]`
 * `GET /v1/shippings.json?expand=[guide,shipping_type,details]`
 
-####Respuesta
+#### Respuesta
 ```json
 {
   "href": "https://api.bsale.cl/v1/shippings.json",
@@ -153,15 +153,15 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `GET /v1/shippings/22.json` retornara un despacho específico.
 
-####Parametros
+#### Parámetros
 
 - *expand*, permite expandir instancias y colecciones.
 
-####Ejemplos
+#### Ejemplos
 
 * `GET /v1/shippings/1.json?expand=[details]`
 
-####Respuesta
+#### Respuesta
 ```json
 {
   "href": "https://api.bsale.cl/v1/shippings/22.json",
@@ -264,7 +264,7 @@ Se debe enviar un Json con la siguiente estructura.
   }
 }
 ```
-####Respuesta
+#### Respuesta
 ```json
 {
   "details": {
