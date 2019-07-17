@@ -36,6 +36,8 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - *code*, filtra por el SKU de la variante (String).
 - *barcode*, filtra por el codigo de barras de la variante (String).
 
+En el caso de necesitar el stock de un pack, se debe filtrar por un identificador (variantid, code, barcode) y además la sucursal requerida (officeid). El stock de los packs solo considera el stock físico, lo que quiere decir que no contempla las cantidades por despachar.
+
 #### Ejemplos
 
 * `GET /v1/stocks.json?limit=10&offset=0`
