@@ -901,7 +901,8 @@ En algunos documentos no es necesario agregar el cliente como en el caso de la b
     "municipality": "comuna",
     "activity": "giro",
     "address": "direccion",
-    "email": "someemail@imaginex.cl"
+    "email": "someemail@imaginex.cl",
+    "companyOrPerson": 1
   },
 }
 ```
@@ -912,6 +913,7 @@ En algunos documentos no es necesario agregar el cliente como en el caso de la b
 - **activity**, Giro del cliente (String).
 - **address**, Dirección del cliente (String).
 - **email**, indica el correo electronico del cliente (String).
+- **companyOrPerson**, indica si el cliente es persona natural o empresa (0)Persona o (1)Empresa (Boolean).
 
 Opcionalmente puedes utilizar el parámetro **clientId** si el cliente ya esta creado en Bsale y conoces su identificador.
 ```json
