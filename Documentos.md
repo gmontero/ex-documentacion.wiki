@@ -952,7 +952,8 @@ Si necesitas que Bsale envié el documento al correo del cliente puedes agregar 
     "activity": "giro",
     "address": "direccion",
     "email": "someemail@imaginex.cl",
-    "isForeigner": 1
+    "isForeigner": 1,
+    "companyOrPerson": 1
   },
   "sendEmail": 1
 }
