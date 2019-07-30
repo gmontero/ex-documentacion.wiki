@@ -29,7 +29,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
     "id": "34"
   },
   "document": {
-    "href": "https://18.144.27.40:3030/v1/documents/195.json",
+    "href": "https://api.bsale.cl/v1/documents/195.json",
     "id": "195"
   }
 }
@@ -85,7 +85,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
   "offset": 0,
   "items": [
       {
-      "href": "https://18.144.27.40:3030/v1/payments/79.json",
+      "href": "https://api.bsale.cl/v1/payments/79.json",
       "id": 79,
       "recordDate": 1548720000,
       "amount": 6000,
@@ -99,24 +99,24 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
       "createdAt": 1548768524,
       "state": 0,
       "payment_type": {
-          "href": "https://18.144.27.40:3030/v1/payment_types/4.json",
+          "href": "https://api.bsale.cl/v1/payment_types/4.json",
           "id": "4"
       },
       "document": {
-          "href": "https://18.144.27.40:3030/v1/documents/195.json",
+          "href": "https://api.bsale.cl/v1/documents/195.json",
           "id": "195"
       },
       "office": {
-          "href": "https://18.144.27.40:3030/v1/offices/1.json",
+          "href": "https://api.bsale.cl/v1/offices/1.json",
           "id": "1"
       },
       "user": {
-          "href": "https://18.144.27.40:3030/v1/users/1.json",
+          "href": "https://api.bsale.cl/v1/users/1.json",
           "id": "1"
       }
     },
     {
-      "href": "https://18.144.27.40:3030/v1/payments/78.json",
+      "href": "https://api.bsale.cl/v1/payments/78.json",
       "id": 78,
       "recordDate": 1548720000,
       "amount": 29142,
@@ -130,32 +130,32 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
       "createdAt": 1548768418,
       "state": 0,
       "payment_type": {
-          "href": "https://18.144.27.40:3030/v1/payment_types/4.json",
+          "href": "https://api.bsale.cl/v1/payment_types/4.json",
           "id": "4"
       },
       "documents": [
           {
-              "href": "https://18.144.27.40:3030/v1/documents/194.json",
+              "href": "https://api.bsale.cl/v1/documents/194.json",
               "id": "194",
               "amount": 2002
           },
           {
-              "href": "https://18.144.27.40:3030/v1/documents/195.json",
+              "href": "https://api.bsale.cl/v1/documents/195.json",
               "id": "195",
               "amount": 6000
           },
           {
-              "href": "https://18.144.27.40:3030/v1/documents/196.json",
+              "href": "https://api.bsale.cl/v1/documents/196.json",
               "id": "196",
               "amount": 21140
           }
       ],
       "office": {
-          "href": "https://18.144.27.40:3030/v1/offices/1.json",
+          "href": "https://api.bsale.cl/v1/offices/1.json",
           "id": "1"
       },
       "user": {
-          "href": "https://18.144.27.40:3030/v1/users/1.json",
+          "href": "https://api.bsale.cl/v1/users/1.json",
           "id": "1"
       }
     }
