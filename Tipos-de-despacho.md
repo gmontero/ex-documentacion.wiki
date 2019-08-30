@@ -22,7 +22,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `GET /v1/shipping_types.json` retornara todos los tipos de libro.
 
-####Parametros
+#### Parámetros
 
 - *limit*, limita la cantidad de items de una respuesta JSON, por defecto el limit es 25, el máximo permitido es 50.
 - *offset*, permite paginar los items de una respuesta JSON, por defecto el offset es 0.
@@ -32,12 +32,12 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - *codesii*, filtra por el código tributario del tipo de despacho.
 - *state*, boolean (0 o 1) indica si los tipos de libro están activos(0) inactivos(1).
 
-####Ejemplos
+#### Ejemplos
 
 * `GET /v1/shipping_types.json?limit=10&offset=0`
 * `GET /v1/book_types.json?fields=[name,codesii,state]`
 
-####Respuesta
+#### Respuesta
 ```json
 {
   "href": "https://api.bsale.cl/v1/shipping_types.json",
@@ -124,7 +124,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `GET /v1/shipping_types/6.json` retornara un tipo de despacho específico.
 
-####Respuesta
+#### Respuesta
 ```json
 {
   "href": "https://api.bsale.cl/v1/shipping_types/6.json",
