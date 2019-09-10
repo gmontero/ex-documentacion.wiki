@@ -834,8 +834,8 @@ se debe enviar un JSON con la siguiente estructura:
 - **documentTypeId**, Id del [tipo de documento] que indicara si es factura, boleta, nota de venta etc. (Integer).
 - **officeId**, Id de la [sucursal] donde se emite el documento, si no es especificada el documento quedara asignado a la sucursal por defecto del sistema (Integer).
 - **priceListId**, Id de la [lista de precio] utilizada por el documento, si no es especificada se utilizara la lista de precio por defecto de la sucursal (Integer).
-- **emissionDate**, Fecha de emisión del documento, se envía en formato GMT (Integer).
-- **expirationDate**, Fecha vencimiento del documento, se envía en formato GMT (Integer).
+- **emissionDate**, Fecha de emisión del documento (Integer) (no se debe aplicar zona horaria, solo considerar la fecha).
+- **expirationDate**, Fecha vencimiento del documento (Integer) (no se debe aplicar zona horaria, solo considerar la fecha).
 - **declareSii**, Si se desea declarar el documento al Servicio de impuestos internos se envía 1, en caso contrario un 0 (Boolean).
 
 [tipo de documento]:https://github.com/gmontero/API-Bsale/wiki/Tipos-de-documento
