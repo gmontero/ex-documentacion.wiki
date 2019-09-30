@@ -206,7 +206,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - *startdate*, fecha de inicio de ventas , por defecto es la fecha del dia de la petición (Integer).
 - *enddate*, fecha fin de ventas, por defecto es la fecha del dia de la petición (Integer).
 
-####Ejemplos
+#### Ejemplos
 
 * `GET /v1/users/128/sales.json?startdate=1438560000&enddate=1438560000`
 
@@ -246,7 +246,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `GET /v1/users/128/returns.json?startdate=1438560000&enddate=1438560000`
 
-####Respuesta
+#### Respuesta
 
 ```json
   "href": "https://api.bsale.cl/v1/users/128/returns.json?startdate=1438560000&enddate=1438560000",
