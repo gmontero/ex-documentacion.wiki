@@ -27,7 +27,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `GET /v1/users.json` retornara todos los usuarios.
 
-####Parametros
+#### Parámetros
 
 - *limit*, limita la cantidad de items de una respuesta JSON, por defecto el limit es 25, el máximo permitido es 50.
 - *offset*, permite paginar los items de una respuesta JSON, por defecto el offset es 0.
@@ -39,7 +39,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 - *officeid*, recupera los usuarios por la sucursal que tienen asignada.
 - *state*, boolean (0 o 1) indica si los usuarios están activos(0) inactivos (1).
 
-####Ejemplos
+#### Ejemplos
 
 * `GET /v1/users.json?limit=10&offset=0`
 * `GET /v1/users.json?fields=[firstname,lastname]`
@@ -47,7 +47,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 * `GET /v1/users.json?expand=[office]`
 * `GET /v1/users.json?state=0`
 
-####Respuesta
+#### Respuesta
 ```json
 {
   "href": "http://localhost:9292/v1/users.json",
@@ -87,15 +87,15 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `GET /v1/users/32.json` retornara un usuario específico.
 
-####Parametros
+#### Parámetros
 
 - *expand*, permite expandir instancias y colecciones.
 
-####Ejemplos
+#### Ejemplos
 
 * `GET /v1/clients/32.json?expand=[office]`
 
-####Respuesta
+#### Respuesta
 ```json
 {
   "href": "http://localhost:9292/v1/users/32.json",
@@ -114,19 +114,19 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `GET /v1/users/sales_summary.json` retorna las ventas de los usuarios dentro de un rango de fecha.
 
-####Parametros
+#### Parámetros
 
 - *userid*, recupera las ventas para un usuario específico (Integer).
 - *startdate*, fecha de inicio de ventas , por defecto es la fecha del dia de la petición (Integer).
 - *enddate*, fecha fin de ventas, por defecto es la fecha del dia de la petición (Integer).
 
-####Ejemplos
+#### Ejemplos
 
 * `GET /v1/users/sales_summary.json?userid=113`
 * `GET /v1/users/sales_summary.json?startdate=1438560000&enddate=1438560000`
 * `GET /v1/users/sales_summary.json?startdate=1438560000&enddate=1438560000&userid=113`
 
-####Respuesta
+#### Respuesta
 ```json
 {
   "startDate": 1438560000,
@@ -201,7 +201,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `GET /v1/users/128/sales.json` retorna los documentos de venta asignados al usuario.
 
-####Parametros
+#### Parámetros
 
 - *startdate*, fecha de inicio de ventas , por defecto es la fecha del dia de la petición (Integer).
 - *enddate*, fecha fin de ventas, por defecto es la fecha del dia de la petición (Integer).
@@ -210,7 +210,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `GET /v1/users/128/sales.json?startdate=1438560000&enddate=1438560000`
 
-####Respuesta
+#### Respuesta
 
 ```json
   "href": "https://api.bsale.cl/v1/users/128/sales.json?startdate=1438560000&enddate=1438560000",
@@ -237,12 +237,12 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * `GET /v1/users/128/returns.json` retorna los documentos de venta asignados al usuario.
 
-####Parametros
+#### Parámetros
 
 - *startdate*, fecha de inicio de las devoluciones , por defecto es la fecha del dia de la petición (Integer).
 - *enddate*, fecha fin de devoluciones, por defecto es la fecha del dia de la petición (Integer).
 
-####Ejemplos
+#### Ejemplos
 
 * `GET /v1/users/128/returns.json?startdate=1438560000&enddate=1438560000`
 
