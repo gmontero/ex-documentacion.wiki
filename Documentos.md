@@ -1263,6 +1263,6 @@ En caso de necesitar el cambio de estado que indica si el documento fue declarad
 
 ## DELETE un documento
 
-* `DELETE /v1/documents/30.json?officeid=2` elimina un documento.
+* `DELETE /v1/documents/30.json?officeId=2` elimina un documento.
 
 Se debe enviar la sucursal en la cual se eliminara el documento
