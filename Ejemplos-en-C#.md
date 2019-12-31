@@ -1,5 +1,6 @@
-![](https://i.imgur.com/L54YXTi.png)
-[[https://i.imgur.com/L54YXTi.png|alt=APIDOC]]
+![https://apidoc.bsalelab.com/](https://i.imgur.com/L54YXTi.png)
+[https://apidoc.bsalelab.com/[https://i.imgur.com/L54YXTi.png|alt=APIDOC]]
+[API DOC](https://apidoc.bsalelab.com/)
 ## Enviar un GET
 
 ```csharp
