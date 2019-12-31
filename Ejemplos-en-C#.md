@@ -1,3 +1,5 @@
+![](https://i.imgur.com/L54YXTi.png)
+[[https://i.imgur.com/L54YXTi.png|alt=APIDOC]]
 ## Enviar un GET
 
 ```csharp
