@@ -1,6 +1,5 @@
 ![https://apidoc.bsalelab.com/](https://i.imgur.com/L54YXTi.png)
-[https://apidoc.bsalelab.com/[https://i.imgur.com/L54YXTi.png|alt=APIDOC]]
-[API DOC](https://apidoc.bsalelab.com/)
+[Clic aquí para ir!](https://apidoc.bsalelab.com/)
 ## Enviar un GET
 
 ```csharp
