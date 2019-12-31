@@ -1,3 +1,5 @@
+![https://apidoc.bsalelab.com/](https://i.imgur.com/L54YXTi.png)
+[**### Clic aquí para ir!**](https://apichile.bsalelab.com/)
 ## Seguridad
 
 Para autenticar una petición se utiliza un **token de acceso**, el cual deberá acompañar cada llamada en la cabecera de la petición. El token deberá ser solicitado al equipo de Bsale (ayuda@bsale.app).
