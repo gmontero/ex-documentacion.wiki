@@ -1173,7 +1173,7 @@ Se pueden enviar un id de referencia propio de su sistema para evitar duplicidad
 #### Respuesta
 ```json
 {
-  "urlTimbre": "http://s3.amazonaws.com/bsale/timbres/T33_F933.png",
+  "urlTimbre": "http://app2.bsale.cl/timbres/cefcf656b975.png",
   "client": {
     "href": "https://api.bsale.cl/v1/clients/211.json",
     "id": "211"
