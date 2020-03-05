@@ -1209,61 +1209,6 @@ Se pueden enviar un id de referencia propio de su sistema para evitar duplicidad
 }
 ```
 
-## PUT estado del SII
-
-* `PUT /v1/documents/set_sii_state.json`
-
-En caso de necesitar el cambio de estado que indica si el documento fue declarado en el SII, se debe enviar un json con la siguiente estructura:
-
-```json
-{
-   "id": 382,
-   "informedSii": 1
-}
-```
-#### Respuesta
-```json
-{
-  "href": "https://api.bsale.cl/v1/documents/382.json",
-  "id": 382,
-  "emissionDate": 1350604800,
-  "expirationDate": 1350604800,
-  "number": 1,
-  "totalAmount": 14280.0,
-  "netAmount": 12000.0,
-  "taxAmount": 2280.0,
-  "exemptAmount": 0.0,
-  "urlTimbre": null,
-  "urlPublicView": "http://app.bsale.cl/view/2/439d299fb053",
-  "urlPdf": "http://app.bsale.cl/view/2/439d299fb053.pdf",
-  "token": "439d299fb053",
-  "state": 0,
-  "userId": 2,
-  "urlXml": null,
-  "address": null,
-  "municipality": null,
-  "city": null,
-  "informedSii": 1,
-  "document_type": {
-    "href": "https://api.bsale.cl/v1/document_types/1.json",
-    "id": "1"
-  },
-  "office": {
-    "href": "https://api.bsale.cl/v1/offices/2.json",
-    "id": "2"
-  },
-  "references": {
-    "href": "https://api.bsale.cl/v1/documents/382/references.json"
-  },
-  "document_taxes": {
-    "href": "https://api.bsale.cl/v1/documents/382/document_taxes.json"
-  },
-  "details": {
-    "href": "https://api.bsale.cl/v1/documents/382/details.json"
-  }
-}
-```
-
 ## DELETE un documento
 
 * `DELETE /v1/documents/30.json?officeId=2` elimina un documento.
